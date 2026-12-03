@@ -116,7 +116,7 @@ export const ALL_ARTICLES: Article[] = [
       {
         heading: "Where RSTL Centre trains in Mthatha",
         paragraphs: [
-          "The Mthatha branch is at 1st Floor, Old Mutual Building, Cnr York Road and Leeds Road, Mthatha, on 078 045 2852. It sits alongside the head office at 14 Douglas Road, Glen Austin, Midrand, on 010 746 6954 or 061 580 7967, and the Durban centre at 62 Lilian Ngoyi Street, Windermere, Durban, on 076 934 6783.",
+          "RSTL Centre has branches in Midrand, Durban and Mthatha. Call 078 045 2852 for quotes and bookings at any branch.",
           "Local employers can book any course at the Mthatha branch, and staff from Butterworth, Libode, Ngqeleni, Qumbu and Mount Frere can travel in for a class without crossing a provincial border. The full course list is on the [courses page](/courses), and the centre also runs occupational medicals through [medicals](/medicals).",
           "Training can be delivered in isiXhosa where the site expects it, which matters on construction and municipal work around the district.",
         ],
@@ -139,6 +139,185 @@ export const ALL_ARTICLES: Article[] = [
       { href: "/courses/ohs-act", label: "OHS Act course" },
       { href: "/courses/chain-saw-operator", label: "chain saw operator training" },
       { href: "/courses/health-and-safety-representative", label: "SHE Rep course" },
+    ],
+  },
+  {
+    slug: "hazchem-dangerous-goods-training-south-africa",
+    title: "Hazchem and Dangerous Goods Training: Who Needs It and What It Covers",
+    metaTitle: "Hazchem Course: Who Needs It and What It Covers",
+    metaDescription: "What a hazchem course covers, what the Regulations for Hazardous Chemical Agents require, which dangerous goods course suits which role, and what it costs.",
+    primaryKeyword: "hazchem course",
+    secondaryKeywords: ["what is hazchem training", "hazchem refresher course", "dangerous goods course", "dangerous goods handling"],
+    category: "Dangerous Goods",
+    date: "2026-12-03",
+    readMinutes: 7,
+    excerpt: "A hazchem course covers how to work safely with hazardous chemicals and dangerous goods, from labels and safety data sheets to spill response. Here is who needs which course.",
+    intro: [
+      "A hazchem course teaches people how to work safely with hazardous chemicals and dangerous goods, from reading a label and a safety data sheet to handling a spill without putting themselves or their colleagues at risk.",
+      "The training is not the same for everyone. A warehouse operator, a long distance driver and a spill response team each need different knowledge, which is why there are several distinct courses rather than one.",
+      "This guide explains what HAZCHEM covers, what the regulations require, which course suits which role, and why the refresher question should be answered by your own risk assessment rather than a number pulled from a website.",
+    ],
+    closing: [
+      "If your workplace stores, handles or moves hazardous substances, the practical step is to match each role to the right course and book it. RSTL Centre runs [Chemical Hazards (HAZCHEM)](/courses/hazchem) and [Convey Dangerous Goods by Road](/courses/convey-dangerous-goods-by-road) at R800 each for one day, and [Controlling Hazardous and Dangerous Goods](/courses/controlling-hazardous-dangerous-goods) for supervisors. See the full [course list](/courses) or [contact us](/contact) with the substances on your site and the roles involved, and we will tell you which course fits.",
+    ],
+    sections: [
+      {
+        heading: "What HAZCHEM covers",
+        paragraphs: [
+          "HAZCHEM is the shorthand South African workplaces use for the training and systems that manage hazardous chemical agents and dangerous goods. It covers how substances are classified, how they are labelled, and how information about them reaches the people who work with them every day.",
+          "At its simplest, the training exists so that a person meeting a chemical knows what it is, what it can do, and what to do when something goes wrong. That is a practical outcome, not a theory exercise.",
+          "For the employer, the training is also a documented duty. The regulations place obligations on both sides, and the employer has to be able to show that instruction and training happened.",
+        ],
+      },
+      {
+        heading: "What the regulations require",
+        paragraphs: [
+          "The Regulations for Hazardous Chemical Agents, 2021 regulate information, instruction and training, the classification of hazardous chemical agents, the duties of people who may be exposed, safety data sheets, exposure assessment, labelling, air monitoring, medical surveillance, respirator zones, records and disposal.",
+          "That list is long, and it is meant to be. It shows that the regulation is not only about a warning label on a drum. It reaches into how a substance is assessed, how the air is monitored, how workers are medically surveilled, and how the substance is finally disposed of.",
+          "For a training buyer, the practical point is that instruction and training sit inside that framework rather than beside it. If your workplace stores or handles hazardous chemicals, the obligation to instruct and train the people who work with them is part of the same set of duties as labelling and safety data sheets.",
+        ],
+      },
+      {
+        heading: "The courses and who needs each",
+        paragraphs: [
+          "Different roles need different courses. Chemical Hazards (HAZCHEM) suits a workplace that stores or handles hazardous chemicals. Convey Dangerous Goods by Road is for drivers and transport operators moving dangerous loads, while warehouse and dispatch staff need identification and handling training.",
+          "A workplace that only stores a few chemicals still needs the awareness level at minimum. A site that moves loads on public roads needs the transport course as well, because the risk travels with the vehicle.",
+          "Warehouse and dispatch teams sit in between. They handle the goods, load them and document them, so identification training matters as much as handling. Spill response teams need the clean up course because reacting to a spill is a different skill from preventing one.",
+        ],
+        table: {"head": ["Course", "Who needs it", "Price"], "rows": [["Chemical Hazards (HAZCHEM)", "Workplaces that store or handle hazardous chemicals, and the staff who use them", "R800"], ["Convey Dangerous Goods by Road", "Drivers and transport operators moving dangerous loads", "R800"], ["Controlling Hazardous and Dangerous Goods", "Supervisors and managers who control storage, use and movement", "Quoted on request"], ["Hazardous Materials Awareness", "Staff who may meet hazardous materials in the course of normal work", "Quoted on request"], ["Dangerous Goods Identification", "Staff who identify and classify dangerous goods for dispatch", "Quoted on request"], ["Respond to and Clean Up a Spill", "Spill response teams", "Quoted on request"]]},
+      },
+      {
+        heading: "Refresher training: what to check before you book",
+        paragraphs: [
+          "The regulations require instruction and training to be kept current, but they do not hand you one fixed refresh interval that applies to every workplace. Most employers tie a refresh to the risk assessment, the safety data sheets for the substances on site, and any change in what is stored or moved.",
+          "That means the interval is a decision, not a default. If the substances, quantities or processes change, the training content changes with them. If nothing changes year to year, the case for a fixed calendar date is weaker.",
+          "Before you build a schedule, confirm the interval your own client or principal contractor requires. On many sites the principal contractor sets the standard, and their requirement governs whether your team is allowed on site regardless of what your own policy says.",
+        ],
+      },
+      {
+        heading: "First aid for acute poisoning and spillage",
+        paragraphs: [
+          "Where dangerous or high risk substances are used, the first aider must also be trained in first aid for acute poisoning and spillage. That is a separate requirement from general first aid, and a general first aid certificate on its own does not cover it.",
+          "This catches employers out. They appoint a first aider, send that person on a standard course, and assume the chemical site is covered. It is not. The chemical risk needs an added layer of first aid knowledge aimed at poisoning and spills.",
+          "If your site uses or stores dangerous substances, check who your first aiders are and whether their training reaches this point. If it does not, it is a gap worth closing before an incident rather than after one.",
+        ],
+      },
+      {
+        heading: "Training that travels or arrives on site",
+        paragraphs: [
+          "Chemical and dangerous goods training can be delivered at a centre or on site at your premises. RSTL Centre trains at Midrand, Durban and Mthatha and can deliver nationally, so a team spread across sites can be brought onto the same standard without each person travelling.",
+          "For transport operators, on site delivery is often the practical option, because drivers are hard to release for a day at a distant centre. Bringing the course to the depot keeps the disruption down to a single shift.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "What is HAZCHEM training?", a: "HAZCHEM training teaches people to work safely with hazardous chemical agents and dangerous goods. It covers classification, labelling, safety data sheets, safe handling and what to do when something goes wrong, so workers understand the substances they meet." },
+      { q: "Who needs a hazchem course?", a: "Any workplace that stores or handles hazardous chemicals needs at least awareness level training for the staff involved. Supervisors who control storage and movement, dispatch and warehouse staff, drivers, and spill response teams each need the course that matches their role." },
+      { q: "How often must hazchem training be refreshed?", a: "The regulations require training to be kept current but do not set one fixed interval for every workplace. Most employers base the refresh on their risk assessment, the safety data sheets for substances on site, and changes to what is stored or moved. Confirm the interval your client requires." },
+      { q: "Do drivers need a separate dangerous goods course?", a: "Yes. Drivers and transport operators moving dangerous loads need Convey Dangerous Goods by Road, which is a one day course at R800. It addresses the risks that travel with the load on a public road, which workplace chemical training does not cover." },
+      { q: "Does a first aider need extra training on a chemical site?", a: "Yes. Where dangerous or high risk substances are used, the first aider must also be trained in first aid for acute poisoning and spillage. A general first aid certificate alone does not meet that requirement, and it is a common gap on chemical sites." },
+      { q: "What is the difference between HAZCHEM and dangerous goods training?", a: "HAZCHEM training focuses on the workplace handling of hazardous chemical agents. Dangerous goods training focuses on identifying, classifying and moving dangerous loads, which matters most for transport, warehousing and dispatch roles. Many sites need both." },
+      { q: "How much does a hazchem course cost?", a: "RSTL Centre charges R800 for the one day Chemical Hazards (HAZCHEM) course and R800 for the one day Convey Dangerous Goods by Road course. The other courses in the family are quoted on request, because the scope depends on the substances and the site." },
+    ],
+    closingHeading: "Book chemical and dangerous goods training",
+    courseLinks: [
+      { href: "/courses/hazchem", label: "Chemical Hazards (HAZCHEM)" },
+      { href: "/courses/convey-dangerous-goods-by-road", label: "Convey Dangerous Goods by Road" },
+      { href: "/courses/controlling-hazardous-dangerous-goods", label: "Controlling Hazardous and Dangerous Goods" },
+    ],
+  },
+  {
+    slug: "fire-equipment-fire-marshal-compliance",
+    title: "Fire Equipment and Fire Marshal Compliance: What South African Workplaces Must Have",
+    metaTitle: "Fire Equipment and Fire Marshal Compliance in SA",
+    metaDescription: "Fire fighting equipment service, extinguisher choice, inspection records and marshal duties in South African workplaces, and the training that fits each role.",
+    primaryKeyword: "fire fighting equipment service",
+    secondaryKeywords: ["fire fighting equipment maintenance schedule", "fire extinguisher service", "fire marshal course", "fire equipment inspector"],
+    category: "Emergency",
+    date: "2026-12-03",
+    readMinutes: 7,
+    excerpt: "Fire fighting equipment service, extinguisher choice, inspection records and fire marshal duties explained for South African workplaces, with the training that fits each role.",
+    intro: [
+      "Fire fighting equipment service is not a job anyone can leave to memory. Someone in your business has to own the cupboard, the extinguishers, the records and the people who will act if a fire starts.",
+      "That person is often handed the task with no briefing at all. There is a shelf of equipment, a file of certificates, and no clear idea of what has to happen next.",
+      "This guide explains what the law expects, why the fire risk assessment comes first, how to think about the right extinguisher for the risk, and what a fire marshal actually does on the day.",
+    ],
+    closing: [
+      "If you have just been handed the fire equipment cupboard, the fastest way to make sense of it is training. RSTL Centre runs [Basic Firefighting](/courses/basic-firefighting), [Fire Marshal](/courses/fire-marshal), [Fire Equipment Inspector](/courses/fire-equipment-inspector) and [Emergency Evacuation Training](/courses/emergency-evacuation-training), each one day at R650. We train at Midrand, Durban and Mthatha and can deliver on site nationally, which suits a team that cannot all leave the premises at once. See the full [course list](/courses) or [contact us](/contact) to book, and if you are setting up the wider workplace safety system, the [OHS Act course](/courses/ohs-act) gives you the framework behind these duties.",
+    ],
+    sections: [
+      {
+        heading: "The fire risk assessment comes first",
+        paragraphs: [
+          "A fire risk assessment identifies what in your premises could start a fire, who would be at risk, and what would be needed to control it. Everything else, the equipment, the signage, the training and the evacuation plan, flows out of that assessment.",
+          "Doing it in that order matters. Buy extinguishers first and you end up with whatever was on special, spread around the building by intuition rather than by risk. Start with the assessment and the equipment list writes itself.",
+          "The assessment looks at ignition sources, fuels, the layout of the premises, the number and location of people, and how quickly a fire could spread. It should be done by someone competent to do it and reviewed when the premises or the work changes.",
+        ],
+      },
+      {
+        heading: "Choosing the right extinguisher for the risk",
+        paragraphs: [
+          "The extinguisher has to suit the class of fire the risk can produce. Water and foam suit solid materials, foam and CO2 suit flammable liquids, dry powder and CO2 suit flammable gases and live electrical equipment, and a wet chemical extinguisher is used for cooking oils and fats.",
+          "Putting the wrong type near a risk is worse than having none, because it invites a person to try. A water extinguisher on a burning chip fryer or on live electrical equipment can make the situation far more dangerous.",
+          "The classes below are the standard reference. Match the extinguisher to the class the risk creates, and make sure the people expected to use it have been trained on the type on your site.",
+        ],
+        table: {"head": ["Fire class", "Typical fuel", "Extinguisher that suits it", "Relevant training"], "rows": [["A", "Wood, paper, textiles, rubbish", "Water, foam, dry powder", "Basic Firefighting"], ["B", "Flammable liquids such as petrol and solvents", "Foam, CO2, dry powder", "Basic Firefighting"], ["C", "Flammable gases", "Dry powder, CO2", "Basic Firefighting"], ["D", "Combustible metals", "Specialist dry powder", "Fire Equipment Inspector"], ["F", "Cooking oils and fats", "Wet chemical", "Basic Firefighting"], ["Live electrical equipment", "Electrical fires", "CO2, dry powder", "Basic Firefighting"]]},
+      },
+      {
+        heading: "Inspection and maintenance in practice",
+        paragraphs: [
+          "There is no single service interval written into the OHS Act that applies to every site. The requirement flows from the employer general duty under the Act and the fire risk assessment for the premises, and the equipment supplier and the insurer have their own requirements as well.",
+          "That is the honest position, and it is why a universal rule found online should be treated with care. Many sites tie equipment servicing to their annual insurance and compliance cycle, which is a practical anchor rather than a legal one.",
+          "A workable schedule usually has two layers. Trained staff do regular visual checks, confirming each extinguisher is in place, unobstructed, sealed and showing pressure in the correct range. Then a competent person or service provider handles the deeper inspection and servicing.",
+          "The records matter as much as the work. Each check should be dated and signed, and the file should show what was checked, who checked it and what was found. When an insurer or an inspector asks, the file is the evidence that the duty was taken seriously.",
+        ],
+      },
+      {
+        heading: "Who signs off on equipment",
+        paragraphs: [
+          "The employer carries the legal duty, and in practice it is delegated to a named person who is competent to do it. On many sites that person is the one who has completed the Fire Equipment Inspector course. Naming that person in writing removes the grey area that lets a cupboard sit unchecked for months.",
+          "That person does not have to be a firefighter. They need to know what equipment is on site, what condition it should be in, how to record its state, and when to call in a service provider. It is a record keeping and judgement role as much as a technical one.",
+          "Where the site is large or the risks are unusual, the inspection and servicing work may sit with an outside provider. Even then, someone inside the business has to own the schedule and the file, otherwise the paperwork quietly lapses.",
+        ],
+      },
+      {
+        heading: "What a fire marshal and evacuation team do on the day",
+        paragraphs: [
+          "A fire marshal clears the area, raises the alarm, guides people towards the meeting point and accounts for them. It is a role that depends on training and practice, because in a real fire nobody has time to read a plan.",
+          "Marshals are usually supported by an evacuation team with specific jobs. Someone checks a floor or a wing, someone directs people at the exits, someone holds the meeting point and confirms who has arrived, and someone communicates with the fire service.",
+        ],
+      },
+      {
+        heading: "Emergency evacuation planning",
+        paragraphs: [
+          "An emergency evacuation plan covers how the alarm is raised, who the marshals are, where the meeting point is, and how people are accounted for. It has to account for anyone who cannot self evacuate, including staff or visitors with mobility difficulties.",
+          "That last point is the one most plans miss. A person in a wheelchair, a worker on crutches after an injury, or a visitor who does not know the building needs a named plan, not an assumption that someone will help.",
+          "Drills are what turn the plan into a habit. Run them, record them, and change the plan when the drill shows a weakness. A drill that only confirms everyone knows the front door is not doing much work.",
+        ],
+      },
+      {
+        heading: "The courses and what they cost",
+        paragraphs: [
+          "RSTL Centre runs four one day courses at R650 each. [Basic Firefighting](/courses/basic-firefighting) covers fire behaviour, extinguisher types and practical use. [Fire Marshal](/courses/fire-marshal) covers the marshal role during an evacuation. [Fire Equipment Inspector](/courses/fire-equipment-inspector) covers inspection and record keeping. [Emergency Evacuation Training](/courses/emergency-evacuation-training) covers the plan and the drills.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Does the OHS Act set a fire extinguisher service interval?", a: "No single interval in the Act applies to every site. The requirement flows from the employer general duty, the fire risk assessment, and the equipment supplier and insurer requirements. Confirm the interval that applies to your own premises before you set a schedule." },
+      { q: "How often should extinguishers be serviced?", a: "There is no universal legal interval you can safely copy from a website. Many sites tie servicing to their annual insurance and compliance cycle. Check what your insurer and your equipment supplier require, and build the schedule around those requirements." },
+      { q: "Which extinguisher do I need on site?", a: "It depends on the fire risk. Water and foam suit solids, foam and CO2 suit flammable liquids, dry powder and CO2 suit gases and live electrical equipment, and wet chemical suits cooking oils and fats. The fire risk assessment decides what is needed where." },
+      { q: "What does a fire marshal do?", a: "A fire marshal clears the area, raises the alarm, guides people to the meeting point and accounts for them. Marshals are trained and drilled so the actions happen automatically, because a real evacuation leaves no time to read a plan." },
+      { q: "Do I need a fire risk assessment?", a: "Yes. It identifies what could start a fire, who is at risk and what controls are needed, and it drives the equipment, signage, training and evacuation plan. Without it, equipment and procedures are guesswork rather than decisions." },
+      { q: "What must an evacuation plan include?", a: "It should cover how the alarm is raised, who the marshals are, the meeting point, and how people are accounted for. It must also provide for anyone who cannot self evacuate, including staff or visitors with mobility difficulties." },
+      { q: "What does the fire training cost?", a: "RSTL Centre charges R650 per learner for each one day course: Basic Firefighting, Fire Marshal, Fire Equipment Inspector and Emergency Evacuation Training. Group bookings are negotiable and training can be delivered on site at your premises." },
+    ],
+    closingHeading: "Book fire and evacuation training",
+    courseLinks: [
+      { href: "/courses/basic-firefighting", label: "Basic Firefighting" },
+      { href: "/courses/fire-marshal", label: "Fire Marshal" },
+      { href: "/courses/fire-equipment-inspector", label: "Fire Equipment Inspector" },
+      { href: "/courses/emergency-evacuation-training", label: "Emergency Evacuation Training" },
+      { href: "/courses/ohs-act", label: "OHS Act course" },
     ],
   },
   {

@@ -26,10 +26,10 @@ import sys
 from pathlib import Path
 
 VAULT_ARTICLES = Path(
-    "/mnt/c/Users/Administrator/Documents/Hermes Obsidian/Allegro Digital/Clients/REH Training/Articles"
+    "/mnt/c/Users/Administrator/Documents/Hermes Obsidian/Loadline Studio/Clients/RSTL Centre/Articles"
 )
 # The vault was restructured on 2026-09-21 (REH Training/Articles ->
-# Allegro Digital/Clients/REH Training/Articles). Fall back to the legacy path so an
+# Loadline Studio/Clients/RSTL Centre/Articles). Fall back to the legacy path so an
 # old checkout still builds, but always prefer the current one.
 _LEGACY_VAULT_ARTICLES = Path(
     "/mnt/c/Users/Administrator/Documents/Hermes Obsidian/REH Training/Articles"
@@ -67,6 +67,8 @@ PUBLISHED: list[tuple[str, str]] = [
     ("2026-09-rstl-12-how-to-become-a-safety-officer-south-africa.md", "2026-09-28"),
     ("2026-09-rstl-13-coida-claim-process-employers.md", "2026-09-28"),
     ("2026-09-rstl-14-health-and-safety-training-cost-south-africa.md", "2026-09-28"),
+    ("2026-09-rstl-15-hazchem-dangerous-goods-training-south-africa.md", "2026-12-03"),
+    ("2026-09-rstl-16-fire-equipment-fire-marshal-compliance.md", "2026-12-03"),
 ]
 
 FAQ_HEADINGS = {"frequently asked questions", "faqs"}
