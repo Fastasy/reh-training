@@ -71,42 +71,42 @@ const CATEGORY_CARDS = HOME_CATEGORY_ORDER.map((id) => {
 
 const WHY = [
   {
-    title: "Flexible — Daily Classes",
-    desc: "No waiting for a full class. Daily classes across Midrand, Durban and Mthatha fit around your schedule.",
-    icon: "M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z",
-  },
-  {
-    title: "No Waiting Period",
-    desc: "Book today, train this week. We keep class sizes small so you get practical, hands-on time.",
-    icon: "M13 10V3L4 14h7v7l9-11h-7z",
-  },
-  {
-    title: "Group Discounts",
-    desc: "Training a team? Prices are negotiable based on group size — the more learners, the better the rate.",
+    title: "Group & Team Discounts",
+    desc: "Training a workforce? Prices are negotiable based on group size and frequency — the more learners you book, the better the rate per person.",
     icon: "M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z",
   },
   {
-    title: "Online, On-Site & Centres",
-    desc: "Train at one of our centres, at your premises, or online/blended — wherever your team works.",
+    title: "On-Site & Mobile Training",
+    desc: "We bring the training to your premises — no travel costs, no lost production time. Our mobile medical units also cover Gauteng, Mpumalanga, Limpopo and the Free State.",
     icon: "M3.75 21h16.5M4.5 3h15M5.25 3v18m13.5-18v18M9 6.75h1.5m-1.5 3h1.5m-1.5 3h1.5m3-6H15m-1.5 3H15m-1.5 3H15M9 21v-3.375c0-.621.504-1.125 1.125-1.125h3.75c.621 0 1.125.504 1.125 1.125V21",
+  },
+  {
+    title: "Compliance-Focused Courses",
+    desc: "Every course aligns with SA unit standards and legislation — OHS Act, SANS, COIDA, SHEQ requirements. Your compliance officer gets what they need.",
+    icon: "M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z",
+  },
+  {
+    title: "Daily Classes, No Waiting",
+    desc: "Daily classes across Midrand, Durban and Mthatha with no waiting period. Keep your teams trained and your projects on schedule.",
+    icon: "M13 10V3L4 14h7v7l9-11h-7z",
   },
 ];
 
 const STEPS = [
   {
     n: "01",
-    title: "Email us",
-    desc: "Tell us the course, group size and preferred dates. A training advisor replies fast.",
+    title: "Submit your training needs",
+    desc: "Email us the courses, number of delegates and preferred dates. A training advisor responds fast with options.",
   },
   {
     n: "02",
-    title: "Get your quote & book",
-    desc: "We confirm pricing, delivery mode (on-site, online or centre) and the next available date.",
+    title: "Receive a detailed quote",
+    desc: "We confirm pricing, group discounts, delivery mode (on-site, online or centre) and the next available dates.",
   },
   {
     n: "03",
-    title: "Train & get certified",
-    desc: "Attend your practical course and receive your accredited certificate.",
+    title: "Your team gets certified",
+    desc: "Your team completes the practical training and receives accredited certificates. We handle the admin.",
   },
 ];
 
@@ -146,20 +146,25 @@ export default function Home() {
           <div className="max-w-3xl lg:max-w-none">
             <p className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-brand px-4 py-1.5 text-xs font-bold uppercase tracking-[0.18em] text-white shadow-lg shadow-brand/25 backdrop-blur-sm">
               <span className="h-2 w-2 rounded-full bg-white" aria-hidden />
-              Accredited Health &amp; Safety Courses
+              Accredited Corporate Training Provider
             </p>
-            <h1 className="mt-5 font-display text-4xl leading-[1.1] text-white drop-shadow-[0_3px_20px_rgba(0,0,0,0.7)] sm:text-5xl lg:whitespace-nowrap lg:text-6xl">
-              We Make Workplace{" "}
+            <h1 className="mt-5 font-display text-4xl leading-[1.1] text-white drop-shadow-[0_3px_20px_rgba(0,0,0,0.7)] sm:text-5xl lg:text-6xl">
+              Workforce Safety Training{" "}
               <span className="whitespace-nowrap text-brand [text-shadow:0_0_18px_rgba(226,28,20,0.85),0_2px_12px_rgba(0,0,0,0.65)]">
-                Safety&nbsp;Easy
+                for Your&nbsp;Company
               </span>
             </h1>
+            <p className="mt-4 max-w-2xl text-lg leading-relaxed text-cream/80">
+              Accredited health and safety training for South African companies.
+              On-site at your premises or at our centres in Midrand, Durban and Mthatha.
+              Daily classes, group rates, full compliance with SA unit standards.
+            </p>
           </div>
 
           {/* CTAs — bottom right of the hero */}
           <div className="flex flex-col gap-3 sm:flex-row sm:justify-end">
             <a
-              href="mailto:info@rehtraining.co.za?subject=Training%20Quotation%20Request"
+              href="mailto:info@rehtraining.co.za?subject=Corporate%20Training%20Quotation%20Request"
               data-booking
               className="inline-flex min-h-13 items-center justify-center gap-2 rounded-xl bg-brand px-7 py-3.5 text-base font-bold text-white shadow-xl shadow-brand/25 transition-all hover:-translate-y-0.5 hover:bg-brand-dark"
             >
@@ -167,14 +172,14 @@ export default function Home() {
               <rect x="3" y="5" width="18" height="14" rx="2" />
               <path d="M3 7l9 6 9-6" />
             </svg>
-              Request a Quote
+              Request a Corporate Quote
             </a>
-            <a
+            <Link
               href="/courses"
               className="inline-flex min-h-13 items-center justify-center rounded-xl border-2 border-white/40 px-7 py-3.5 text-base font-bold text-white transition-colors hover:border-white hover:bg-white hover:text-charcoal"
             >
-              View Price List
-            </a>
+              View Course Catalogue
+            </Link>
           </div>
         </div>
       </section>
@@ -274,13 +279,76 @@ export default function Home() {
         </div>
       </section>
 
+      {/* ============ CORPORATE & TEAM TRAINING ============ */}
+      <section className="bg-navy py-16 text-cream lg:py-24">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-14">
+            <div>
+              <p className="text-xs font-bold uppercase tracking-[0.22em] text-brand">For Companies</p>
+              <h2 className="mt-3 font-display text-3xl leading-tight text-white sm:text-4xl">
+                Corporate &amp; Team Training — On-Site or at Our Centres
+              </h2>
+              <p className="mt-4 leading-relaxed text-cream/75">
+                Whether you need to train one SHE rep or your entire site team, we make it
+                straightforward. On-site training at your premises across South Africa, at our
+                centres in Midrand, Durban and Mthatha, or online — whatever keeps your
+                operations running.
+              </p>
+              <ul className="mt-6 space-y-3">
+                {[
+                  "On-site delivery nationwide — no travel costs for your team",
+                  "Bulk booking discounts for groups of 5 or more",
+                  "Training matrix management for compliance audits",
+                  "Courses aligned with SA unit standards & SHEQ requirements",
+                  "Same-day certification and digital certificate delivery",
+                ].map((item) => (
+                  <li key={item} className="flex items-start gap-3 text-cream/80">
+                    <svg className="mt-0.5 h-5 w-5 shrink-0 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
+                      <path d="M20 6L9 17l-5-5" />
+                    </svg>
+                    {item}
+                  </li>
+                ))}
+              </ul>
+              <a
+                href="mailto:info@rehtraining.co.za?subject=Corporate%20Training%20Quotation%20Request"
+                data-booking
+                className="mt-8 inline-flex min-h-13 items-center justify-center gap-2 rounded-xl bg-brand px-7 py-3.5 text-base font-bold text-white shadow-lg shadow-brand/25 transition-all hover:-translate-y-0.5 hover:bg-brand-dark"
+              >
+                <svg className="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                  <rect x="3" y="5" width="18" height="14" rx="2" />
+                  <path d="M3 7l9 6 9-6" />
+                </svg>
+                Enquire for Your Team
+              </a>
+            </div>
+            <div className="rounded-2xl border border-white/10 bg-white/5 p-8">
+              <h3 className="font-display text-xl text-white">Industries We Train</h3>
+              <div className="mt-5 grid gap-4 sm:grid-cols-2">
+                {[
+                  { i: "Construction & Engineering", d: "Scaffolding, heights, plant ops, SHE rep, risk assessment" },
+                  { i: "Mining & Resources", d: "Safety officer, confined space, HIRA, hazardous materials" },
+                  { i: "Manufacturing & Warehousing", d: "Forklift, first aid, emergency response, machinery safety" },
+                  { i: "Government & Municipalities", d: "OHS Act compliance, fire marshal, flagman, COIDA" },
+                ].map((ind) => (
+                  <div key={ind.i} className="rounded-xl border border-white/10 bg-white/[0.04] p-4">
+                    <p className="text-sm font-bold text-white">{ind.i}</p>
+                    <p className="mt-1 text-xs text-cream/65">{ind.d}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* ============ WHY RSTL ============ */}
       <section className="bg-charcoal py-16 text-cream lg:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <SectionHeading
             eyebrow="Why RSTL Centre"
-            title="Training That Fits Your Business"
-            sub="We specialise in industry-recognised health and safety courses designed to empower individuals and organisations — led by experts, with practical outcomes."
+            title="Why Companies Choose Us"
+            sub="Industry-recognised health and safety training led by experts — flexible delivery, group rates, and full compliance with SA legislation."
             dark
             center
           />
@@ -487,8 +555,8 @@ export default function Home() {
       <section className="bg-cream py-16 lg:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <SectionHeading
-            eyebrow="Simple Process"
-            title="Book Training in 3 Steps"
+            eyebrow="For Companies & Individuals"
+            title="Book Your Team&apos;s Training in 3 Steps"
             center
           />
           <div className="mt-12 grid gap-8 md:grid-cols-3">
@@ -502,7 +570,7 @@ export default function Home() {
           </div>
           <div className="mt-10 text-center">
             <a
-              href="mailto:info@rehtraining.co.za?subject=Training%20Quotation%20Request"
+              href="mailto:info@rehtraining.co.za?subject=Corporate%20Training%20Quotation%20Request"
               data-booking
               className="inline-flex min-h-13 items-center justify-center gap-2 rounded-xl bg-brand px-8 py-3.5 text-base font-bold text-white shadow-lg shadow-brand/25 transition-colors hover:bg-brand-dark"
             >
@@ -510,7 +578,7 @@ export default function Home() {
                 <rect x="3" y="5" width="18" height="14" rx="2" />
                 <path d="M3 7l9 6 9-6" />
               </svg>
-              Request a Quote
+              Get a Corporate Quote
             </a>
           </div>
         </div>
@@ -548,8 +616,8 @@ export default function Home() {
 
       {/* ============ FINAL CTA ============ */}
       <CTABand
-        title="Ready to Make Your Workplace Safer?"
-        sub="Email us for a quote today — daily classes, group discounts and no waiting period."
+        title="Ready to Train Your Workforce?"
+        sub="Email us for a corporate quote today — on-site training, group discounts and daily classes with no waiting period."
       />
     </>
   );

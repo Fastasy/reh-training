@@ -6,11 +6,11 @@ import { breadcrumbSchema, contactPageSchema, graph, organizationSchema } from "
 const DESCRIPTION = `Contact ${SITE.name} for quotes and bookings: email ${SITE.email}, call ${SITE.phoneDisplay}, or visit our Midrand, Durban or Mthatha training centres.`;
 
 export const metadata: Metadata = {
-  title: "Contact Us — Request a Quote",
+  title: "Contact Us — Corporate Training Quotes",
   description: DESCRIPTION,
   alternates: { canonical: "/contact" },
   openGraph: {
-    title: `Contact Us — Request a Quote | ${SITE.name}`,
+    title: `Contact Us — Corporate Training Quotes | ${SITE.name}`,
     description: DESCRIPTION,
     url: `${SITE.url}/contact`,
     siteName: SITE.name,
@@ -39,13 +39,13 @@ const BRANCHES = [
   {
     city: "Johannesburg Branch",
     address: "14 Douglas Road, Glen Austin, Midrand, Johannesburg, 1685",
-    phones: ["061 580 7967", "010 746 6954"],
+    phones: ["078 045 2852"],
     map: "https://www.google.com/maps/search/?api=1&query=14+Douglas+Road+Glen+Austin+Midrand",
   },
   {
     city: "Durban Branch",
     address: "62 Lilian Ngoyi Street, Windermere, Durban",
-    phones: ["076 934 6783", "010 746 6954"],
+    phones: ["078 045 2852"],
     map: "https://www.google.com/maps/search/?api=1&query=62+Lilian+Ngoyi+Street+Windermere+Durban",
   },
   {
@@ -67,11 +67,11 @@ export default function ContactPage() {
           <div className="max-w-3xl">
             <p className="text-xs font-bold uppercase tracking-[0.22em] text-brand">Contact Us</p>
             <h1 className="mt-3 font-display text-4xl leading-tight text-charcoal sm:text-5xl">
-              Training Quotation Request
+              Corporate Training Quotation Request
             </h1>
             <p className="mt-4 text-lg leading-relaxed text-charcoal/75">
-              Submit your details and one of our training advisors will contact you to assist with
-              information or bookings — fast, via email.
+              Submit your team&apos;s training needs and one of our training advisors will respond
+              with pricing, group discounts and available dates — fast, via email.
             </p>
           </div>
         </div>
@@ -86,7 +86,7 @@ export default function ContactPage() {
               {/* direct contact cards */}
               <div className="mt-8 grid gap-4 sm:grid-cols-2">
                 <a
-                  href="https://wa.me/27615807967"
+                  href={`https://wa.me/${SITE.whatsapp}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-4 rounded-2xl border border-line bg-paper p-5 transition-colors hover:border-brand/40"
@@ -98,11 +98,11 @@ export default function ContactPage() {
                   </span>
                   <div>
                     <p className="text-sm text-charcoal/60">WhatsApp</p>
-                    <p className="font-bold text-charcoal">061 580 7967</p>
+                    <p className="font-bold text-charcoal">{SITE.whatsappDisplay}</p>
                   </div>
                 </a>
                 <a
-                  href="tel:+27107466954"
+                  href={`tel:${SITE.phone}`}
                   className="flex items-center gap-4 rounded-2xl border border-line bg-paper p-5 transition-colors hover:border-brand/40"
                 >
                   <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-soft text-brand">
@@ -112,7 +112,7 @@ export default function ContactPage() {
                   </span>
                   <div>
                     <p className="text-sm text-charcoal/60">Phone</p>
-                    <p className="font-bold text-charcoal">010 746 6954</p>
+                    <p className="font-bold text-charcoal">{SITE.phoneDisplay}</p>
                   </div>
                 </a>
               </div>
@@ -134,8 +134,8 @@ export default function ContactPage() {
                         {p}
                       </a>
                     ))}
-                    <a href="mailto:info@rehtraining.co.za" className="block font-semibold text-charcoal transition-colors hover:text-brand">
-                      info@rehtraining.co.za
+                    <a href={`mailto:${SITE.email}`} className="block font-semibold text-charcoal transition-colors hover:text-brand">
+                      {SITE.email}
                     </a>
                   </div>
                   <a

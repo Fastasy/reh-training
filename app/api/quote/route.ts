@@ -3,25 +3,14 @@ import { list, get, put } from "@vercel/blob";
 import { isEmailConfigured, sendLeadEmail } from "@/lib/email";
 import type { LeadRecord } from "@/lib/leads";
 
-// Quote API -- server-side lead capture + office notification.
+// Quote API — server-side lead capture + office notification.
 //
-// Two problems this solves, in order of severity.
-//
-// 1. (2026-09-10) Before this route existed the booking modal and the contact-page form
-//    only opened a mailto: link. That made "a conversion" mean "the visitor's mail
-//    client opened", which is not a lead: nothing was recorded anywhere, and if their
-//    mail app failed the enquiry was lost with no trace. Now the form POSTs here first,
-//    the lead is stored in Vercel Blob, and only a 201 response fires the quote_request
-//    conversion that Google Ads bids on.
-//
-// 2. (2026-10-05) Storing the lead was not the same as telling anyone about it. The
-//    client still depended entirely on the visitor's device having a mail app and
-//    pressing send, so his enquiries arrived by luck. Now the office is emailed
-//    directly from the server (via after(), so the visitor never waits on it) and the
-//    mailto: handoff in the browser is only a fallback for a failed store.
+// 1. Lead is stored in Vercel Blob so it is never lost.
+// 2. The office is emailed via Migadu SMTP (after(), visitor never waits).
+// 3. Front-end only shows the mailto: fallback if the server could not send.
 //
 // POST /api/quote -> store a lead (honeypot + validation) and email the office
-// GET  /api/quote -> list stored leads; requires Authorization: Bearer $QUOTE...OKEN
+// GET  /api/quote -> list stored leads; requires Authorization: Bearer ****
 
 type QuoteRecord = LeadRecord;
 
@@ -42,12 +31,9 @@ function isValidPhone(v: string): boolean {
 
 function isAuthorised(req: Request): boolean {
   const expected = process.env.QUOTE_ADMIN_TOKEN;
-  // Fail closed: an unset token means nobody can read the leads endpoint rather
-  // than everybody can.
   if (!expected) return false;
   const header = req.headers.get("authorization") || "";
   const token = header.startsWith("Bearer ") ? header.slice(7) : "";
-  // Length check first so the comparison does not leak length via timing.
   return token.length === expected.length && token === expected;
 }
 
@@ -102,14 +88,10 @@ export async function POST(req: Request) {
   if (!isValidPhone(phone)) {
     return NextResponse.json({ error: "a valid phone number is required" }, { status: 400 });
   }
-  // Email is optional: the contact-page form collects a phone number, not an
-  // address. Validate it only when it is actually supplied.
   if (email && !isValidEmail(email)) {
     return NextResponse.json({ error: "enter a valid email address" }, { status: 400 });
   }
 
-  // Normalise the course rows. The booking modal sends a list of {course, count};
-  // the contact-page form sends a single course string.
   const rawCourses = Array.isArray(body.courses) ? body.courses : [];
   const courses: LeadRecord["courses"] = rawCourses
     .map((r) => {
@@ -155,27 +137,22 @@ export async function POST(req: Request) {
       addRandomSuffix: false,
     });
   } catch (e) {
-    // 502 tells the client to fire quote_request_unconfirmed instead of a
-    // conversion: the visitor still gets their email handoff, but we must not
-    // report a lead we never stored.
     console.error("quote POST failed", e);
     return NextResponse.json({ error: "failed to save lead" }, { status: 502 });
   }
 
-  // The lead is safe on disk. Now tell the office -- but after the response, so a slow
-  // or failing mail provider can never delay the visitor's confirmation screen or turn
-  // a stored lead into an error. Failures are logged; the record is in Blob either way.
+  // The lead is safe in Blob. Now notify the office via Migadu SMTP — after the
+  // response so a slow or failing mail provider never delays the visitor's
+  // confirmation or turns a stored lead into an error.
   if (isEmailConfigured()) {
     after(() => sendLeadEmail(rec));
   } else {
     console.warn(
-      `lead ${rec.id}: stored, but RESEND_API_KEY is unset so the office was not emailed`
+      `lead ${rec.id}: stored, but MIGADU_SMTP_USERNAME/PASSWORD are unset — ` +
+        "the office was not emailed. The front-end will fall back to the mailto: handoff."
     );
   }
 
-  // `email` reports whether a notification is wired up at all, which is what the client
-  // needs to decide what to say. The send itself is not awaited, so its outcome cannot
-  // be reported here -- Vercel logs carry it.
   return NextResponse.json(
     { ok: true, id: rec.id, email: isEmailConfigured() ? "queued" : "not_configured" },
     { status: 201 }

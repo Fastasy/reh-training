@@ -205,7 +205,7 @@ export const HOME_POPULAR_COURSES = POPULAR_ORDER.map((name) => {
 
 export const COURSE_COUNT = ALL_COURSES.length;
 
-export const RSTL_EMAIL = "info@rehtraining.co.za";
+export const RSTL_EMAIL = "info@rstlcentre.co.za";
 
 export function emailQuoteLink(courseName?: string): string {
   const subject = courseName

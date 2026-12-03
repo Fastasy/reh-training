@@ -62,7 +62,7 @@ export default function CoursesPage() {
             <div className="min-w-0">
             <p className="text-xs font-bold uppercase tracking-[0.22em] text-brand">Health &amp; Safety Courses</p>
             <h1 className="mt-3 font-display text-4xl leading-tight text-charcoal sm:text-5xl">
-              Let&apos;s Find the Right Safety Course for You
+              Find the Right Safety Training for Your Team
             </h1>
             <p className="mt-4 text-lg leading-relaxed text-charcoal/75">
               Explore more than {COURSE_COUNT} hands-on courses tailored to South African
@@ -70,7 +70,7 @@ export default function CoursesPage() {
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               <a
-                href="mailto:info@rehtraining.co.za?subject=Training%20Quotation%20Request"
+                href="mailto:info@rehtraining.co.za?subject=Corporate%20Training%20Quotation%20Request"
                 data-booking
                 className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-brand px-6 py-3 text-sm font-bold text-white shadow-lg shadow-brand/25 transition-colors hover:bg-brand-dark"
               >
@@ -81,7 +81,7 @@ export default function CoursesPage() {
                 Request a Quote
               </a>
               <span className="inline-flex min-h-12 items-center rounded-xl border border-line bg-paper px-5 text-sm text-charcoal/85">
-                Accredited training · Certificates issued
+                Group rates available &middot; On-site delivery
               </span>
             </div>
             </div>
@@ -129,8 +129,8 @@ export default function CoursesPage() {
       </div>
 
       <CTABand
-        title="Don't See Your Course?"
-        sub="We deliver a wide range of additional training — message us and we'll find the right course and price for your team."
+        title="Need a Course We Haven't Listed?"
+        sub="We deliver a wide range of additional training — message us and we will find the right course and pricing for your team."
       />
     </>
   );

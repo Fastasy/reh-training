@@ -12,6 +12,7 @@ import {
 import CourseSelect from "./CourseSelect";
 import { RSTL_EMAIL } from "@/lib/courses";
 import { pushEvent } from "@/lib/analytics";
+import { SITE } from "@/lib/site";
 
 type BookingContextType = {
   openBooking: (course?: string) => void;
@@ -264,10 +265,10 @@ export function BookingProvider({ children }: { children: ReactNode }) {
         >
           <div className="sticky top-0 z-10 flex items-center justify-between gap-4 border-b border-line bg-paper px-6 py-4">
             <div>
-              <h2 className="font-display text-xl text-charcoal">Request a Booking Quotation</h2>
+              <h2 className="font-display text-xl text-charcoal">Request a Corporate Quote</h2>
               <p className="text-xs text-charcoal/60">
-                We&apos;ll email your details straight to our training advisors at{" "}
-                <span className="font-semibold text-charcoal">{RSTL_EMAIL}</span>. A quotation follows fast.
+                We&apos;ll email your team&apos;s requirements straight to our training advisors at{" "}
+                <span className="font-semibold text-charcoal">{RSTL_EMAIL}</span>. A corporate quotation follows fast.
               </p>
             </div>
             <button
@@ -298,8 +299,8 @@ export function BookingProvider({ children }: { children: ReactNode }) {
                   <>
                     Your details are with our training advisors and a quotation is on its
                     way. If it&apos;s urgent, call{" "}
-                    <a href="tel:+271****6954" onClick={(e) => e.stopPropagation()} className="font-semibold text-brand">
-                      010 746 6954
+                    <a href={`tel:${SITE.phone}`} onClick={(e) => e.stopPropagation()} className="font-semibold text-brand">
+                      {SITE.phoneDisplay}
                     </a>
                     .
                   </>
@@ -537,8 +538,7 @@ export function BookingProvider({ children }: { children: ReactNode }) {
               </button>
               <p className="text-center text-xs text-charcoal/50">
                 Prefer to talk? Call{" "}
-                <a href="tel:+27107466954" className="font-semibold text-charcoal/80">010 746 6954</a> (Midrand) ·{" "}
-                <a href="tel:+27769346783" className="font-semibold text-charcoal/80">076 934 6783</a> (Durban) · <a href="tel:+27780452852" className="font-semibold text-charcoal/80">078 045 2852</a> (Mthatha)
+                <a href={`tel:${SITE.phone}`} className="font-semibold text-charcoal/80">{SITE.phoneDisplay}</a>
               </p>
             </form>
           )}

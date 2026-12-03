@@ -39,7 +39,7 @@ const site = {
 
 const TITLE_DEFAULT = "Accredited Health & Safety Training | RSTL Centre";
 const DESCRIPTION =
-  "Accredited health and safety training, occupational medicals and soft skills in Midrand, Durban and Mthatha. 94 courses, published prices, daily classes.";
+  "Accredited health and safety training, occupational medicals and soft skills for South African companies. On-site training nationwide and centres in Midrand, Durban and Mthatha. 94 courses, group rates, daily classes.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),

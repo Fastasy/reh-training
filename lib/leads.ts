@@ -32,8 +32,8 @@ export type LeadRecord = {
  * Outcome of trying to notify the office about a lead.
  *
  * `skipped_not_configured` is deliberately distinct from `failed`: the first means no
- * mail credentials are set up yet (safe, expected before launch), the second means we
- * tried to send and Resend said no (needs attention).
+ * Migadu SMTP credentials are set up yet (safe, expected before launch), the second
+ * means we tried to send and Migadu SMTP said no (needs attention).
  */
 export type LeadEmailStatus = "sent" | "skipped_not_configured" | "failed";
 

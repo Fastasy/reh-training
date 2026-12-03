@@ -4,6 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { SITE } from "@/lib/site";
 
 const NAV = [
   { href: "/", label: "Home" },
@@ -33,8 +34,8 @@ export default function Header() {
             <span className="hidden lg:inline">Midrand, Durban &amp; Mthatha · Daily classes, no waiting period</span>
           </div>
           <div className="flex items-center gap-5">
-            <a href="tel:+27107466954" className="hover:text-white">
-              010 746 6954
+            <a href={`tel:${SITE.phone}`} className="hover:text-white">
+              {SITE.phoneDisplay}
             </a>
             <a href="mailto:info@rehtraining.co.za" className="hover:text-white">
               info@rehtraining.co.za

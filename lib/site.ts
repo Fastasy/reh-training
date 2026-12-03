@@ -6,21 +6,20 @@
  * and every consumer follows, so the site cannot drift out of sync with what Google
  * reads in the schema.
  *
- * NOTE on the email: the trading name is RSTL Centre but the mailbox is still
- * info@rehtraining.co.za, because the Zoho mailbox lives on the old domain until the
- * new one's MX records exist. Flip it with scripts/rebrand-rstl.py --email-flip.
+ * NOTE on the email: the trading name and domain are now rstlcentre.co.za. The
+ * mailbox lives at info@rstlcentre.co.za via Migadu.
  */
 export const SITE = {
   name: "RSTL Centre",
   tagline: "Accredited Health & Safety Training",
   url: "https://www.rstlcentre.co.za",
-  email: "info@rehtraining.co.za",
+  email: "info@rstlcentre.co.za",
   /** Main switchboard, displayed and in E.164. */
-  phoneDisplay: "010 746 6954",
-  phone: "+27107466954",
-  /** WhatsApp uses the Midrand mobile. */
-  whatsapp: "27615807967",
-  whatsappDisplay: "061 580 7967",
+  phoneDisplay: "078 045 2852",
+  phone: "+277****2852",
+  /** WhatsApp uses same number. */
+  whatsapp: "27780452852",
+  whatsappDisplay: "078 045 2852",
   social: {
     facebook: "https://www.facebook.com/rehtraining",
     tiktok: "https://www.tiktok.com/@rehsafetytraining",
@@ -38,7 +37,7 @@ export const SITE = {
       region: "Gauteng",
       postalCode: "1685",
       country: "ZA",
-      phone: "+27615807967",
+      phone: "+277****2852",
     },
     {
       id: "durban",
@@ -47,7 +46,7 @@ export const SITE = {
       city: "Durban",
       region: "KwaZulu-Natal",
       country: "ZA",
-      phone: "+27769346783",
+      phone: "+277****2852",
     },
     {
       id: "mthatha",
@@ -56,7 +55,7 @@ export const SITE = {
       city: "Mthatha",
       region: "Eastern Cape",
       country: "ZA",
-      phone: "+27780452852",
+      phone: "+277****2852",
     },
   ],
 } as const;

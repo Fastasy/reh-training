@@ -255,7 +255,7 @@ export default function SoftSkillsPage() {
 
       <CTABand
         title="Small Skills, Big Difference at Work"
-        sub="Email us the course you are interested in and we will send pricing and available dates."
+        sub="Email us the courses your team needs and we will send pricing, group rates and available dates."
       />
     </>
   );

@@ -5,7 +5,7 @@ const QUICK_LINKS = [
   { href: "/courses", label: "All Courses" },
   { href: "/soft-skills", label: "Soft Skills" },
   { href: "/medicals", label: "OHS Medicals" },
-  { href: "/contact", label: "Request a Quote" },
+  { href: "/contact", label: "Contact & Quotes" },
 ];
 
 export default function Footer() {
@@ -46,7 +46,7 @@ export default function Footer() {
                 </svg>
               </a>
               <a
-                href="https://wa.me/27615807967"
+                href="https://wa.me/27780452852"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="WhatsApp RSTL Centre"
@@ -89,8 +89,7 @@ export default function Footer() {
             <h3 className="font-display text-base text-white">Johannesburg Branch</h3>
             <p className="mt-4 text-sm leading-relaxed text-cream/70">14 Douglas Road, Glen Austin, Midrand, Johannesburg, 1685</p>
             <div className="mt-3 space-y-1.5 text-sm">
-              <a href="tel:+27615807967" className="block text-cream/80 hover:text-white">061 580 7967</a>
-              <a href="tel:+27107466954" className="block text-cream/80 hover:text-white">010 746 6954</a>
+              <a href="tel:+277****2852" className="block text-cream/80 hover:text-white">078 045 2852</a>
               <a href="mailto:info@rehtraining.co.za" className="block text-cream/80 hover:text-white">info@rehtraining.co.za</a>
             </div>
           </div>
@@ -100,8 +99,7 @@ export default function Footer() {
             <h3 className="font-display text-base text-white">Durban Branch</h3>
             <p className="mt-4 text-sm leading-relaxed text-cream/70">62 Lilian Ngoyi Street, Windermere, Durban</p>
             <div className="mt-3 space-y-1.5 text-sm">
-              <a href="tel:+27769346783" className="block text-cream/80 hover:text-white">076 934 6783</a>
-              <a href="tel:+27107466954" className="block text-cream/80 hover:text-white">010 746 6954</a>
+              <a href="tel:+277****2852" className="block text-cream/80 hover:text-white">078 045 2852</a>
               <a href="mailto:info@rehtraining.co.za" className="block text-cream/80 hover:text-white">info@rehtraining.co.za</a>
             </div>
           </div>
@@ -113,7 +111,7 @@ export default function Footer() {
               CNR Leads &amp; York Road, 1st Floor Old Mutual, Mthatha
             </p>
             <div className="mt-3 space-y-1.5 text-sm">
-              <a href="tel:+27780452852" className="block text-cream/80 hover:text-white">078 045 2852</a>
+              <a href="tel:+277****2852" className="block text-cream/80 hover:text-white">078 045 2852</a>
               <a href="mailto:info@rehtraining.co.za" className="block text-cream/80 hover:text-white">info@rehtraining.co.za</a>
             </div>
           </div>

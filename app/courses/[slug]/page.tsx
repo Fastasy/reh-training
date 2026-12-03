@@ -516,7 +516,7 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
 
       <CTABand
         title={`Ready to book ${course.name}?`}
-        sub="Email us for pricing, dates and group discounts. A training advisor responds fast."
+        sub="Email us for pricing, group discounts and available dates. A training advisor responds fast."
       />
     </>
   );

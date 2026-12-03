@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { RSTL_EMAIL } from "@/lib/courses";
 import { pushEvent } from "@/lib/analytics";
+import { SITE } from "@/lib/site";
 
 const COURSE_OPTIONS = [
   "Working at Heights",
@@ -35,7 +36,7 @@ export default function QuoteForm() {
     // Only used on the fallback path: if the API is unreachable we hand this to the
     // visitor's mail client. When the API works the server sends the email itself, so
     // the office no longer depends on the visitor having a mail app at all.
-    const subject = `Training Quotation Request - ${course}`;
+    const subject = `Corporate Training Quotation Request - ${course}`;
     const text = [
       "Hi RSTL Centre,",
       "",
@@ -123,8 +124,8 @@ export default function QuoteForm() {
             <>
               Your details are with our training advisors and a quotation is on its way.
               If it is urgent, call{" "}
-              <a href="tel:+271****6954" className="font-semibold text-brand">
-                010 746 6954
+              <a href={`tel:${SITE.phone}`} className="font-semibold text-brand">
+                {SITE.phoneDisplay}
               </a>
               .
             </>
@@ -166,9 +167,9 @@ export default function QuoteForm() {
         />
       </div>
 
-      <h3 className="font-display text-xl text-charcoal">Request a Quote</h3>
+      <h3 className="font-display text-xl text-charcoal">Request a Corporate Quote</h3>
       <p className="text-sm text-charcoal/70">
-        Send your details and one of our training advisors will respond with pricing and available dates.
+        Send your team&apos;s requirements and one of our training advisors will respond with pricing, group rates and available dates.
       </p>
 
       <div>
@@ -245,8 +246,7 @@ export default function QuoteForm() {
         Send Request
       </button>
       <p className="text-center text-xs text-charcoal/50">
-        Prefer to call? <a href="tel:+27107466954" className="font-semibold text-charcoal/80">010 746 6954</a> (Midrand) ·{" "}
-        <a href="tel:+27769346783" className="font-semibold text-charcoal/80">076 934 6783</a> (Durban) · <a href="tel:+27780452852" className="font-semibold text-charcoal/80">078 045 2852</a> (Mthatha)
+        Prefer to call? <a href={`tel:${SITE.phone}`} className="font-semibold text-charcoal/80">{SITE.phoneDisplay}</a>
       </p>
     </form>
   );
