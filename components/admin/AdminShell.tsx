@@ -12,6 +12,16 @@ const NAV = [
     icon: <path d="M4 13h6V4H4v9Zm0 7h6v-5H4v5Zm8 0h8V11h-8v9Zm0-16v5h8V4h-8Z" />,
   },
   {
+    href: "/admin/leads",
+    label: "Leads",
+    icon: (
+      <>
+        <path d="M4 6h16v12H4z" />
+        <path d="M4 8l8 5 8-5" />
+      </>
+    ),
+  },
+  {
     href: "/admin/articles",
     label: "Articles",
     icon: (

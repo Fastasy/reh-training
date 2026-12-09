@@ -1,6 +1,7 @@
 import { NextResponse, after } from "next/server";
-import { list, get, put } from "@vercel/blob";
+import { put } from "@vercel/blob";
 import { isEmailConfigured, sendLeadEmail } from "@/lib/email";
+import { listLeads } from "@/lib/leads-store";
 import type { LeadRecord } from "@/lib/leads";
 
 // Quote API — server-side lead capture + office notification.
@@ -10,7 +11,7 @@ import type { LeadRecord } from "@/lib/leads";
 // 3. Front-end only shows the mailto: fallback if the server could not send.
 //
 // POST /api/quote -> store a lead (honeypot + validation) and email the office
-// GET  /api/quote -> list stored leads; requires Authorization: Bearer ****
+// GET  /api/quote -> list stored leads; requires Authorization: Bearer ***
 
 type QuoteRecord = LeadRecord;
 
@@ -42,25 +43,11 @@ export async function GET(req: Request) {
     return NextResponse.json({ error: "unauthorised" }, { status: 401 });
   }
 
-  try {
-    const { blobs } = await list({ prefix: "leads/", limit: 1000 });
-    const leads: QuoteRecord[] = [];
-    for (const b of blobs) {
-      try {
-        const result = await get(b.url, { access: "private" });
-        if (!result) continue;
-        const text = await new Response(result.stream).text();
-        leads.push(JSON.parse(text) as QuoteRecord);
-      } catch {
-        // skip unreadable/corrupt lead blobs
-      }
-    }
-    leads.sort((a, b) => (a.created_at < b.created_at ? 1 : -1));
-    return NextResponse.json({ count: leads.length, leads });
-  } catch (e) {
-    console.error("quote GET failed", e);
+  const result = await listLeads();
+  if (!result.ok) {
     return NextResponse.json({ error: "failed to load leads" }, { status: 502 });
   }
+  return NextResponse.json({ count: result.leads.length, leads: result.leads });
 }
 
 export async function POST(req: Request) {

@@ -171,6 +171,12 @@ export default async function AdminOverview({
             Quotes, calls, WhatsApp, email and booking CTA clicks — the site&apos;s own lead
             events as received by Google Analytics.
           </p>
+          <Link
+            href="/admin/leads"
+            className="mt-3 inline-block text-xs font-semibold text-charcoal underline decoration-line underline-offset-4 transition-colors hover:decoration-charcoal"
+          >
+            View stored leads
+          </Link>
         </Panel>
       </div>
 
