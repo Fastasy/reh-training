@@ -9,7 +9,7 @@
  * Never log a record: these hold personal data (names, phone numbers, email addresses).
  */
 
-import { get, list } from "@vercel/blob";
+import { del, get, list, put } from "@vercel/blob";
 import type { LeadRecord } from "@/lib/leads";
 
 const PREFIX = "leads/";
@@ -80,4 +80,116 @@ export function summariseLeads(leads: LeadRecord[]): {
   const topCourse = [...counts.entries()].sort((a, b) => b[1] - a[1])[0];
 
   return { total: leads.length, last30, topCourse };
+}
+
+// ───────────────────────── CRM overlay ─────────────────────────
+//
+// Leads themselves are append-only records (written once, never rewritten). The "has he
+// contacted this one?" state is a MUTABLE OVERLAY held as a small JSON document, keyed by
+// lead id, so the original enquiry is never touched.
+//
+// Each save writes a NEW, uniquely-named blob and reads back the newest, rather than
+// overwriting one pathname. Overwriting a path is served stale from Vercel's CDN (a blob is
+// cached for a month by default, and read-modify-write against a stale copy silently
+// corrupts the document) — measured directly against the store on 2026-12-09. A fresh
+// pathname has no cache entry, so a save is visible on the very next read. Older versions
+// are pruned to the newest three.
+
+export const LEAD_STATUSES = ["new", "contacted", "won", "lost"] as const;
+export type LeadStatus = (typeof LEAD_STATUSES)[number];
+
+export const LEAD_STATUS_LABEL: Record<LeadStatus, string> = {
+  new: "New",
+  contacted: "Contacted",
+  won: "Won",
+  lost: "Lost",
+};
+
+export type LeadState = { status: LeadStatus; updatedAt: string };
+export type LeadStateMap = Record<string, LeadState>;
+
+const STATE_PREFIX = "lead-state/";
+const KEEP_VERSIONS = 3;
+
+export function isLeadStatus(value: unknown): value is LeadStatus {
+  return typeof value === "string" && (LEAD_STATUSES as readonly string[]).includes(value);
+}
+
+export function isLeadId(value: unknown): value is string {
+  return typeof value === "string" && /^[A-Za-z0-9-]{1,64}$/.test(value);
+}
+
+function newestFirst<T extends { uploadedAt: Date | string }>(blobs: T[]): T[] {
+  return [...blobs].sort(
+    (a, b) => new Date(b.uploadedAt).getTime() - new Date(a.uploadedAt).getTime(),
+  );
+}
+
+/** Read the CRM overlay. A missing document simply means nothing has been actioned yet. */
+export async function readLeadStates(): Promise<LeadStateMap> {
+  try {
+    const { blobs } = await list({ prefix: STATE_PREFIX, limit: 100 });
+    if (blobs.length === 0) return {};
+    const res = await get(newestFirst(blobs)[0].url, { access: "private" });
+    if (!res) return {};
+    const text = await new Response(res.stream).text();
+    if (!text) return {};
+    const parsed = JSON.parse(text) as LeadStateMap;
+    return parsed && typeof parsed === "object" ? parsed : {};
+  } catch (error) {
+    console.error(
+      "readLeadStates failed",
+      error instanceof Error ? error.message : String(error),
+    );
+    return {};
+  }
+}
+
+/** Set one lead's status and persist the overlay as a new version. */
+export async function setLeadStatus(
+  id: string,
+  status: LeadStatus,
+): Promise<{ ok: true; states: LeadStateMap } | { ok: false; error: string }> {
+  try {
+    const states = await readLeadStates();
+    return await writeLeadStates({ ...states, [id]: { status, updatedAt: new Date().toISOString() } });
+  } catch (error) {
+    console.error(
+      "setLeadStatus failed",
+      error instanceof Error ? error.message : String(error),
+    );
+    return { ok: false, error: "Could not save the lead status." };
+  }
+}
+
+/** Persist the whole overlay as a fresh version, then prune older ones. */
+export async function writeLeadStates(
+  states: LeadStateMap,
+): Promise<{ ok: true; states: LeadStateMap } | { ok: false; error: string }> {
+  try {
+    const name = `${STATE_PREFIX}state-${Date.now()}-${Math.random().toString(36).slice(2, 8)}.json`;
+    await put(name, JSON.stringify(states), {
+      access: "private",
+      contentType: "application/json",
+      addRandomSuffix: false,
+      cacheControlMaxAge: 0,
+    });
+
+    // Keep the store tidy: only the newest few versions are ever read.
+    try {
+      const { blobs } = await list({ prefix: STATE_PREFIX, limit: 100 });
+      const stale = newestFirst(blobs).slice(KEEP_VERSIONS);
+      if (stale.length) await del(stale.map((b) => b.url));
+    } catch {
+      // Pruning is housekeeping; a failure must not fail the save.
+    }
+
+    return { ok: true, states };
+  } catch (error) {
+    console.error(
+      "writeLeadStates failed",
+      error instanceof Error ? error.message : String(error),
+    );
+    return { ok: false, error: "Could not save the lead status." };
+  }
 }
