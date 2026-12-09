@@ -3,7 +3,7 @@ import Link from "next/link";
 import { getAdminStats } from "@/lib/admin-stats";
 import { describeDelta, formatDuration, formatNumber, formatPercent, formatStamp } from "@/lib/admin-format";
 import { ALL_ARTICLES, articleUrl } from "@/lib/articles";
-import { BarList, EmptyState, Panel, StatStrip, type StatItem } from "@/components/admin/ui";
+import { BarList, EmptyState, Notice, Panel, StatStrip, type StatItem } from "@/components/admin/ui";
 import TrendChart from "@/components/admin/TrendChart";
 import RefreshButton from "@/components/admin/RefreshButton";
 
@@ -27,32 +27,35 @@ export default async function AdminOverview({
 
   const stats = await getAdminStats(days);
   const baseline = `${days} days before`;
+  // A brand-new property has no prior window, so change figures would be a fabricated
+  // "+N from nothing". Show them only when there is something real to compare against.
+  const hasPrior = stats.traffic?.users.previous !== null && stats.traffic?.users.previous !== undefined;
 
   const statItems: StatItem[] = stats.traffic
     ? [
         {
           label: "Active users",
           value: formatNumber(stats.traffic.users.current),
-          delta: describeDelta(stats.traffic.users.change),
+          delta: hasPrior ? describeDelta(stats.traffic.users.change) : undefined,
           baseline,
           lead: true,
         },
         {
           label: "Sessions",
           value: formatNumber(stats.traffic.sessions.current),
-          delta: describeDelta(stats.traffic.sessions.change),
+          delta: hasPrior ? describeDelta(stats.traffic.sessions.change) : undefined,
           baseline,
         },
         {
           label: "Page views",
           value: formatNumber(stats.traffic.pageViews.current),
-          delta: describeDelta(stats.traffic.pageViews.change),
+          delta: hasPrior ? describeDelta(stats.traffic.pageViews.change) : undefined,
           baseline,
         },
         {
           label: "New users",
           value: formatNumber(stats.traffic.newUsers.current),
-          delta: describeDelta(stats.traffic.newUsers.change),
+          delta: hasPrior ? describeDelta(stats.traffic.newUsers.change) : undefined,
           baseline,
         },
         {
@@ -64,8 +67,10 @@ export default async function AdminOverview({
     : [];
 
   const leadEvents = stats.events.filter((e) => e.isLead);
-  const topPages = stats.topPages.slice(0, 6);
-  const channels = stats.channels.slice(0, 6);
+  // Both list panels are capped at five rows so the pair ends level — a sixth row here
+  // leaves a ~50px blank band in the shorter card beside it.
+  const topPages = stats.topPages.slice(0, 5);
+  const channels = stats.channels.slice(0, 5);
   const deviceTotal = stats.devices.reduce((sum, d) => sum + d.users, 0) || 1;
   const recentArticles = ALL_ARTICLES.slice(0, 5);
   const articleViews = new Map(stats.articlePages.map((a) => [a.path, a.views]));
@@ -75,7 +80,9 @@ export default async function AdminOverview({
       {/* ── title row ─────────────────────────────────────────────────────── */}
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
-          <h1 className="text-2xl font-semibold leading-tight text-charcoal">Overview</h1>
+          <h1 className="text-2xl font-semibold leading-tight tracking-[-0.01em] text-charcoal">
+            Overview
+          </h1>
           <p className="mt-1 text-sm text-dim">
             Traffic and enquiries for {stats.window.label}
             {stats.connected && <> · updated {formatStamp(stats.generatedAt)}</>}
@@ -102,32 +109,33 @@ export default async function AdminOverview({
 
       {/* ── connection notices ────────────────────────────────────────────── */}
       {!stats.connected && (
-        <div className="rounded-lg border border-line bg-paper px-5 py-4 text-sm text-dim">
-          <p className="font-semibold text-charcoal">Google Analytics is not connected yet</p>
-          <p className="mt-1">
-            The server has no GA4 credentials, so live figures cannot be shown. Set a service
-            account (or OAuth) credential in the hosting environment and refresh.
-          </p>
-        </div>
+        <Notice tone="warn" title="Google Analytics is not connected yet">
+          The server has no GA4 credentials, so live figures cannot be shown. Set a service
+          account (or OAuth) credential in the hosting environment and refresh.
+        </Notice>
       )}
       {stats.connected && stats.errors.length > 0 && (
-        <div className="rounded-lg border border-line bg-paper px-5 py-4 text-sm text-dim">
-          <span className="font-semibold text-charcoal">Some figures did not load</span> from
-          Google Analytics this run: {stats.errors.join(", ")}. The rest of the page is current.
-        </div>
+        <Notice tone="warn" title="Some figures did not load from Google Analytics">
+          {stats.errors.join(", ")}. The rest of the page is current.
+        </Notice>
       )}
 
       {/* ── KPIs ──────────────────────────────────────────────────────────── */}
       {stats.traffic ? (
-        <StatStrip items={statItems} />
+        <StatStrip
+          items={statItems}
+          note={
+            !hasPrior
+              ? "Change figures appear once there is a full prior period to compare against."
+              : undefined
+          }
+        />
       ) : (
-        <EmptyState>
-          No traffic figures available for this window.
-        </EmptyState>
+        <EmptyState>No traffic figures available for this window.</EmptyState>
       )}
 
       {stats.traffic && (
-        <p className="text-xs text-dim">
+        <p className="-mt-2 text-xs text-dim">
           Average visit lasted {formatDuration(stats.traffic.avgSessionSeconds)} and engaged on{" "}
           {formatPercent(stats.traffic.engagementRate)} of sessions.
         </p>
@@ -137,7 +145,7 @@ export default async function AdminOverview({
       <div className="grid gap-6 lg:grid-cols-12">
         <Panel
           title="Traffic over time"
-          meta={`${dayCount(stats.daily)} days`}
+          meta={`${stats.daily.length} days`}
           className="lg:col-span-8"
         >
           <TrendChart daily={stats.daily} />
@@ -159,7 +167,7 @@ export default async function AdminOverview({
           ) : (
             <EmptyState>No enquiry actions recorded in this window.</EmptyState>
           )}
-          <p className="mt-4 border-t border-rule pt-3 text-xs text-dim">
+          <p className="mt-4 border-t border-rule pt-3 text-xs leading-relaxed text-dim">
             Quotes, calls, WhatsApp, email and booking CTA clicks — the site&apos;s own lead
             events as received by Google Analytics.
           </p>
@@ -196,9 +204,7 @@ export default async function AdminOverview({
                 <p className="text-xs capitalize text-dim">{d.device}</p>
                 <p className="mt-1.5 text-xl tabular-nums text-charcoal">
                   {formatNumber(d.users)}
-                  <span className="ml-1.5 text-xs text-dim">
-                    {formatPercent(d.users / deviceTotal)}
-                  </span>
+                  <span className="ml-1.5 text-xs text-dim">{formatPercent(d.users / deviceTotal)}</span>
                 </p>
               </div>
             ))}
@@ -215,7 +221,7 @@ export default async function AdminOverview({
         action={
           <Link
             href="/admin/articles"
-            className="text-xs font-semibold text-charcoal underline decoration-line underline-offset-4 hover:decoration-charcoal"
+            className="text-xs font-semibold text-charcoal underline decoration-line underline-offset-4 transition-colors hover:decoration-charcoal"
           >
             View all
           </Link>
@@ -227,7 +233,7 @@ export default async function AdminOverview({
               <div className="min-w-0">
                 <Link
                   href={articleUrl(a)}
-                  className="block truncate text-sm font-semibold text-charcoal hover:text-brand"
+                  className="block truncate text-sm font-semibold text-charcoal transition-colors hover:text-brand"
                 >
                   {a.title}
                 </Link>
@@ -245,10 +251,6 @@ export default async function AdminOverview({
       </Panel>
     </div>
   );
-}
-
-function dayCount(daily: { date: string }[]): number {
-  return daily.length || 0;
 }
 
 /** Turn a raw event name into something a client reads without a glossary. */

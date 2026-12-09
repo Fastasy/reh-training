@@ -24,8 +24,7 @@ export default function LoginForm() {
         body: JSON.stringify({ password }),
       });
       if (res.ok) {
-        const destination =
-          next && next.startsWith("/admin") ? next : "/admin";
+        const destination = next && next.startsWith("/admin") ? next : "/admin";
         router.replace(destination);
         router.refresh();
         return;
@@ -54,7 +53,7 @@ export default function LoginForm() {
           required
           value={password}
           onChange={(e) => setPassword(e.target.value)}
-          className="h-10 rounded-md border border-line bg-paper px-3 text-charcoal outline-none transition-colors focus:border-charcoal/40 focus:ring-2 focus:ring-charcoal/10"
+          className="h-11 rounded-md border border-line bg-paper px-3.5 text-charcoal outline-none transition-colors focus:border-charcoal/40 focus:ring-2 focus:ring-charcoal/10"
         />
       </div>
 
@@ -67,7 +66,7 @@ export default function LoginForm() {
       <button
         type="submit"
         disabled={busy || password.length === 0}
-        className="inline-flex h-10 items-center justify-center rounded-md bg-charcoal px-4 text-sm font-semibold text-cream transition-colors hover:bg-ink disabled:opacity-60"
+        className="inline-flex h-11 items-center justify-center rounded-md bg-charcoal px-4 text-sm font-semibold text-cream transition-colors hover:bg-ink disabled:cursor-not-allowed disabled:opacity-50"
       >
         {busy ? "Signing in…" : "Sign in"}
       </button>

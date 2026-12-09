@@ -9,9 +9,7 @@ const NAV = [
   {
     href: "/admin",
     label: "Overview",
-    icon: (
-      <path d="M4 13h6V4H4v9Zm0 7h6v-5H4v5Zm8 0h8V11h-8v9Zm0-16v5h8V4h-8Z" />
-    ),
+    icon: <path d="M4 13h6V4H4v9Zm0 7h6v-5H4v5Zm8 0h8V11h-8v9Zm0-16v5h8V4h-8Z" />,
   },
   {
     href: "/admin/articles",
@@ -53,7 +51,11 @@ export default function AdminShell({ children }: { children: React.ReactNode }) 
 
   const sidebar = (
     <div className="flex h-full flex-col">
-      <Link href="/admin" className="flex items-center gap-2.5 px-2 py-1" onClick={() => setOpen(false)}>
+      <Link
+        href="/admin"
+        className="flex items-center gap-2.5 rounded-lg px-2 py-1.5 transition-colors hover:bg-charcoal/[0.04]"
+        onClick={() => setOpen(false)}
+      >
         <span className="inline-flex shrink-0 items-center rounded-lg bg-white px-2 py-1.5 ring-1 ring-line">
           <Image
             src="/images/rstl-logo.png"
@@ -66,12 +68,13 @@ export default function AdminShell({ children }: { children: React.ReactNode }) 
           />
         </span>
       </Link>
-      <div className="px-2 pb-1 pt-3">
-        <p className="text-sm font-semibold text-charcoal">Website admin</p>
-        <p className="text-xs text-dim">rstlcentre.co.za</p>
+
+      <div className="px-2.5 pb-3 pt-3">
+        <p className="text-sm font-semibold leading-tight text-charcoal">Website admin</p>
+        <p className="mt-0.5 text-xs text-dim">rstlcentre.co.za</p>
       </div>
 
-      <nav className="mt-3 flex flex-col gap-0.5" aria-label="Admin">
+      <nav className="flex flex-col gap-0.5 border-t border-rule pt-3" aria-label="Admin">
         {NAV.map((item) => (
           <Link
             key={item.href}
@@ -135,7 +138,7 @@ export default function AdminShell({ children }: { children: React.ReactNode }) 
 
       <div className="flex min-h-0 flex-1">
         {/* Desktop sidebar */}
-        <aside className="hidden w-[236px] shrink-0 border-r border-line px-3 py-4 lg:block">
+        <aside className="hidden w-[236px] shrink-0 border-r border-line px-3 py-6 lg:block">
           {sidebar}
         </aside>
 
@@ -145,11 +148,11 @@ export default function AdminShell({ children }: { children: React.ReactNode }) 
           aria-hidden={!open}
         >
           <div
-            className={`absolute inset-0 bg-ink/30 transition-opacity ${open ? "opacity-100" : "opacity-0"}`}
+            className={`absolute inset-0 bg-ink/30 transition-opacity duration-200 ${open ? "opacity-100" : "opacity-0"}`}
             onClick={() => setOpen(false)}
           />
           <div
-            className={`absolute left-0 top-0 h-full w-[280px] border-r border-line bg-cream px-3 py-4 transition-transform ${
+            className={`absolute left-0 top-0 h-full w-[280px] border-r border-line bg-cream px-3 py-6 shadow-xl transition-transform duration-200 ${
               open ? "translate-x-0" : "-translate-x-full"
             }`}
           >
@@ -164,7 +167,7 @@ export default function AdminShell({ children }: { children: React.ReactNode }) 
               type="button"
               onClick={() => setOpen(true)}
               aria-label="Open menu"
-              className="flex h-9 w-9 items-center justify-center rounded-md border border-line text-charcoal"
+              className="flex h-9 w-9 items-center justify-center rounded-md border border-line text-charcoal transition-colors hover:bg-charcoal/[0.04]"
             >
               <svg className="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden>
                 <path d="M4 7h16M4 12h16M4 17h16" />

@@ -39,6 +39,9 @@ const DATA_API = "https://analyticsdata.googleapis.com/v1beta";
 const OAUTH_URI = "https://oauth2.googleapis.com/token";
 const SCOPE = "https://www.googleapis.com/auth/analytics.readonly";
 
+/** A hung Google request must not hang the dashboard — every call gets a hard ceiling. */
+const FETCH_TIMEOUT_MS = 15_000;
+
 /** The RSTL Centre property, from the analytics kit's measurement_ids.json. */
 export const GA4_PROPERTY_ID = process.env.GA4_PROPERTY_ID || "565234623";
 
@@ -152,6 +155,7 @@ async function serviceAccountToken(sa: ServiceAccount): Promise<string> {
       grant_type: "urn:ietf:params:oauth:grant-type:jwt-bearer",
       assertion,
     }),
+    signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
   });
   if (!res.ok) {
     throw new Error(`GA4 service-account token failed: ${res.status} ${await res.text()}`);
@@ -171,6 +175,7 @@ async function refreshOauthToken(auth: AuthorizedUser): Promise<string> {
       refresh_token: auth.refresh_token,
       grant_type: "refresh_token",
     }),
+    signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
   });
   if (!res.ok) {
     throw new Error(`GA4 OAuth refresh failed: ${res.status} ${await res.text()}`);
@@ -199,26 +204,37 @@ export function ga4CredentialMode(): "service_account" | "oauth" | "local_file" 
   return "none";
 }
 
-/** Mint (or reuse a cached) access token. Returns null when nothing is configured. */
+/**
+ * Mint (or reuse a cached) access token. Returns null when nothing is configured, and
+ * NEVER throws: a failed credential mint must degrade to "this section has no data",
+ * not crash the page. A Google blip should not take the client's dashboard down.
+ */
 export async function getGa4AccessToken(): Promise<string | null> {
   if (tokenCache && tokenCache.expiresAt > Date.now() + 30_000) {
     return tokenCache.value;
   }
 
-  let value: string | null = null;
+  try {
+    let value: string | null = null;
 
-  const sa = decodeServiceAccount();
-  if (sa) {
-    value = await serviceAccountToken(sa);
-  } else {
-    const auth = oauthFromEnv() || (await oauthFromFile());
-    if (auth) value = await refreshOauthToken(auth);
+    const sa = decodeServiceAccount();
+    if (sa) {
+      value = await serviceAccountToken(sa);
+    } else {
+      const auth = oauthFromEnv() || (await oauthFromFile());
+      if (auth) value = await refreshOauthToken(auth);
+    }
+
+    if (!value) return null;
+    // Access tokens live an hour; cache a little under that.
+    tokenCache = { value, expiresAt: Date.now() + 50 * 60_000 };
+    return value;
+  } catch (error) {
+    console.warn(
+      `[ga4] credential mint failed: ${error instanceof Error ? error.message : String(error)}`,
+    );
+    return null;
   }
-
-  if (!value) return null;
-  // Access tokens live an hour; cache a little under that.
-  tokenCache = { value, expiresAt: Date.now() + 50 * 60_000 };
-  return value;
 }
 
 // ──────────────────────────── report execution ──────────────────────────────
@@ -268,6 +284,7 @@ export async function runReport(body: ReportBody): Promise<Ga4Report | null> {
         },
         body: JSON.stringify(body),
         cache: "no-store",
+        signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
       });
 
       if (res.status === 429 || res.status >= 500) {

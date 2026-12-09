@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { formatGa4Date, formatNumber } from "@/lib/admin-format";
 
 type Metric = "users" | "sessions" | "views";
@@ -15,7 +15,8 @@ const METRICS: { id: Metric; label: string }[] = [
  * Daily traffic over the reporting window — one series at a time (users by default),
  * switched with a control rather than overlaying lines. Drawn as a straight 2px line on
  * a percentage coordinate system with non-scaling strokes, so it stays crisp at any width
- * and the tick labels (HTML, not SVG text) never distort.
+ * and the tick labels (HTML, not SVG text) never distort. Hovering reads the value at that
+ * day, which is the detail the numbers alone do not give.
  */
 export default function TrendChart({
   daily,
@@ -23,6 +24,8 @@ export default function TrendChart({
   daily: { date: string; users: number; sessions: number; views: number }[];
 }) {
   const [metric, setMetric] = useState<Metric>("users");
+  const [hover, setHover] = useState<number | null>(null);
+  const plotRef = useRef<HTMLDivElement | null>(null);
 
   if (daily.length === 0) {
     return (
@@ -37,25 +40,29 @@ export default function TrendChart({
   // Round the top tick up to a clean step so the axis reads 0 / n / 2n / 3n.
   const step = niceStep(rawMax / 3);
   const top = Math.max(step, Math.ceil(rawMax / step) * step);
-  const ticks = [top, Math.round(top * 2 / 3), Math.round(top / 3), 0];
+  const ticks = [top, Math.round((top * 2) / 3), Math.round(top / 3), 0];
 
   const n = daily.length;
-  const point = (i: number, v: number) => {
-    const x = n === 1 ? 50 : (i / (n - 1)) * 100;
-    const y = 100 - (v / top) * 100;
-    return [x, y] as const;
-  };
+  const xAt = (i: number) => (n === 1 ? 50 : (i / (n - 1)) * 100);
+  const yAt = (v: number) => 100 - (v / top) * 100;
   const linePath = daily
-    .map((d, i) => {
-      const [x, y] = point(i, d[metric]);
-      return `${i === 0 ? "M" : "L"}${x.toFixed(2)} ${y.toFixed(2)}`;
-    })
+    .map((d, i) => `${i === 0 ? "M" : "L"}${xAt(i).toFixed(2)} ${yAt(d[metric]).toFixed(2)}`)
     .join(" ");
   const areaPath = `${linePath} L100 100 L0 100 Z`;
 
-  const [lastX, lastY] = point(n - 1, values[n - 1]);
   const labelIndexes = [0, Math.round((n - 1) / 3), Math.round((2 * (n - 1)) / 3), n - 1];
   const total = values.reduce((a, b) => a + b, 0);
+
+  function onMove(e: React.MouseEvent<HTMLDivElement>) {
+    const rect = plotRef.current?.getBoundingClientRect();
+    if (!rect) return;
+    const ratio = (e.clientX - rect.left) / rect.width;
+    const idx = Math.max(0, Math.min(n - 1, Math.round(ratio * (n - 1))));
+    setHover(idx);
+  }
+
+  const readout = hover !== null ? daily[hover] : null;
+  const readoutPct = hover !== null ? xAt(hover) : 50;
 
   return (
     <div>
@@ -69,9 +76,7 @@ export default function TrendChart({
               aria-selected={metric === m.id}
               onClick={() => setMetric(m.id)}
               className={`h-7 rounded px-3 text-xs font-medium transition-colors ${
-                metric === m.id
-                  ? "bg-paper text-charcoal shadow-sm"
-                  : "text-dim hover:text-charcoal"
+                metric === m.id ? "bg-paper text-charcoal shadow-sm" : "text-dim hover:text-charcoal"
               }`}
             >
               {m.label}
@@ -79,8 +84,21 @@ export default function TrendChart({
           ))}
         </div>
         <p className="text-xs text-dim">
-          <span className="font-semibold tabular-nums text-charcoal">{formatNumber(total)}</span>{" "}
-          in total
+          {readout ? (
+            <>
+              <span className="font-semibold text-charcoal">{formatGa4Date(readout.date)}</span>
+              {" · "}
+              <span className="tabular-nums text-charcoal">
+                {formatNumber(readout[metric])}
+              </span>{" "}
+              {METRICS.find((m) => m.id === metric)?.label.toLowerCase()}
+            </>
+          ) : (
+            <>
+              <span className="font-semibold tabular-nums text-charcoal">{formatNumber(total)}</span>{" "}
+              in total
+            </>
+          )}
         </p>
       </div>
 
@@ -90,7 +108,13 @@ export default function TrendChart({
             <span key={i}>{formatNumber(t)}</span>
           ))}
         </div>
-        <div className="relative h-[200px] flex-1">
+
+        <div
+          ref={plotRef}
+          className="relative h-[200px] flex-1 cursor-crosshair"
+          onMouseMove={onMove}
+          onMouseLeave={() => setHover(null)}
+        >
           <svg
             viewBox="0 0 100 100"
             preserveAspectRatio="none"
@@ -113,6 +137,16 @@ export default function TrendChart({
               );
             })}
             <path d={areaPath} fill="var(--color-sand)" fillOpacity="0.10" />
+            {/* baseline emphasis */}
+            <line
+              x1="0"
+              x2="100"
+              y1="100"
+              y2="100"
+              stroke="var(--color-line)"
+              strokeWidth="1"
+              vectorEffect="non-scaling-stroke"
+            />
             <path
               d={linePath}
               fill="none"
@@ -122,14 +156,24 @@ export default function TrendChart({
               strokeLinecap="round"
               vectorEffect="non-scaling-stroke"
             />
-            <circle
-              cx={lastX}
-              cy={lastY}
-              r="3.5"
-              fill="var(--color-sand)"
-              vectorEffect="non-scaling-stroke"
-            />
           </svg>
+          {/* The marker is an HTML dot, not an SVG circle: the plot's viewBox is stretched
+              non-uniformly to fill the width, which would squash a circle into an ellipse. */}
+          {hover !== null && (
+            <span
+              className="pointer-events-none absolute inset-y-0 w-px -translate-x-1/2 border-l border-dashed border-line"
+              style={{ left: `${readoutPct}%` }}
+              aria-hidden
+            />
+          )}
+          <span
+            className="pointer-events-none absolute h-2 w-2 -translate-x-1/2 -translate-y-1/2 rounded-full bg-sand ring-2 ring-paper"
+            style={{
+              left: `${hover !== null ? readoutPct : xAt(n - 1)}%`,
+              top: `${yAt(hover !== null ? values[hover] : values[n - 1])}%`,
+            }}
+            aria-hidden
+          />
         </div>
       </div>
 

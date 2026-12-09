@@ -28,13 +28,11 @@ export function Panel({
   children: React.ReactNode;
 }) {
   return (
-    <section
-      className={`min-w-0 rounded-lg border border-line bg-paper ${className ?? ""}`}
-    >
+    <section className={`min-w-0 rounded-lg border border-line bg-paper ${className ?? ""}`}>
       {(title || meta || action) && (
         <header className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 border-b border-rule px-5 py-3.5">
           {title && (
-            <h2 className="text-base font-semibold leading-snug text-charcoal">{title}</h2>
+            <h2 className="text-[15px] font-semibold leading-snug text-charcoal">{title}</h2>
           )}
           {(meta || action) && (
             <div className="flex items-center gap-3">
@@ -50,8 +48,7 @@ export function Panel({
 }
 
 export function DeltaText({ tone, text, baseline }: { tone: DeltaTone; text: string; baseline: string }) {
-  const colour =
-    tone === "up" ? "text-pos" : tone === "down" ? "text-neg" : "text-dim";
+  const colour = tone === "up" ? "text-pos" : tone === "down" ? "text-neg" : "text-dim";
   return (
     <p className="mt-1.5 text-xs leading-tight text-dim">
       {tone === "none" ? (
@@ -77,29 +74,37 @@ export type StatItem = {
 /** A KPI strip: one container split by 1px dividers (never icon tiles).
  *  Flex (not grid) so a final row with fewer items stretches to fill rather than
  *  leaving an orphan cell, at any column count and any breakpoint. */
-export function StatStrip({ items }: { items: StatItem[] }) {
+export function StatStrip({ items, note }: { items: StatItem[]; note?: React.ReactNode }) {
+  const hasDeltas = items.some((i) => i.delta);
   return (
-    <div className="flex flex-wrap gap-px overflow-hidden rounded-lg border border-line bg-line">
-      {items.map((item) => (
-        <div key={item.label} className="min-w-[150px] flex-1 basis-[180px] bg-paper px-5 py-4">
-          <p className="text-xs leading-none text-dim">{item.label}</p>
-          <p
-            className={`mt-2 font-medium tabular-nums leading-none tracking-[-0.01em] ${
-              item.lead ? "text-[28px] text-charcoal" : "text-2xl text-charcoal"
-            }`}
-          >
-            {item.value}
-            {item.suffix && (
-              <span className="ml-1 text-sm font-normal text-dim">{item.suffix}</span>
+    <div>
+      <div className="flex flex-wrap gap-px overflow-hidden rounded-lg border border-line bg-line">
+        {items.map((item) => (
+          <div key={item.label} className="min-w-[150px] flex-1 basis-[180px] bg-paper px-5 py-4">
+            <p className="text-xs leading-none text-dim">{item.label}</p>
+            <p
+              className={`mt-2.5 font-medium tabular-nums leading-none tracking-[-0.01em] text-charcoal ${
+                item.lead ? "text-[30px]" : "text-2xl"
+              }`}
+            >
+              {item.value}
+              {item.suffix && (
+                <span className="ml-1 text-sm font-normal text-dim">{item.suffix}</span>
+              )}
+            </p>
+            {hasDeltas && (
+              <div className="mt-1.5 min-h-[16px]">
+                {item.delta ? (
+                  <DeltaText tone={item.delta.tone} text={item.delta.text} baseline={item.baseline} />
+                ) : (
+                  <p className="text-xs text-dim">—</p>
+                )}
+              </div>
             )}
-          </p>
-          {item.delta ? (
-            <DeltaText tone={item.delta.tone} text={item.delta.text} baseline={item.baseline} />
-          ) : (
-            <p className="mt-1.5 text-xs text-dim">&nbsp;</p>
-          )}
-        </div>
-      ))}
+          </div>
+        ))}
+      </div>
+      {note && <p className="mt-2.5 text-xs text-dim">{note}</p>}
     </div>
   );
 }
@@ -108,7 +113,7 @@ export function StatStrip({ items }: { items: StatItem[] }) {
 export function BarList({
   items,
 }: {
-  items: { label: string; value: number; note?: string; highlight?: boolean; href?: string }[];
+  items: { label: string; value: number; note?: string; highlight?: boolean }[];
 }) {
   const max = Math.max(1, ...items.map((i) => i.value));
   return (
@@ -147,4 +152,34 @@ export function EmptyState({ children }: { children: React.ReactNode }) {
       {children}
     </div>
   );
+}
+
+/**
+ * A quiet callout. Per the app-screen rules a notice is never a tinted ground — it is a
+ * flat surface with a small mark, so it cannot be mistaken for content or a section field.
+ */
+export function Notice({
+  tone = "neutral",
+  title,
+  children,
+}: {
+  tone?: "neutral" | "warn";
+  title: string;
+  children?: React.ReactNode;
+}) {
+  const mark = tone === "warn" ? "bg-sand" : "bg-dim";
+  return (
+    <div className="flex gap-3 rounded-lg border border-line bg-paper px-5 py-4">
+      <span className={`mt-1.5 h-2 w-2 shrink-0 rounded-full ${mark}`} aria-hidden />
+      <div className="min-w-0">
+        <p className="text-sm font-semibold text-charcoal">{title}</p>
+        {children && <p className="mt-1 text-sm leading-relaxed text-dim">{children}</p>}
+      </div>
+    </div>
+  );
+}
+
+/** A flat grey bar at the real size of the value it stands in for (no shimmer). */
+export function Skeleton({ className }: { className?: string }) {
+  return <span className={`block rounded bg-rule ${className ?? ""}`} aria-hidden />;
 }
