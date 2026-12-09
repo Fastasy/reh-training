@@ -1,15 +1,7 @@
 import type { Metadata, Viewport } from "next";
-import Script from "next/script";
 import { Work_Sans, Lustria } from "next/font/google";
 import "./globals.css";
-import Header from "@/components/Header";
-import Footer from "@/components/Footer";
-import QuoteFloat from "@/components/QuoteFloat";
-import Tracking from "@/components/Tracking";
-import PostHogTracker from "@/components/PostHogTracker";
-import PageViewTracker from "@/components/PageViewTracker";
-import { BookingProvider } from "@/components/BookingModal";
-import { GTM_ID, GA_MEASUREMENT_ID } from "@/lib/analytics";
+import SiteChrome from "@/components/SiteChrome";
 import { SITE } from "@/lib/site";
 
 const workSans = Work_Sans({
@@ -105,29 +97,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${workSans.variable} ${lustria.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-cream text-charcoal">
-        <Script id="gtm" strategy="afterInteractive">
-          {`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','${GTM_ID}');`}
-        </Script>
-        <Script id="ga4" strategy="afterInteractive"
-          src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`}
-        />
-        <Script id="ga4-init" strategy="afterInteractive">
-          {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
-gtag('js',new Date());gtag('config','${GA_MEASUREMENT_ID}');`}
-        </Script>
-        <Tracking />
-        <PostHogTracker />
-        <PageViewTracker />
-        <BookingProvider>
-          <Header />
-          <main className="flex-1">{children}</main>
-          <Footer />
-          <QuoteFloat />
-        </BookingProvider>
+        <SiteChrome>{children}</SiteChrome>
       </body>
     </html>
   );

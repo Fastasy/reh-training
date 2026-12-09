@@ -8,9 +8,6 @@ import posthog from "posthog-js";
 // /ph proxy configured in next.config.ts. The proxy is the point -- PostHog's own
 // hosts sit on every ad-blocker list, and on a lead-gen site that silently drops a
 // large share of events. Through /ph the blocker never sees the real host.
-//
-// Initialised at module scope (guarded for SSR) so window.posthog exists before any
-// click handler can call pushEvent() in lib/analytics.ts.
 const TOKEN = process.env.NEXT_PUBLIC_POSTHOG_PROJECT_TOKEN;
 const HOST = process.env.NEXT_PUBLIC_POSTHOG_HOST || "https://us.i.posthog.com";
 
@@ -18,7 +15,20 @@ const HOST = process.env.NEXT_PUBLIC_POSTHOG_HOST || "https://us.i.posthog.com";
 // behaviour in local dev and in production until the env vars are set in Vercel.
 export const posthogEnabled = Boolean(TOKEN);
 
-if (typeof window !== "undefined" && posthogEnabled) {
+/**
+ * Initialise once, on first mount of <PostHogTracker/> — deliberately NOT at module
+ * scope.
+ *
+ * The shared shell (components/SiteChrome.tsx) imports this module on every route,
+ * including /admin, where the tracker is intentionally not rendered. A module-scope
+ * posthog.init() therefore started PostHog on the admin panel too: admin sessions were
+ * captured, and /ph config requests fired where they should not. Initialising inside the
+ * effect ties PostHog's life to the tracker actually mounting (the marketing site only).
+ */
+let initialised = false;
+function ensurePostHog(): void {
+  if (initialised || !posthogEnabled || typeof window === "undefined") return;
+  initialised = true;
   posthog.init(TOKEN as string, {
     // Dev talks to PostHog directly; production goes same-origin so ad blockers
     // can't match the host.
@@ -36,6 +46,10 @@ if (typeof window !== "undefined" && posthogEnabled) {
 
 export default function PostHogTracker() {
   const pathname = usePathname();
+
+  useEffect(() => {
+    ensurePostHog();
+  }, []);
 
   useEffect(() => {
     if (!posthogEnabled) return;

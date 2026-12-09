@@ -26,6 +26,15 @@
   --color-brand-soft: #fdecea; /* red tint bg */
   --color-line: #e4ddd5; /* hairline on cream */
   --color-line-dark: #3a3734; /* hairline on dark */
+
+  /* Admin dashboard tokens (app/admin) — kept to the app-screen study's discipline:
+     one muted grey for labels, one rule inside panels, two status hues, no extra accent
+     beyond the brand sand (data) and brand red (the mark / leads). */
+  --color-dim: #6b6259; /* muted label text on cream/paper (passes 4.5:1) */
+  --color-dim-soft: #837769; /* faint meta, used only at >=16px */
+  --color-pos: #247b50; /* a change in the good direction */
+  --color-neg: #c4242a; /* a change in the bad direction */
+  --color-rule: #efe9e2; /* row rule inside an admin panel */
 }
 
 body {
