@@ -142,6 +142,310 @@ export const ALL_ARTICLES: Article[] = [
     ],
   },
   {
+    slug: "she-rep-training-for-your-business",
+    title: "SHE Rep Training for Your Business: How Many Representatives You Need and What It Costs",
+    metaTitle: "SHE Rep Training for Employers: Count and Cost",
+    metaDescription: "How many health and safety representatives your business must appoint, what the OHS Act requires, and what SHE rep training for your team really costs.",
+    primaryKeyword: "she rep training for employers",
+    secondaryKeywords: ["health and safety representative training", "she rep course cost", "ohs act health and safety representative", "appoint safety representatives"],
+    category: "Business",
+    date: "2026-12-09",
+    readMinutes: 7,
+    excerpt: "A plain guide for employers on how many health and safety representatives you must appoint, what the law asks of you, and what training your team needs.",
+    intro: [
+      "If your business employs more than 20 people, the Occupational Health and Safety Act 85 of 1993 expects you to appoint health and safety representatives, and SHE rep training for employers is how you turn that appointment into something useful. You cannot simply name a person and move on. The Act sets out who you appoint, how you record it, and what you must train them to do. This guide explains the numbers, the duty to train, the committee that follows, and what it all costs when you book for a team.",
+    ],
+    closing: [
+      "If your business employs more than 20 people, the appointment and the training go together. Start by confirming your headcount and premises, work out how many representatives the ratios require, and book the relevant course through our [health and safety representative course](/courses/health-and-safety-representative). If you also want your managers to understand the wider legal framework, add the [OHS Act course](/courses/ohs-act). When you are ready to move, [request a quote for your team](/contact) and RSTL Centre will confirm dates, venues and group pricing.",
+    ],
+    sections: [
+      {
+        heading: "Does your business need to appoint health and safety representatives?",
+        paragraphs: [
+          "Any employer with more than 20 employees must appoint health and safety representatives under section 17 of the OHS Act. You appoint them in writing, give them reasonable time to carry out their functions, and pay for the training they need. Below 20 employees the legal duty falls away, though many smaller businesses still appoint a representative because it makes day to day risk management far easier.",
+          "The duty sits with the employer, not with the employee who happens to be named. Once you appoint a representative, you take on obligations: to consult them, to let them inspect the workplace, and to fund their training. Skipping the appointment because \"we are too small\" is only safe if you genuinely sit under 20 employees.",
+        ],
+      },
+      {
+        heading: "How many SHE representatives does your business need?",
+        paragraphs: [
+          "The number you need depends on headcount and on the type of workplace. The OHS Act uses different ratios for shops and offices than for other workplaces, so the same staff numbers can mean different appointment counts depending on what your business does. Work through the table below for your own site, and remember that the ratio is a minimum rather than a target.",
+          "Many employers round down and appoint one representative for a mixed site. That works until an inspector asks to see the appointments for each area. If you run more than one premises or shift pattern, treat each as its own workplace and count the staff who actually work there.",
+        ],
+        table: {"head": ["Workplace type", "Employees per representative"], "rows": [["Shops and offices", "One representative for every 100 employees"], ["All other workplaces", "One representative for every 50 employees"], ["Fewer than 20 employees", "No legal duty to appoint, appoint voluntarily if useful"]]},
+      },
+      {
+        heading: "How must the employer record the appointment?",
+        paragraphs: [
+          "You must put the appointment in writing and give the representative a clear written record of it. A short letter on company letterhead, signed and dated, is enough. It should name the representative, name the area or department they cover, and state the period of the appointment. Keep a copy on file. When an inspector visits, the written appointment is the first thing they ask to see, so it should be easy to find rather than buried in an inbox.",
+        ],
+      },
+      {
+        heading: "What training must a health and safety representative receive?",
+        paragraphs: [
+          "Section 18(3) of the OHS Act says the employer must provide a health and safety representative with the training needed to do the job, and must allow them time to attend it. The law does not name one course or one provider, but a representative who has no training cannot perform their functions properly. The practical route is a one day health and safety representative course that covers the Act, inspections, incident reporting and how to raise issues with management.",
+          "Training a representative is not a once off cost you can avoid by using an internal briefing. The representative needs to understand the Act well enough to inspect, to record findings, and to sit on a committee with confidence. That is the point of booking a structured course rather than relying on on the job learning.",
+        ],
+      },
+      {
+        heading: "What about a health and safety committee?",
+        paragraphs: [
+          "Once you have two or more representatives, section 19 of the OHS Act requires you to establish a health and safety committee. The committee meets regularly, reviews incidents and inspections, and gives the employer a formal forum for consulting workers on safety. It usually includes the representatives and management members, and it should keep minutes. A committee only works if its members understand their roles, which brings you back to training.",
+        ],
+      },
+      {
+        heading: "What does SHE rep training cost for your team?",
+        paragraphs: [
+          "RSTL Centre runs its health and safety representative course at R600 per person for one day, which makes training a whole team affordable. Compare that with a single named provider that charges R2,950 for an equivalent SHE Rep course, and the case for training several representatives at once becomes clear. Group rates are negotiable, and delivery is available at your premises, at an RSTL Centre, or online.",
+          "For an employer, the maths is simple. A representative who has been trained is faster at inspections, writes better reports, and helps you close out findings before an inspector arrives. Multiply R600 across the representatives your headcount requires and you have a training budget you can plan around rather than a surprise. If you are unsure how many people you need, ask for a quote based on your staff numbers and premises.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "How many employees trigger the duty to appoint a representative?", a: "More than 20 employees triggers the legal duty under the OHS Act. At 20 employees or fewer you are not required to appoint a health and safety representative, though you may choose to do so. Most employers who appoint voluntarily do it to strengthen day to day safety management." },
+      { q: "Does the representative have to be a manager?", a: "No. A health and safety representative is normally an employee who works in the area they represent. The Act does not require a management role. What matters is that the person is appointed in writing, has the time to carry out inspections, and receives the training needed to perform the function." },
+      { q: "How long does the appointment last?", a: "The Act allows an employer and the representatives to agree a term, and in practice appointments are often made for a set period such as two years. Many employers review appointments annually. Whatever period you agree, record it in the written appointment letter and diarise the review so it does not lapse quietly." },
+      { q: "Is the training compulsory for the representative?", a: "Yes. Section 18(3) places a duty on the employer to provide the training a representative needs, and to allow time to attend. The law does not prescribe one specific course, but a representative without training cannot properly inspect, report or contribute to a committee, so structured training is the practical answer." },
+      { q: "How many representatives do we need for an office with 150 staff?", a: "An office is a shop or office workplace, so you need one representative for every 100 employees. With 150 staff that is two representatives. If the same 150 people worked in a factory or on a site, the ratio would be one for every 50, giving you three representatives." },
+      { q: "Do representatives get paid for their safety duties?", a: "The work they do as a representative is part of their employment, so they remain on normal pay while carrying out inspections, attending training and sitting on the committee. The employer must allow reasonable time for these functions and must not treat the safety role as unpaid extra work." },
+      { q: "Can RSTL Centre train our representatives on site?", a: "Yes. RSTL Centre delivers training at your premises, at its centres in Midrand, Durban and Mthatha, or online. Daily classes run with no waiting period, and group rates are negotiable. Send your headcount and locations and you will receive a quote for the whole team." },
+    ],
+    closingHeading: "Booking SHE rep training for your team",
+    courseLinks: [
+      { href: "/courses/health-and-safety-representative", label: "health and safety representative course" },
+      { href: "/courses/ohs-act", label: "OHS Act course" },
+    ],
+  },
+  {
+    slug: "working-at-heights-training-employers",
+    title: "Working at Heights Training for Your Site Teams: What Every Employer Must Provide",
+    metaTitle: "Working at Heights Training for Employers",
+    metaDescription: "What the Construction Regulations require when your team works at height, who must be trained, and how to book working at heights training for your site teams.",
+    primaryKeyword: "working at heights training for employers",
+    secondaryKeywords: ["working at heights course", "fall protection training", "construction regulations fall protection", "working at heights certificate validity"],
+    category: "Business",
+    date: "2026-12-09",
+    readMinutes: 7,
+    excerpt: "A practical guide for employers on the fall protection duty, who needs working at heights training, and how to plan it across a site team.",
+    intro: [
+      "If your people work at height, working at heights training for employers is not optional paperwork. The Construction Regulations 2014 place a clear duty on you to provide fall protection and the training that makes it work, and several other regulations reach any workplace where falls are possible. This guide explains what the law asks, who on your team must be trained, what a one day course covers, how fall protection planning fits in, and why the medical matters as much as the certificate.",
+    ],
+    closing: [
+      "Start by listing who on your site actually works at height and who supervises or plans it, then match each group to the right course. Book the [working at heights course](/courses/working-at-heights) for the workers, add the [fall protection planning course](/courses/fall-protection-planning) for the people who compile the plan, and arrange the medicals through [occupational medicals](/medicals). When you are ready to schedule training for your team, [request a quote](/contact) and RSTL Centre will confirm dates, venues and group pricing.",
+    ],
+    sections: [
+      {
+        heading: "What does the law require when your team works at height?",
+        paragraphs: [
+          "The Construction Regulations 2014 require an employer to provide fall protection for anyone who may fall, and to ensure the person is trained and competent to use it. The General Safety Regulations reach other workplaces where work at height happens. In practice you must assess the fall risk, put controls in place, and make sure the worker understands the equipment and the procedure before they go up.",
+        ],
+      },
+      {
+        heading: "Who on your team must be trained to work at heights?",
+        paragraphs: [
+          "Anyone who works at height, and anyone who supervises or plans that work, needs training. The duty is not limited to the person on the ladder or the scaffold. A supervisor who signs off a method statement, and a planner who decides how the fall protection will be arranged, both need enough knowledge to make sound decisions. The table below shows the usual roles and what each needs.",
+          "Training is not a box you tick for the whole crew on one certificate. New staff, staff moved onto height work, and staff returning after a long break should all be assessed against the task before they start.",
+        ],
+        table: {"head": ["Role on site", "Training needed"], "rows": [["Workers who climb or work at height", "A working at heights course covering fall protection and safe work"], ["Supervisors of height work", "The same course, plus enough knowledge to check controls"], ["Planners and safety officers", "A fall protection planning course"], ["Anyone exposed to a fall risk", "A medical assessment for working at heights"]]},
+      },
+      {
+        heading: "What does a one day working at heights course cover?",
+        paragraphs: [
+          "RSTL Centre runs a one day working at heights course at R700 per person. It covers fall hazards, the hierarchy of fall protection, the inspection and correct use of harnesses and lanyards, anchor points, and safe work procedures at height. The course is built for site teams, so it can be delivered at your premises, at an RSTL Centre, or online. Daily classes run with no waiting period.",
+          "The aim is to give the worker a working understanding, not a set of slogans. By the end of the day a delegate should be able to identify a fall hazard, select and check the right equipment, and know when to stop and ask before starting work. That practical judgement is what keeps a fall protection system honest on a busy site.",
+        ],
+      },
+      {
+        heading: "How does fall protection planning fit in?",
+        paragraphs: [
+          "A fall protection plan is the document that sets out how you will manage the risk before anyone climbs. It covers the hazard assessment, the controls chosen, the rescue arrangements, and the responsibilities on site. The Construction Regulations expect a plan where fall protection is required, and it should be specific to the site rather than a generic template. The [fall protection planning course](/courses/fall-protection-planning) prepares the people who compile and review that plan.",
+          "Planning and training work together. A good plan is useless if the workers do not understand it, and a trained worker is exposed if nobody has worked out the rescue. Treat the plan as the employer's control and the training as the worker's half of the same control.",
+        ],
+      },
+      {
+        heading: "Do your workers need a medical for working at heights?",
+        paragraphs: [
+          "Yes. Work at height is physical work, and a fall hazard makes fitness and medical suitability part of the control. RSTL Centre offers working at heights medicals through its [occupational medicals](/medicals) service, alongside pre-employment, fitness to work and exit medicals. Mobile units cover Gauteng, Mpumalanga, Limpopo and the Free State, so a site away from the main centres can still be covered.",
+          "A worker who is medically unfit for height work is a risk to themselves and to the team below. Booking the medical alongside the course saves time, and it gives you a defensible record that you checked suitability rather than assuming it.",
+        ],
+      },
+      {
+        heading: "How long is a working at heights certificate valid?",
+        paragraphs: [
+          "The Construction Regulations do not name a fixed number of years for a working at heights certificate, so you should not treat any single figure as a legal expiry. Many employers refresh on a cycle that suits their risk, often alongside other refresher training or when a worker returns to height work after a break. The correct approach is to set your own review period, record it, and reassess competence rather than waiting for a number the law never set.",
+          "Make the review practical. If a worker has not been on a height task for a long period, or the equipment or method has changed, treat that as a reason to retrain even if the calendar says the certificate is still current. Competence, not the piece of paper, is what you are managing.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Who is responsible for fall protection on a site?", a: "The employer carries the duty to provide fall protection under the Construction Regulations 2014, and that duty flows down through supervisors and planners. In practice the employer must assess the risk, supply the controls, train the workers and arrange rescue. The responsibility cannot be handed to the worker to solve alone." },
+      { q: "Does everyone on site need a working at heights certificate?", a: "No. Only people who work at height, or who supervise or plan that work, need the training. Office staff and workers who never climb are not required to hold it. Assess each role against the task and train the people who are actually exposed to a fall risk." },
+      { q: "What height counts as working at heights?", a: "There is no single magic number that fits every task. The trigger is whether a person could fall and be injured, which depends on the work, the surface and the surroundings. A fall from a low height onto a hard surface can still cause serious injury, so assess the task rather than relying on a height figure." },
+      { q: "Can RSTL Centre train our team on our own site?", a: "Yes. RSTL Centre delivers training at your premises, at its centres, or online. On site delivery suits teams who cannot all leave the workplace at once, and group rates are negotiable. Send your headcount, locations and preferred dates and you will receive a quote for the whole team." },
+      { q: "Do we need fall protection planning as well as training?", a: "Yes. Training and planning are two halves of the same control. The plan sets out the hazards, controls, rescue arrangements and responsibilities, and the training makes sure the workers understand and can follow it. Booking both, and the medical, gives you a complete record for the task." },
+      { q: "How often should we retrain our height workers?", a: "Because the law names no fixed period, set your own review cycle that matches your risk and your equipment. Many employers refresh periodically or when a worker returns to height work after a break. Retrain sooner if the method, the equipment or the site conditions change." },
+      { q: "What does working at heights training cost per person?", a: "RSTL Centre charges R700 per person for the one day working at heights course. Keep in mind that cost is only part of the picture, since the medical and the planning course may also apply to your team. Group rates are negotiable when you book several delegates together." },
+    ],
+    closingHeading: "Booking working at heights training for your team",
+    courseLinks: [
+      { href: "/courses/fall-protection-planning", label: "fall protection planning course" },
+      { href: "/courses/working-at-heights", label: "working at heights course" },
+    ],
+  },
+  {
+    slug: "does-your-site-need-a-scaffolding-inspector",
+    title: "Does Your Site Need a Scaffolding Inspector? A Guide for Employers",
+    metaTitle: "Does Your Site Need a Scaffolding Inspector?",
+    metaDescription: "When your site needs a scaffolding inspector, how the role differs from the erector and supervisor, and what a scaffolding inspector course costs for your team.",
+    primaryKeyword: "scaffolding inspector course",
+    secondaryKeywords: ["scaffolding inspection", "scaffolding supervisor training", "scaffolding erector training", "scaffold inspection requirements"],
+    category: "Business",
+    date: "2026-12-09",
+    readMinutes: 7,
+    excerpt: "A clear guide for employers on when a scaffolding inspector is required, how the role differs from the erector and supervisor, and what the course costs.",
+    intro: [
+      "If you run scaffolding on site, the question of who inspects it is a legal one, not a housekeeping one. A scaffolding inspector course is the answer most employers are looking for when they search for guidance, yet the sites that publish on the topic rarely explain who actually needs the role or when it applies. This guide sets out the difference between the erector, the inspector and the supervisor, when an inspector is required, how the inspection regime works, and what the training costs.",
+    ],
+    closing: [
+      "Work out how many scaffolds you run, how complex they are, and who is best placed to inspect them, then train that person properly. Book the [scaffolding inspector course](/courses/scaffolding-inspector) for the inspection role and the [working at heights course](/courses/working-at-heights) for safe access. When your team is ready to train, [request a quote](/contact) and RSTL Centre will confirm dates, venues and group pricing.",
+    ],
+    sections: [
+      {
+        heading: "Does your site need a scaffolding inspector?",
+        paragraphs: [
+          "Yes, if scaffold structures are erected on your site, someone competent must inspect them before first use and at set intervals afterwards. The Construction Regulations 2014 require scaffold inspections at defined points, and the person doing the checking must be competent for the task. That competent person may hold a dedicated inspector qualification, or may be an experienced erector or supervisor who has been trained to inspect.",
+        ],
+      },
+      {
+        heading: "What is the difference between a scaffolding erector, inspector and supervisor?",
+        paragraphs: [
+          "The three roles are often confused, but they carry different duties on site. An erector builds, alters and dismantles the scaffold. An inspector examines the completed structure and records its condition. A supervisor plans the work, allocates it and takes responsibility for the team doing it. The table below sets out the split. A single person can hold more than one role if they have the training and competence for each.",
+          "In smaller operations one person may do all three, but you still need evidence of competence for each function. Naming someone an inspector because they have built scaffolds for years is not the same as training them to inspect against a standard and record the result.",
+        ],
+        table: {"head": ["Role", "Core function", "Typical qualification"], "rows": [["Scaffolding erector", "Erects, alters and dismantles scaffolds", "Scaffolding erector course"], ["Scaffolding inspector", "Inspects and records scaffold condition", "Scaffolding inspector course"], ["Scaffolding supervisor", "Plans and oversees scaffolding work", "Scaffolding supervisor course"]]},
+      },
+      {
+        heading: "When is a scaffolding inspector required?",
+        paragraphs: [
+          "An inspection is required before a scaffold is first used, after it has been altered or exposed to conditions that could affect it, and at regular intervals while it stands. The Construction Regulations require these checks, and the person performing them must be competent. On many sites that means a trained inspector, particularly where the scaffold is large, complex or in public reach. On smaller sites, a trained supervisor may carry out the inspection if they are competent to do so.",
+          "The practical trigger is risk. The taller, busier and more complex the scaffold, the stronger the case for a dedicated, trained inspector. Where the structure is simple and low, a competent supervisor may be enough, provided the inspection is done and recorded properly.",
+        ],
+      },
+      {
+        heading: "How does the scaffolding inspection regime work?",
+        paragraphs: [
+          "The inspection regime is built on records. Each inspection should confirm the structure is complete, correctly braced, properly tied in, and safe for the intended load. Findings must be recorded, and any defect that affects safety must be corrected before the scaffold is used again. A tag or board system is common, showing whether the scaffold is safe to use, pending, or out of service.",
+          "Records matter because they are the proof that you managed the risk. If an incident happens, the inspection sheet and the scaffold register show what was checked and when. A missing record is almost as damaging as a missing inspection, because you cannot show that the structure was monitored at all.",
+        ],
+      },
+      {
+        heading: "What does the scaffolding inspector course cost and cover?",
+        paragraphs: [
+          "RSTL Centre runs the scaffolding inspector course at R700 per person. It is aimed at people who will inspect scaffolds, including experienced erectors and supervisors moving into an inspection role. The course covers the regulations, scaffold components and configurations, the inspection process, hazard identification, and how to record and act on findings.",
+          "Course fees are a common search for employers, and the honest answer is that the price depends on the provider and the delivery format. At R700 per person, the RSTL Centre course is priced so that a contractor can train several people rather than one. Group rates are negotiable, and delivery is available on site, at an RSTL Centre, or online.",
+        ],
+      },
+      {
+        heading: "Should an inspector also have working at heights training?",
+        paragraphs: [
+          "Yes, in practice. Anyone who inspects a scaffold will usually need to access it at height, so a working at heights course belongs alongside the inspection qualification. RSTL Centre covers this through its [working at heights course](/courses/working-at-heights), which deals with fall protection, harness use and safe access. Combining the two gives your inspector both the knowledge to assess the structure and the safety grounding to get onto it.",
+          "You do not want an inspector who is confident about scaffold standards but unsure about their own fall protection. Train both, and record both, so the person assessing the structure is also safe while they do it.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Is a scaffolding inspector legally required?", a: "The law requires that scaffolds be inspected by a competent person before use and at intervals, rather than naming one qualification. A dedicated training course is the clearest way to show competence. On complex or busy scaffolds a trained inspector is the sensible choice, while a competent supervisor may inspect simpler structures." },
+      { q: "What is the difference between an inspector and a supervisor?", a: "An inspector examines the completed structure and records its condition. A supervisor plans the scaffolding work, allocates tasks and manages the team. The roles overlap, and one person can hold both, but the inspector focuses on checking the structure while the supervisor focuses on running the work." },
+      { q: "How often should a scaffold be inspected?", a: "Inspect before first use, after any alteration, after conditions that could affect it, and at regular intervals while it stands. The exact routine depends on the site and the risk. Record each inspection and correct any safety defect before the scaffold is used again." },
+      { q: "Can an experienced erector inspect without a course?", a: "Experience helps but it is not the same as competence for inspection. An inspector must check against a standard and record the result, which is a different skill from building. Training an erector as an inspector is often the most efficient route, because they already understand scaffold construction." },
+      { q: "What does the scaffolding inspector course cost?", a: "RSTL Centre charges R700 per person. Fees vary between providers and delivery formats, so compare what is included. Group rates are negotiable, and the course can be delivered on site, at a centre, or online, which helps contractors train a team without stopping work." },
+      { q: "Does the inspector need a medical?", a: "Where the inspector climbs the scaffold to check it, a working at heights medical is sensible and often expected. RSTL Centre offers these through its occupational medicals service, with mobile units covering several provinces. Pair the medical with the working at heights course so access and assessment are both covered." },
+      { q: "Can one person cover all three scaffolding roles?", a: "Yes, if they have the training and competence for each function. A supervisor who has also completed the erector and inspector courses can run the work, build the structure and inspect it. You still need records showing competence for each role, so keep the certificates together." },
+    ],
+    closingHeading: "Booking scaffolding inspector training for your team",
+    courseLinks: [
+      { href: "/courses/working-at-heights", label: "working at heights course" },
+      { href: "/courses/scaffolding-inspector", label: "scaffolding inspector course" },
+    ],
+  },
+  {
+    slug: "scaffolding-erector-training-companies",
+    title: "Scaffolding Erector Training for Construction Companies",
+    metaTitle: "Scaffolding Erector Training for Contractors",
+    metaDescription: "Who may erect and alter scaffolding, what competence means in law, and how to book scaffolding erector training for your construction teams at R700 per person.",
+    primaryKeyword: "scaffolding erector training",
+    secondaryKeywords: ["scaffolding erector course", "scaffold competence", "scaffolding supervisor training", "erect scaffolding legally"],
+    category: "Business",
+    date: "2026-12-09",
+    readMinutes: 7,
+    excerpt: "A guide for construction companies on who may erect scaffolding, what competence requires, and how to train erectors, supervisors and inspectors.",
+    intro: [
+      "For a construction company, scaffolding erector training is a legal control before it is a skills programme. The Construction Regulations 2014 require that scaffolding be erected, altered and dismantled only by people who are competent to do it, and competence is something you have to prove rather than assume. This guide explains who may legally erect scaffold, what competence means in practice, how the erector, supervisor and inspector roles differ, and how to train a team through RSTL Centre at R700 per person.",
+    ],
+    closing: [
+      "Map your team against the three scaffolding roles, then book the right course for each group. The [scaffolding erector course](/courses/scaffolding-erector) covers the people who build and alter scaffold, and the [scaffolding supervisor course](/courses/scaffolding-supervisor) covers the foremen who plan and run the work. When you know your headcount and dates, [request a quote for your team](/contact) and RSTL Centre will confirm venues, scheduling and group pricing.",
+    ],
+    sections: [
+      {
+        heading: "Who may legally erect or alter scaffolding?",
+        paragraphs: [
+          "Only a competent person may erect, alter or dismantle scaffolding under the Construction Regulations 2014. You decide who is competent, but the law expects that judgement to be based on training and experience, not on job title. A labourer who has watched scaffolding go up is not competent to erect it. An erector who has completed a recognised course, and who can work to a design or instruction, is.",
+          "The employer's duty is to make sure the right person is on the task. That means assessing the work, matching it to a trained erector, and keeping the record that shows the training was done. When the structure is high, complex or loaded, the case for formal erector training becomes stronger, because the consequences of getting it wrong on a busy site are serious.",
+        ],
+      },
+      {
+        heading: "What does scaffold erector competence mean in practice?",
+        paragraphs: [
+          "Competence is a mix of training, experience and the ability to work safely without close supervision. A competent erector understands scaffold components and configuration, can read a scaffolding plan or follow a design, knows the sequence for erecting and dismantling, and can spot when a structure is not safe. They also work within their limit and stop when something does not look right.",
+          "The word competent appears throughout the regulations for a reason. It is not a certificate you frame and forget. It is a working standard that the employee meets on the day, on the specific task, with the specific equipment. Training gives the foundation, and the employer provides the supervision and the record that ties it together.",
+        ],
+      },
+      {
+        heading: "Erector, supervisor or inspector: which course does your team need?",
+        paragraphs: [
+          "The three scaffolding roles need different training, and a construction company often needs all three on the same project. The erector builds and dismantles. The supervisor plans and oversees the work. The inspector checks the finished structure and records its condition. The matrix below shows which course fits which person, so you can map it onto your team rather than sending everyone on the same course.",
+          "A senior team member can hold more than one role. A supervisor who has also completed the erector and inspector courses can run the job, build the structure and inspect it, which is efficient on smaller projects. Whichever way you staff it, keep the training records for each role together, because that is what you show when the work is questioned.",
+        ],
+        table: {"head": ["Person on your team", "Course to book", "Why"], "rows": [["Operative who builds and dismantles scaffold", "Scaffolding erector course", "They must be competent to erect and alter the structure"], ["Foreman who plans and runs the scaffolding work", "Scaffolding supervisor course", "They own the planning, sequencing and control of the team"], ["Person who checks finished scaffolds", "Scaffolding inspector course", "They inspect against a standard and record the result"]]},
+      },
+      {
+        heading: "What does the scaffolding erector course cover and cost?",
+        paragraphs: [
+          "RSTL Centre runs the scaffolding erector course at R700 per person. It covers the regulations that govern scaffolding, the components and configurations, safe erection and dismantling sequences, the use of a scaffolding plan, and the safe work practices erectors must follow on site. The course is aimed at operatives who will build and alter scaffold under supervision or independently, depending on their experience.",
+          "The course can be delivered at your premises, at an RSTL Centre in Midrand, Durban or Mthatha, or online. Daily classes run with no waiting period, and group rates are negotiable, which suits a contractor who needs to train a gang before a project starts. At R700 per person, training a full team is a budget line rather than a barrier.",
+        ],
+      },
+      {
+        heading: "Can you book scaffolding erector training on site for a group?",
+        paragraphs: [
+          "Yes. On site delivery is often the practical choice for construction companies, because a whole gang can be trained without shutting down the project for days of travel. RSTL Centre brings the course to your premises, works around your shift pattern, and trains several delegates at once. Group rates are negotiable, so the more people you book, the easier the cost is to justify.",
+          "Training on site also lets the course speak to your actual work. Erectors can be walked through the components and configurations they will meet on your project rather than a generic example. If you have a mix of roles, you can combine erector, supervisor and inspector training in one booking and get the whole team to the right standard together.",
+        ],
+      },
+      {
+        heading: "How often should erectors be reassessed?",
+        paragraphs: [
+          "The regulations do not set one fixed refresher period for scaffolding erectors, so the sensible approach is to reassess against your risk and your records. Retrain when a worker returns after a long break, when the equipment or method changes, or when an incident shows a gap. Many employers refresh periodically as part of a wider training matrix rather than relying on a single expiry date.",
+          "Reassessment is about keeping the standard honest. An erector who has not worked with scaffold for a year, or who has moved to a new type of structure, should be checked before being trusted with it. Build the review into your training matrix so it happens on schedule, not after a problem.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Is scaffolding erector training a legal requirement?", a: "The Construction Regulations 2014 require scaffolding to be erected, altered and dismantled by a competent person. Training is the clearest way to show competence, so while the law names competence rather than one course, erector training is the practical way to meet the duty. Keep the certificates as evidence." },
+      { q: "How long does the erector course take?", a: "The RSTL Centre scaffolding erector course is a short, focused programme delivered over the day, with daily classes and no waiting period. It can also be run on your site for a group. The exact duration is confirmed in your booking, depending on the format you choose." },
+      { q: "Can an unqualified worker help erect scaffolding?", a: "A worker must be competent to erect or alter scaffold. An untrained person can assist under the close direction of a competent erector, but they cannot take responsibility for erecting a structure. The safe approach is to train the people who will build and alter scaffold and supervise the rest." },
+      { q: "What is the difference between erector and inspector training?", a: "Erector training covers building, altering and dismantling scaffold. Inspector training covers checking the finished structure and recording its condition. They are different skills, and a company often needs both. Some senior staff hold both roles, and then both courses belong in their training record." },
+      { q: "How much does scaffolding erector training cost?", a: "RSTL Centre charges R700 per person for the erector course. Group rates are negotiable, so a contractor training a gang pays less per head. Delivery is available on site, at a centre, or online, which helps keep the team working while they train." },
+      { q: "Can we train our whole scaffolding gang together?", a: "Yes. On site group delivery is designed for exactly that. Send RSTL Centre your headcount, locations and preferred dates, and the course can be scheduled so the team trains together without leaving the project for long. Combining erector, supervisor and inspector training in one booking works well." },
+      { q: "Do erectors also need working at heights training?", a: "In practice yes. Scaffolding work is work at height, so erectors need fall protection knowledge alongside their erector training. RSTL Centre covers this through its working at heights course. Pairing the two gives your erectors the scaffold skills and the personal safety grounding the task demands." },
+    ],
+    closingHeading: "Booking scaffolding erector training for your company",
+    courseLinks: [
+      { href: "/courses/scaffolding-erector", label: "scaffolding erector course" },
+      { href: "/courses/scaffolding-supervisor", label: "scaffolding supervisor course" },
+    ],
+  },
+  {
     slug: "hazchem-dangerous-goods-training-south-africa",
     title: "Hazchem and Dangerous Goods Training: Who Needs It and What It Covers",
     metaTitle: "Hazchem Course: Who Needs It and What It Covers",

@@ -69,6 +69,11 @@ PUBLISHED: list[tuple[str, str]] = [
     ("2026-09-rstl-14-health-and-safety-training-cost-south-africa.md", "2026-09-28"),
     ("2026-09-rstl-15-hazchem-dangerous-goods-training-south-africa.md", "2026-12-03"),
     ("2026-09-rstl-16-fire-equipment-fire-marshal-compliance.md", "2026-12-03"),
+    # Business programme (Dominate), 2026-12-09
+    ("2026-12-rstl-01-she-rep-training-for-your-business.md", "2026-12-09"),
+    ("2026-12-rstl-02-working-at-heights-training-employers.md", "2026-12-09"),
+    ("2026-12-rstl-03-does-your-site-need-a-scaffolding-inspector.md", "2026-12-09"),
+    ("2026-12-rstl-04-scaffolding-erector-training-companies.md", "2026-12-09"),
 ]
 
 FAQ_HEADINGS = {"frequently asked questions", "faqs"}
