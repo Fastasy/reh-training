@@ -74,6 +74,16 @@ PUBLISHED: list[tuple[str, str]] = [
     ("2026-12-rstl-02-working-at-heights-training-employers.md", "2026-12-09"),
     ("2026-12-rstl-03-does-your-site-need-a-scaffolding-inspector.md", "2026-12-09"),
     ("2026-12-rstl-04-scaffolding-erector-training-companies.md", "2026-12-09"),
+    ("2026-12-rstl-05-first-aid-training-for-employees.md", "2026-12-17"),
+    ("2026-12-rstl-06-first-aid-level-2-supervisors.md", "2026-12-17"),
+    ("2026-12-rstl-07-first-aid-level-3-who-needs-it.md", "2026-12-17"),
+    ("2026-12-rstl-08-basic-firefighting-training-employers.md", "2026-12-17"),
+    ("2026-12-rstl-09-hand-and-power-tools-safety-training.md", "2026-12-17"),
+    ("2026-12-rstl-10-group-and-on-site-training.md", "2026-12-17"),
+    ("2026-12-rstl-11-grinders-and-cut-off-saw-operator-training.md", "2026-12-17"),
+    ("2026-12-rstl-12-leak-detection-training-plumbing-teams.md", "2026-12-17"),
+    ("2026-12-rstl-13-construction-supervisor-training.md", "2026-12-17"),
+    ("2026-12-rstl-14-stormwater-and-drainage-training.md", "2026-12-17"),
 ]
 
 FAQ_HEADINGS = {"frequently asked questions", "faqs"}

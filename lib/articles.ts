@@ -142,6 +142,777 @@ export const ALL_ARTICLES: Article[] = [
     ],
   },
   {
+    slug: "first-aid-training-for-employees",
+    title: "First Aid Training for Your Workforce: Level 1, 2 or 3?",
+    metaTitle: "First Aid Training: Level 1, 2 or 3?",
+    metaDescription: "Compare First Aid Level 1, 2 and 3 for your workforce, how many first-aiders your business needs, and what the law requires at R650 per learner each.",
+    primaryKeyword: "first aid training for employees",
+    secondaryKeywords: ["first aid level 1", "first aid level 2", "first aid level 3", "first aid regulations south africa"],
+    category: "Business",
+    date: "2026-12-17",
+    readMinutes: 7,
+    excerpt: "A practical guide for employers choosing between First Aid Level 1, 2 and 3, and working out how many first-aiders the business needs on site.",
+    intro: [
+      "First aid training for employees is not optional for most South African businesses. The General Safety Regulations under the Occupational Health and Safety Act 85 of 1993 place a duty on every employer to make first aid provision for its workforce, and that provision starts with enough trained first-aiders on site. The question most employers actually face is narrower: Level 1, Level 2 or Level 3, and how many people to send. This guide sets out the legal duty, the amended ratio, and a straight comparison so you can book the right course for your team.",
+    ],
+    closing: [
+      "If you are ready to train your workforce, RSTL Centre can help you choose the right level and the right number of first-aiders for your site. Courses run daily with no waiting period, and you can book [First Aid Level 1](/courses/first-aid-level-1), [First Aid Level 2](/courses/first-aid-level-2) or [First Aid Level 3](/courses/first-aid-level-3) for a group. For a quote built around your team, [contact RSTL Centre](/contact) and tell us how many employees you need to train and where your site is based.",
+    ],
+    sections: [
+      {
+        heading: "What does the law require from your business?",
+        paragraphs: [
+          "The General Safety Regulations, Regulation 3, require every employer to provide first aid equipment and trained personnel for the workforce. The detail depends on the number of employees and the type of workplace, and it applies to offices, shops and factories alike. You are responsible for deciding how much cover your site needs and for keeping that cover in place.",
+          "Regulation 3 is not a single line that fits every business. A small office and a busy construction site carry very different risk, and the regulation recognises that by tying the requirement to employee numbers and the nature of the work. When a health and safety inspector visits, the first thing they will look for is evidence that you have assessed the risk and provided accordingly. First aid training is how you turn that assessment into a defensible position. RSTL Centre delivers this training for companies on site, at its centres, or online.",
+        ],
+      },
+      {
+        heading: "How many first-aiders does your workplace need?",
+        paragraphs: [
+          "Under Regulation 3 of the General Safety Regulations, the amended ratio is at least one trained first-aider for every group of up to 50 employees. In a shop or office environment the ratio is more generous, at one first-aider for every group of up to 100 employees. The ratio is a floor, not a target.",
+          "Treat that number as the minimum your business must meet and then plan beyond it. Shift work, multiple floors, remote teams and lone workers all change the picture, because a first-aider who is off site or on leave cannot respond. Most employers build in spare cover so that every shift and every location has someone trained on duty. If your operation runs 24 hours, you need first-aiders on every shift, not just on the day team.",
+        ],
+      },
+      {
+        heading: "First Aid Level 1, 2 or 3: what is the difference?",
+        paragraphs: [
+          "All three first aid courses cost R650 per learner at RSTL Centre and run as short, practical sessions. Level 1 covers the basics of scene safety, CPR and bleeding control. Level 2 adds more conditions and deeper casualty care, while Level 3 goes further again for higher-risk or remote settings. Most workplaces start at Level 2.",
+          "The right level comes down to the risk your employees face and how far they are from help. An office can be well served by Level 1. A factory floor, a warehouse or a site where an ambulance may take time to reach benefits from Level 2. A remote location, an active construction site or a team working with heavy plant will usually want Level 3. The table below compares the three options for an employer booking for a team.",
+        ],
+        table: {"head": ["Course", "Who it suits", "What it focuses on", "Price"], "rows": [["[First Aid Level 1](/courses/first-aid-level-1)", "Offices, shops and low-risk sites", "Scene safety, CPR, bleeding control and basic assessment", "R650"], ["[First Aid Level 2](/courses/first-aid-level-2)", "Supervisors and mixed-risk teams", "Level 1 content plus wider conditions and casualty care", "R650"], ["[First Aid Level 3](/courses/first-aid-level-3)", "Remote sites and high-risk operations", "Advanced casualty care for teams far from emergency services", "R650"]]},
+      },
+      {
+        heading: "Do first aid certificates expire?",
+        paragraphs: [
+          "South African law does not set a fixed expiry period for a first aid certificate. The three-year refresh figure that circulates in the industry is convention, not a statutory requirement. Employers should still diarise refreshers so skills stay current, and confirm any site-specific or client requirement before relying on it.",
+          "Because there is no legal expiry, the risk is a practical one rather than a box-ticking one. Skills fade, protocols change, and a certificate that is several years old may not convince a client, an insurer or an inspector that your team is genuinely prepared. A sensible approach is to refresh on a fixed internal cycle that suits your risk profile, and to retrain sooner if there is a serious incident, a change in your operations, or a new requirement from a major client. That turns an open legal position into a clear, managed programme.",
+        ],
+      },
+      {
+        heading: "Can you train the whole team on site?",
+        paragraphs: [
+          "Yes. RSTL Centre delivers first aid training for companies on site at your premises, at its own centres in Midrand, Durban and Mthatha, or online. Group rates are negotiable, so it is worth asking for a quote based on the number of learners you need to train.",
+          "On-site delivery is usually the most efficient route for a team. It removes travel time, keeps your staff close to operations, and lets you train a full shift in one booking. Training at a centre suits smaller groups or staff who are spread across locations, and online options can cover the theory side for teams that cannot all gather at once. With daily classes and no waiting period, you can usually book at short notice. The practical detail is worth confirming at the point of booking so the session matches your site.",
+        ],
+      },
+      {
+        heading: "What should you check before booking?",
+        paragraphs: [
+          "Before you book, confirm what the training actually delivers and whether it meets your legal duty. Ask about the course content, the class size, and whether the provider can supply a certificate your records will stand behind. The buyer holds the responsibility, so the questions matter.",
+          "It also helps to decide your numbers first. Work out how many first-aiders you need across shifts and locations, then choose the level or mix of levels that fits. If your team includes supervisors, consider [First Aid Level 2](/courses/first-aid-level-2) for them so they can lead the response while others provide support. Whatever you choose, keep a simple record of who is trained, when, and which level, so the evidence is ready when you need it.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "How many first-aiders must my business have?", a: "Under the General Safety Regulations the amended ratio is at least one trained first-aider per group of up to 50 employees, or up to 100 in a shop or office. Treat that as the minimum and add spare cover for shifts, multiple sites and leave." },
+      { q: "Is first aid training a legal requirement for employers in South Africa?", a: "Yes. Regulation 3 of the General Safety Regulations, under the OHS Act 85 of 1993, requires every employer to provide first aid equipment and trained personnel for the workforce. The exact number depends on your employee count and the type of workplace." },
+      { q: "Which first aid level should our supervisors do?", a: "Supervisors are usually best placed on First Aid Level 2, which builds on the basics and adds wider casualty care. In remote or high-risk settings, Level 3 gives the extra depth your team needs when emergency services are some distance away." },
+      { q: "How much does first aid training cost per employee?", a: "First Aid Level 1, Level 2 and Level 3 are each R650 per learner at RSTL Centre. Group rates for a team are negotiable, so ask for a quote based on how many employees you need to train across your shifts and sites." },
+      { q: "Do first aid certificates expire in South Africa?", a: "No fixed expiry period is set by law. The three-year figure is industry convention rather than a statutory rule. Refresh on an internal cycle that matches your risk, and check any client or site-specific requirement before you rely on the certificate." },
+      { q: "Can first aid training be delivered at our premises?", a: "Yes. RSTL Centre delivers on site at your premises, at its centres in Midrand, Durban and Mthatha, or online. On-site delivery suits teams well because it removes travel and lets you train a full shift in one booking." },
+      { q: "How often should we refresh first aid training?", a: "Because no legal expiry applies, set your own refresh cycle and review it after any serious incident or change in operations. Many employers retrain every two to three years to keep skills sharp and evidence recent, but that is a choice, not a legal deadline." },
+    ],
+    closingHeading: "Booking training for your team",
+    courseLinks: [
+      { href: "/courses/first-aid-level-1", label: "First Aid Level 1" },
+      { href: "/courses/first-aid-level-2", label: "First Aid Level 2" },
+      { href: "/courses/first-aid-level-3", label: "First Aid Level 3" },
+    ],
+  },
+  {
+    slug: "first-aid-level-2-supervisors",
+    title: "First Aid Level 2 for Supervisors and Team Leaders: Who Should Attend",
+    metaTitle: "First Aid Level 2: Who Should Attend",
+    metaDescription: "See what a First Aid Level 2 course adds over Level 1, why supervisors make the best candidates, and how to book training for your team at R650 each.",
+    primaryKeyword: "first aid level 2 course",
+    secondaryKeywords: ["first aid level 2 training", "first aid for supervisors", "supervisor first aid course", "first aid training for employers"],
+    category: "Business",
+    date: "2026-12-17",
+    readMinutes: 7,
+    excerpt: "Why supervisors and team leaders are the smartest people to send on a First Aid Level 2 course, and how the levels compare for employers.",
+    intro: [
+      "A first aid level 2 course is the middle rung of a three-step ladder, and for most businesses it is the rung that fits the people who run a team. Supervisors and team leaders are on the floor, they see incidents first, and they already carry legal duties under the OHS Act. Putting them through Level 2 gives your workplace a trained responder who is present every shift. This guide explains what Level 2 adds, why supervisors suit it, and how to book for a group.",
+    ],
+    closing: [
+      "Putting your supervisors through First Aid Level 2 is one of the simplest ways to strengthen your safety structure and meet your duty as an employer. RSTL Centre can train a group on site, at a centre or online, at R650 per learner with negotiable group rates. To get started, review the [First Aid Level 2 course](/courses/first-aid-level-2) and the [health and safety supervisors course](/courses/health-safety-supervisors), then [contact RSTL Centre](/contact) for a quote for your team.",
+    ],
+    sections: [
+      {
+        heading: "What does First Aid Level 2 add over Level 1?",
+        paragraphs: [
+          "First Aid Level 2 builds directly on the Level 1 basics. Where Level 1 covers scene safety, CPR and bleeding control, Level 2 widens the range of conditions a first-aider can assess and manage. It deepens casualty care and gives learners more practice with the situations a real incident throws up. In short, more conditions, more depth and more confidence.",
+          "The practical effect for an employer is a responder who can hold the situation together until professional help arrives. A Level 1 first-aider is trained to act on the fundamentals. A Level 2 first-aider can do that and go further, working through a wider set of injuries and medical emergencies without freezing. For workplaces where the emergency services may take some minutes to reach the site, that extra depth is the difference between managing an incident and being stretched by it.",
+        ],
+      },
+      {
+        heading: "Why are supervisors the right people to train?",
+        paragraphs: [
+          "Supervisors are the right people to send on a first aid level 2 course because they are always closest to the work. They are on site, they know the team, and they are already accountable for safety in their area. When something goes wrong, they are usually the first person on the scene and the first to direct others.",
+          "There is also a compliance angle. Supervisors carry duties under the OHS Act 85 of 1993, and a trained supervisor strengthens the safety structure you are required to maintain. When the same person who organises the shift is also the trained first-aider, response time drops and command is clear. A supervisor who has completed the training can also help new staff understand what to do on their first day, which spreads the right habits across the team. RSTL Centre also runs a dedicated course for [health and safety supervisors](/courses/health-safety-supervisors), and pairing the two gives your team leaders both the statutory knowledge and the practical skills to lead in an emergency.",
+        ],
+      },
+      {
+        heading: "How do the three first aid levels compare?",
+        paragraphs: [
+          "The three levels sit on one ladder, starting at the basics and rising toward remote and high-risk settings. Level 1 covers the fundamentals, Level 2 adds wider casualty care, and Level 3 goes further for teams far from help. An employer chooses the level that matches the risk and the distance to emergency services. The table below compares them for a team booking.",
+        ],
+        table: {"head": ["Level", "Best suited to", "What it covers", "Price"], "rows": [["[First Aid Level 1](/courses/first-aid-level-1)", "Offices, shops and low-risk sites", "Scene safety, CPR and bleeding control", "R650"], ["First Aid Level 2", "Supervisors, team leaders and mixed-risk sites", "Wider conditions and deeper casualty care", "R650"], ["First Aid Level 3", "Remote sites and high-risk operations", "Advanced care for teams far from help", "R650"]]},
+      },
+      {
+        heading: "Is Level 2 enough, or do you need Level 3?",
+        paragraphs: [
+          "Level 2 is enough for most supervisors on most sites. It covers the range of incidents a typical team leader is likely to face and gives them the confidence to act. Level 3 becomes the better choice when the site is remote, the work is high risk, or emergency services are a long way off. Match the level to the real conditions.",
+          "Think about your worst-case scenario rather than the average day. If an ambulance can be on site within a few minutes, a Level 2 supervisor is well placed to manage the gap. If your team works in a remote area, on a large site, or around heavy plant and hazardous processes, Level 3 gives the additional depth those conditions demand. Whichever you choose, make sure the training is delivered by a provider you can hold to account, and keep a record of who is trained.",
+        ],
+      },
+      {
+        heading: "How much does it cost and how do you book a team?",
+        paragraphs: [
+          "A First Aid Level 2 course costs R650 per learner at RSTL Centre, the same as Levels 1 and 3. Group rates are negotiable, so the per-person cost for a team is worth discussing at the quote stage. Courses run daily with no waiting period, and delivery can be on site, at a centre, or online.",
+          "To book, decide how many supervisors you need trained and where they are based, then ask for a quote. On-site delivery usually works best for a team because it removes travel and lets you train a full shift in one session. RSTL Centre has centres in Midrand, Durban and Mthatha, and can deliver at your premises or online as well. The more detail you give at the booking stage, the better the session will match the risks your supervisors actually face.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "What does a First Aid Level 2 course cover?", a: "Level 2 builds on the Level 1 basics of scene safety, CPR and bleeding control. It adds a wider range of injuries and medical conditions and gives learners more practice in assessing and managing a casualty, which suits workplaces where help may take time to arrive." },
+      { q: "Who should attend First Aid Level 2?", a: "Supervisors and team leaders are the strongest candidates. They are on the floor, they see incidents first, and they already carry safety duties. In mixed-risk workplaces, Level 2 gives them enough depth to manage most emergencies until professional help reaches the site." },
+      { q: "How much does First Aid Level 2 cost?", a: "First Aid Level 2 is R650 per learner at RSTL Centre. Group rates for a team are negotiable, so ask for a quote based on how many supervisors you want to train and where your site is based before you confirm the booking." },
+      { q: "Is Level 2 better than Level 1 for my business?", a: "It depends on your risk. Level 1 suits low-risk offices and shops. Level 2 is the better fit for mixed-risk sites and for the people who run a team, because the extra depth helps them manage a wider range of incidents and hold the situation until help arrives." },
+      { q: "How long does the training take?", a: "RSTL Centre runs First Aid Level 2 as a short, practical course, and delivers it on site, at its centres or online. Because classes run daily with no waiting period, you can usually book at short notice once you have confirmed your numbers and location." },
+      { q: "Do our supervisors need Level 3 instead?", a: "Only if your site is remote, high risk, or a long way from emergency services. For most workplaces, Level 2 gives supervisors what they need. Level 3 adds further depth for teams that work in isolated or hazardous conditions and need to manage a casualty for longer." },
+      { q: "Can you train our whole supervisor team in one booking?", a: "Yes. RSTL Centre trains groups on site, at its centres in Midrand, Durban and Mthatha, or online. Group rates are negotiable, so booking several supervisors together is the practical route. Tell us your numbers and locations and we will quote accordingly." },
+    ],
+    closingHeading: "Booking training for your team",
+    courseLinks: [
+      { href: "/courses/health-safety-supervisors", label: "health and safety supervisors" },
+      { href: "/courses/first-aid-level-1", label: "First Aid Level 1" },
+      { href: "/courses/first-aid-level-2", label: "First Aid Level 2 course" },
+    ],
+  },
+  {
+    slug: "first-aid-level-3-who-needs-it",
+    title: "First Aid Level 3: Which of Your Staff Actually Need It",
+    metaTitle: "First Aid Level 3: Which Staff Actually Need It",
+    metaDescription: "Find out when a First Aid Level 3 course is the right choice for your staff, who it suits, and how it pairs with evacuation training at R650 each.",
+    primaryKeyword: "first aid level 3 course",
+    secondaryKeywords: ["first aid level 3 training", "advanced first aid course", "first aid for remote sites", "first aid training for employers"],
+    category: "Business",
+    date: "2026-12-17",
+    readMinutes: 7,
+    excerpt: "A guide for employers on when First Aid Level 3 is worth booking, which staff it suits, and how it works alongside evacuation training.",
+    intro: [
+      "A first aid level 3 course is the deepest of the three levels, and it is not the right booking for every workplace. Most businesses are well served by Level 1 or Level 2. Level 3 comes into its own where the site is remote, the work is high risk, or emergency services will take time to reach your team. This guide helps you decide which of your staff genuinely need Level 3, and how to pair it with other training so your emergency plan holds together.",
+    ],
+    closing: [
+      "If your operation includes remote sites, high-risk work or staff who need to manage a casualty for longer, First Aid Level 3 is worth booking. RSTL Centre can train your designated first-aiders on site, at a centre or online, at R650 per learner with negotiable group rates, and can pair it with [emergency evacuation training](/courses/emergency-evacuation-training). Review the [First Aid Level 3 course](/courses/first-aid-level-3), then [contact RSTL Centre](/contact) for a quote for your team.",
+    ],
+    sections: [
+      {
+        heading: "Is First Aid Level 3 right for your business?",
+        paragraphs: [
+          "First Aid Level 3 suits remote sites, high-risk operations, large sites and employees who are designated as first-aiders. It is the right choice when professional help may be delayed and your team must manage a casualty for longer. If your workplace is a low-risk office, Level 1 or Level 2 is usually enough.",
+          "The decision is really about time and distance. If an ambulance can be on site within a few minutes, a Level 1 or Level 2 first-aider can bridge the gap comfortably. If your staff work in a remote area, on a sprawling site, or with hazardous processes and heavy plant, the delay before help arrives grows, and so does the value of deeper training. Level 3 prepares a designated first-aider to assess, stabilise and support a casualty across a wider range of situations for as long as it takes. Large sites sharpen this further, because a casualty on one side of the site may be some distance from a trained responder on the other, and a small pool of trained staff shortens that gap.",
+        ],
+      },
+      {
+        heading: "Who should be sent on a Level 3 course?",
+        paragraphs: [
+          "The people who should be sent on a first aid level 3 course are your designated first-aiders, your emergency team members, and supervisors or managers at remote or high-risk locations. These are the staff expected to take charge when something goes wrong and to keep a casualty stable until help arrives.",
+          "Think in terms of coverage rather than headcount. You want a trained Level 3 responder on every shift and at every location where the risk is highest, including nights, weekends and remote work. That often means training a small pool rather than one person, so the cover survives leave and absence. If your site already has an emergency team, folding Level 3 into their training keeps the response structure clear. Keeping the pool small but spread out is usually cheaper than training everyone, while still giving you cover where the risk is highest. RSTL Centre can train a group on site, at a centre, or online, so you can build that coverage in one booking.",
+        ],
+      },
+      {
+        heading: "How does Level 3 compare with Level 1 and Level 2?",
+        paragraphs: [
+          "The three levels form a ladder. Level 1 covers the fundamentals, Level 2 adds wider casualty care, and Level 3 goes furthest for remote and high-risk settings. All three cost R650 per learner at RSTL Centre. The table below shows where each level fits so you can match the course to the risk your staff face.",
+        ],
+        table: {"head": ["Level", "Who it suits", "Depth of training", "Price"], "rows": [["[First Aid Level 1](/courses/first-aid-level-1)", "Offices, shops and low-risk sites", "Basics: scene safety, CPR, bleeding control", "R650"], ["[First Aid Level 2](/courses/first-aid-level-2)", "Supervisors and mixed-risk teams", "Level 1 plus wider conditions and casualty care", "R650"], ["First Aid Level 3", "Remote sites, high-risk operations and designated first-aiders", "Advanced casualty care for teams far from help", "R650"]]},
+      },
+      {
+        heading: "Should you pair it with evacuation training?",
+        paragraphs: [
+          "Yes. First aid and evacuation training cover two halves of the same emergency plan, and most high-risk sites benefit from running both. A first-aider trained to treat a casualty is more effective when the workforce also knows how to evacuate safely. RSTL Centre delivers [emergency evacuation training](/courses/emergency-evacuation-training) alongside its first aid courses.",
+          "The two skills work together during a real incident. Evacuation training gets people out of harm's way and accounts for everyone, while the first-aider focuses on anyone who is hurt. When the same team has both, the response is far less chaotic, because people already know their roles. For remote or high-risk operations, booking first aid and evacuation training in one programme is a practical way to close the gaps that a single course would leave open. Both are delivered on site, at a centre, or online. That single booking saves time and keeps the response consistent.",
+        ],
+      },
+      {
+        heading: "What should you check before you book?",
+        paragraphs: [
+          "Before booking, confirm the level fits your risk and that the provider can deliver at your site. Check what the course covers, and make sure you are training enough people to cover every shift and location, not just the day team. Keep a record of who is trained and when.",
+          "It also pays to line the training up with the rest of your emergency plan. Decide who your designated first-aiders will be, where they work, and how the training connects to your evacuation arrangements. First Aid Level 3 is R650 per learner, with negotiable group rates for a team. Because classes run daily with no waiting period, you can move quickly once the plan is clear. RSTL Centre serves businesses from Midrand, Durban and Mthatha and can deliver on site or online.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "What is a First Aid Level 3 course for?", a: "It is designed for remote sites, high-risk operations, large sites and designated first-aiders. Where emergency services may take time to reach the workplace, Level 3 prepares a responder to assess, stabilise and support a casualty for longer, across a wider range of situations." },
+      { q: "Who in my business should do Level 3?", a: "Your designated first-aiders, emergency team members, and supervisors at remote or high-risk locations are the strongest candidates. Aim for cover on every shift and at every high-risk site, including nights and weekends, rather than training a single person." },
+      { q: "How much does First Aid Level 3 cost?", a: "First Aid Level 3 is R650 per learner at RSTL Centre, the same as Levels 1 and 2. Group rates for a team are negotiable, so ask for a quote based on how many staff you need trained and where your site is based." },
+      { q: "Is Level 3 better than Level 2?", a: "Not universally. Level 3 is deeper, but it is only the better choice when your site is remote, high risk, or far from emergency services. For most low-risk and mixed-risk workplaces, Level 1 or Level 2 provides enough depth." },
+      { q: "Should we combine Level 3 with evacuation training?", a: "Yes, that is a sensible pairing for high-risk sites. Evacuation training gets the workforce out safely while the first-aider attends to casualties. Running both as one programme leaves fewer gaps than booking a single course on its own." },
+      { q: "Can First Aid Level 3 be delivered on our site?", a: "Yes. RSTL Centre delivers First Aid Level 3 on site at your premises, at its centres in Midrand, Durban and Mthatha, or online. On-site delivery lets you train a full group together and keeps your staff close to operations." },
+      { q: "Do we need Level 3 if we already have a clinic nearby?", a: "Often not. If a clinic or emergency service can reach your site quickly, Level 1 or Level 2 may be enough. Level 3 is most valuable where help is genuinely delayed, so assess your response times honestly before you decide." },
+    ],
+    closingHeading: "Booking training for your team",
+    courseLinks: [
+      { href: "/courses/first-aid-level-1", label: "First Aid Level 1" },
+      { href: "/courses/first-aid-level-2", label: "First Aid Level 2" },
+      { href: "/courses/emergency-evacuation-training", label: "emergency evacuation training" },
+      { href: "/courses/first-aid-level-3", label: "First Aid Level 3 course" },
+    ],
+  },
+  {
+    slug: "basic-firefighting-training-employers",
+    title: "Basic Firefighting Training for Your Team: The Employer Legal Duty",
+    metaTitle: "Basic Firefighting: An Employer Duty",
+    metaDescription: "Understand your fire safety duty as an employer, who needs basic firefighting training, and how it differs from fire marshal and equipment training.",
+    primaryKeyword: "basic firefighting training",
+    secondaryKeywords: ["firefighting training for employees", "fire marshal training", "fire safety training south africa", "fire training for employers"],
+    category: "Business",
+    date: "2026-12-17",
+    readMinutes: 7,
+    excerpt: "What South African employers must provide for fire safety, who needs basic firefighting training, and how it fits with fire marshal duties.",
+    intro: [
+      "Basic firefighting training is one of the clearest duties an employer carries, yet many businesses only discover the gap when something goes wrong. The Occupational Health and Safety Act 85 of 1993, together with local municipal fire by-laws, requires you to take reasonable steps to prevent fire and to protect the people in your workplace. That includes trained staff who can respond before the fire service arrives. This guide explains what the law expects, who to train, and how the different fire courses fit together.",
+    ],
+    closing: [
+      "Meeting your fire safety duty starts with a risk assessment and a training plan for your team. RSTL Centre can train your workforce in [basic firefighting](/courses/basic-firefighting) at R650 per learner, with negotiable group rates, and can add [fire marshal training](/courses/fire-marshal) for the staff who will lead a response. Delivery is available on site, at a centre, or online. Review the course pages, then [contact RSTL Centre](/contact) for a quote for your team.",
+    ],
+    sections: [
+      {
+        heading: "What does the law require from your business?",
+        paragraphs: [
+          "The OHS Act 85 of 1993 places a general duty on employers to provide a safe working environment, which includes fire precautions. Municipal fire by-laws add local requirements on equipment, alarms and escape routes. Together they mean your business must assess fire risk and provide trained people to respond. The exact detail depends on your premises and by-law.",
+          "Fire safety is not a single rule that fits every building. A small workshop and a large warehouse carry different risks, and your by-law may set specific expectations about extinguishers, signage and the number of trained staff. What the law does not do is let an employer rely on the fire service alone. Trained employees, working to a clear plan, are the first line of defence. That is where basic firefighting training comes in, and it is as much about prevention and early response as it is about fighting flames.",
+        ],
+      },
+      {
+        heading: "Who needs basic firefighting training?",
+        paragraphs: [
+          "Basic firefighting training suits the general workforce, especially where fire is a real risk. Factories, warehouses, workshops, kitchens and any site storing flammable materials benefit most. Training a spread of employees across shifts means someone trained is always on duty. It is the foundation course in fire safety.",
+          "The logic is simple. If only one person is trained and they are off site, the workforce is exposed. Training a group across departments and shifts builds resilience and gives you people who can act in the first critical moments. Basic firefighting covers how fires start and spread, how to choose and use the right extinguisher, and how to raise the alarm and evacuate safely. For teams expected to take a more formal role in your emergency plan, RSTL Centre also offers [fire marshal training](/courses/fire-marshal), which builds on the fundamentals.",
+        ],
+      },
+      {
+        heading: "How do the fire courses differ?",
+        paragraphs: [
+          "Fire safety training comes in layers, and each course serves a different role. Basic firefighting equips the general workforce to respond in the first moments of a fire. Fire marshal training prepares nominated staff to lead an evacuation and manage the response. Fire equipment inspector training covers the inspection and upkeep of fire equipment. The table below compares them for an employer.",
+        ],
+        table: {"head": ["Course", "Who it suits", "What it focuses on", "Price"], "rows": [["[Basic Firefighting](/courses/basic-firefighting)", "The general workforce on any site", "How fires start, extinguisher use, alarms and evacuation", "R650"], ["[Fire Marshal](/courses/fire-marshal)", "Nominated staff who lead the response", "Emergency coordination, evacuation leadership and clear roles", "Request a quote"], ["[Fire Equipment Inspector](/courses/fire-equipment-inspector)", "Staff responsible for fire equipment", "Inspection, maintenance and record keeping for fire equipment", "Request a quote"]]},
+      },
+      {
+        heading: "What must the employer provide?",
+        paragraphs: [
+          "Every employer must provide the equipment, training and planning needed to manage fire risk. That means suitable fire equipment, clear escape routes and alarms, and enough trained people to use them. It also means a written plan and records showing you have taken the duty seriously. The detail follows your risk assessment and local by-law.",
+          "Start with the risk assessment, because it drives everything else. Identify the fire hazards on your premises, the number of people who use the building, and the routes they would take to escape. From there, decide how many staff to train and which course fits each role. Keep the training current, and record who attended and when, so the evidence is ready if an inspector or a client asks. None of this is paperwork for its own sake. It is how you turn a legal duty into a workforce that knows what to do. Review the plan whenever the building, the work or the number of people on site changes, so the training keeps pace with the risk.",
+        ],
+      },
+      {
+        heading: "How do you book fire training for a team?",
+        paragraphs: [
+          "Basic firefighting training costs R650 per learner at RSTL Centre. The course runs as a short, practical session and can be delivered on site at your premises, at a centre, or online. Group rates are negotiable, and classes run daily with no waiting period, so booking for a team is straightforward.",
+          "To get the most from the booking, decide first who needs which course. Most employers put a spread of the general workforce through basic firefighting, then nominate a smaller group for fire marshal duties, and assign someone to look after equipment. RSTL Centre has centres in Midrand, Durban and Mthatha and can train your team where they work. Tell us your numbers, your site and your fire risks, and we will help you build a programme that matches your emergency plan. If you are unsure which course suits which role, we can advise before you commit to a booking.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Is firefighting training a legal requirement for employers?", a: "Every South African employer has a general duty under the OHS Act 85 of 1993 to provide a safe workplace, which includes fire precautions. Municipal fire by-laws add local requirements. Combined, they mean you must assess fire risk and provide trained people, so training is a practical part of meeting that duty." },
+      { q: "Who should attend basic firefighting training?", a: "It suits the general workforce, especially in factories, warehouses, workshops, kitchens and any site storing flammable materials. Train a spread of employees across departments and shifts rather than one person, so a trained responder is always on duty when a fire starts." },
+      { q: "How much does basic firefighting training cost?", a: "Basic firefighting training is R650 per learner at RSTL Centre. Group rates for a team are negotiable, and classes run daily with no waiting period. Fire marshal and fire equipment inspector courses are quoted separately because they suit different roles." },
+      { q: "What is the difference between basic firefighting and fire marshal training?", a: "Basic firefighting equips the general workforce to respond in the first moments of a fire. Fire marshal training prepares nominated staff to lead an evacuation and coordinate the response. The two work together, with marshals directing and the trained workforce acting on the fundamentals." },
+      { q: "Can fire training be delivered at our premises?", a: "Yes. RSTL Centre delivers basic firefighting and related fire courses on site at your premises, at its centres in Midrand, Durban and Mthatha, or online. On-site delivery suits teams because it removes travel and lets you train a full group together." },
+      { q: "How often should we refresh fire training?", a: "There is no single number that fits every site. Review your training after any fire incident, when your operations or premises change, and on a cycle that matches your risk and any by-law or client requirement. Keep records of who attended so the evidence stays current." },
+      { q: "What equipment must an employer provide for fire safety?", a: "Your duty is to provide suitable fire equipment, clear escape routes and alarms, and trained people to use them. The detail follows your risk assessment and your local by-law. Someone should also be responsible for inspecting and maintaining the equipment and keeping records of it." },
+    ],
+    closingHeading: "Booking training for your team",
+    courseLinks: [
+      { href: "/courses/fire-marshal", label: "fire marshal training" },
+      { href: "/courses/basic-firefighting", label: "Basic Firefighting" },
+      { href: "/courses/fire-equipment-inspector", label: "Fire Equipment Inspector" },
+    ],
+  },
+  {
+    slug: "hand-and-power-tools-safety-training",
+    title: "Hand and Power Tools Safety Training for Workshops and Sites",
+    metaTitle: "Hand and Power Tools Safety Training",
+    metaDescription: "Hand and power tools safety training for South African employers: the legal duty to train tool users, what the R800 course covers and how to book your team.",
+    primaryKeyword: "hand and power tools safety training",
+    secondaryKeywords: ["power tools safety training", "tool safety training for employees", "workshop safety training south africa", "hand tool safety course"],
+    category: "Business",
+    date: "2026-12-17",
+    readMinutes: 7,
+    excerpt: "The employer's duty to train workers who use hand and power tools, what the R800 RSTL Centre course covers, and when a refresher makes sense for your team.",
+    intro: [
+      "Hand and power tools safety training teaches your team to select, inspect and use the tools they handle every day without injury. For an employer it is not an optional extra bolted on to induction. The Occupational Health and Safety Act 85 of 1993 places a general duty on every employer to give workers the information, instruction, training and supervision they need to work safely, and hand and powered tools sit squarely inside that duty.",
+      "Most workshop injuries do not come from a machine doing something unexpected. They come from a familiar drill, grinder, chisel or nail gun used without the right guard, the right check or the right technique. Training closes that gap.",
+    ],
+    closing: [
+      "If you are costing tool safety for a workshop, a maintenance team or a construction crew, start with the [Hand and Power Tools Safety course](/courses/hand-and-power-tools) at R800 per learner, then tell us your team size, your site and your dates. We will [put together a quote for your team](/contact) and confirm the delivery format that suits you best, whether that is on site at your premises or at one of our training centres.",
+    ],
+    sections: [
+      {
+        heading: "What does hand and power tools safety training cover?",
+        paragraphs: [
+          "Hand and power tools safety training covers three core skills: choosing the right tool for the task, inspecting it before every use, and using it within its design limits. The course also deals with guards and safety devices, the correct personal protective equipment, safe handling of cables and power sources, and the correct action when a tool is damaged or unsafe.",
+          "Beyond the tool itself, the course looks at the person and the workplace. That means housekeeping, safe storage, preventing trailing leads and clutter, and the discipline of switching off and isolating a tool before changing a blade or a bit. Where several trades share a site, it also covers how to keep one team's tool work from endangering another.",
+        ],
+      },
+      {
+        heading: "Why must employers train workers who use hand and power tools?",
+        paragraphs: [
+          "The OHS Act does not name hand and power tools in a single clause, but it does require you to train workers on the hazards they actually face. The General Safety Regulations require safe systems of work and competent supervision, and an untrained tool user is neither safe nor properly supervised, which puts the duty back on you as the employer.",
+          "The practical cost is what usually gets the attention. Cuts, eye injuries, hand injuries and electric shocks are common, treatable and largely preventable, and each one carries lost time, a possible COIDA claim under the Compensation for Occupational Injuries and Diseases Act 130 of 1993, and a paper trail an inspector can ask to see. Showing that your tool users were trained is the simplest proof that you took the duty seriously.",
+        ],
+      },
+      {
+        heading: "Which tools cause the most injuries in a workshop or on site?",
+        paragraphs: [
+          "The table below groups the tools your teams use most and the main hazard each one carries. It is not so much a ranking of danger as a map of where training has to be specific, because the rule that protects a chisel user is not the rule that protects someone working on a cutting wheel.",
+          "The pattern is that the tool matters less than the habit. A trained operator checks the guard, the wheel rating and the cable before the job starts, and does not remove a safety device to save a minute.",
+        ],
+        table: {"head": ["Tool group", "Main hazard", "What training must drill in"], "rows": [["Hand tools (chisels, spanners, hammers, knives)", "Cuts, struck hands, flying fragments from a mushroomed head", "Right size for the job, inspection for damage, correct grip and body position"], ["Powered drills and impact drivers", "Entanglement, eye injury, kickback, electric shock", "Bit selection, securing the work, cable checks, dust and eye protection"], ["Angle grinders and cutting wheels", "Wheel burst, sparks, burns, severed fingers", "Correct wheel for the speed, guard in place, no forcing, isolation before a wheel change"], ["Cut-off saws", "Kickback, blade contact, dust and noise", "Two-handed grip, cut technique, water or dust control, hearing protection"], ["Nail guns and staplers", "Punctures, unintended firing", "Treating it as loaded, no hands in the line of fire, correct contact pressure"], ["Abrasive and bench tools", "Entanglement, being drawn in, flying debris", "Guards fixed, no loose clothing, correct feed direction, safe starting and stopping"]]},
+      },
+      {
+        heading: "What does the R800 course cover?",
+        paragraphs: [
+          "The RSTL Centre Hand and Power Tools Safety course is R800 per learner for one day, and it is written for the people who use the tools rather than for a specialist trade. Learners work through tool selection, pre-use inspection, guarding, personal protective equipment and safe use across the common hand and powered tools found on a site or in a workshop.",
+          "Delivery is flexible. The course can run at your premises so the trainer works with the tools and the layout your team actually uses, at one of our centres, or online for the theory. Where your team leans heavily on powered tools, the [Power Tools course](/courses/power-tools) takes the same subject further, and the [Hand and Power Tools Safety course page](/courses/hand-and-power-tools) sets out exactly what is included.",
+        ],
+      },
+      {
+        heading: "Do tool certificates expire, and when do refreshers make sense?",
+        paragraphs: [
+          "The law does not set a fixed expiry period for hand and power tools safety training, so there is no single number of years you can point at and treat as a deadline. Refresher timing is a judgement you make as the employer, based on the risk in the work, staff turnover and how much the tool work itself changes.",
+          "A few triggers are worth building into your planning. Bring a worker back for a refresher after a long gap away from the tools, after a near miss or an incident, when you introduce a new tool or a new type of cutting wheel, and when a supervisor notices habits slipping on site. For the certificate itself, check what your client, your insurer or a tender asks for rather than assuming a standard period applies, because none is written into the law.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Which workers should attend hand and power tools safety training?", a: "Anyone whose job involves using hand tools or powered tools, and the supervisors who oversee them. That covers workshop staff, maintenance teams, construction and civil crews, and any employee who picks up a drill, grinder, cut-off saw or nail gun. You decide the list from your own risk assessment and your work." },
+      { q: "Is hand and power tools safety training a legal requirement?", a: "The OHS Act does not name these tools individually, but section 8 places a general duty on employers to provide the training and supervision workers need to work safely. A tool user who has never been trained on the hazards of the tool is hard to defend if something goes wrong." },
+      { q: "How long is the RSTL Centre course?", a: "It runs for one day and costs R800 per learner. Teaching can be delivered at your premises, at a centre, or online for the theory, so the format can be shaped around your team and your site rather than the other way around." },
+      { q: "How long does the certificate last?", a: "There is no fixed period written into the law for this course. The best approach is to check what your client, your insurer or a tender specifies, then set a refresher interval you can defend based on the risk in the work and how quickly your staff turn over." },
+      { q: "Can you train a group of our employees on site?", a: "Yes. On site delivery lets the trainer work with the tools, the layout and the tasks your team really uses, which makes the training more useful than a generic session. Group bookings are negotiable, and you can start the conversation from our [course list](/courses)." },
+      { q: "What is the difference between hand tools and power tools training?", a: "Hand tools training covers manual tools such as chisels, spanners and knives. Power tools training covers powered and abrasive tools such as drills, grinders and cut-off saws. The R800 course covers both, and the [Power Tools course](/courses/power-tools) goes deeper where powered tools dominate the job." },
+      { q: "How do we arrange training for our team?", a: "Send us the courses your team needs, the number of learners and your location, and we will quote for the group. RSTL Centre runs daily classes with no waiting period, trains at Midrand, Durban and Mthatha, and can deliver on site nationally." },
+    ],
+    closingHeading: "Booking hand and power tools safety training for your team",
+    courseLinks: [
+      { href: "/courses/power-tools", label: "Power Tools course" },
+      { href: "/courses/hand-and-power-tools", label: "Hand and Power Tools Safety course page" },
+    ],
+  },
+  {
+    slug: "group-and-on-site-safety-training",
+    title: "Booking Safety Training for Your Whole Team: Group Rates, On-Site Delivery and a Training Matrix",
+    metaTitle: "Group and On-Site Safety Training",
+    metaDescription: "Group and on-site safety training for South African employers: how delivery options compare, group rates for five or more, and a training matrix for audits.",
+    primaryKeyword: "group and on-site safety training",
+    secondaryKeywords: ["corporate safety training booking", "on-site safety training for teams", "group training rates south africa", "employee training matrix"],
+    category: "Business",
+    date: "2026-12-17",
+    readMinutes: 8,
+    excerpt: "How to book group and on-site safety training for your workforce, compare delivery options, use group rates, and build a training matrix your auditor will accept.",
+    intro: [
+      "Group and on-site safety training is how most South African employers put a whole crew through the same course at the same time, without sending everyone to a venue far from the job. RSTL Centre runs it as a managed service for businesses: you tell us the team, the site and the dates, and we deliver the training on your premises, at a centre, or online.",
+      "This is the page to read if you are booking for a department, a site team or a whole workforce rather than for one person. It sets out how the three delivery options compare, what group rates mean for five or more learners, and how a simple training matrix keeps your records clean when an inspector or a client asks.",
+    ],
+    closing: [
+    ],
+    sections: [
+      {
+        heading: "What is group and on-site safety training?",
+        paragraphs: [
+          "Group and on-site safety training is a booking model where an employer books a course for several learners at once and chooses where it is delivered. On-site means the trainer comes to your premises. At a centre means your team travels to a classroom in Midrand, Durban or Mthatha. Online covers the theory.",
+          "The advantage is control. You keep the team together, you fit the session around your operating hours, and the trainer can build the examples around the hazards your people actually meet. For a business booking training rather than an individual attending a public course, that fit is the whole point.",
+        ],
+      },
+      {
+        heading: "How do on-site, centre and online delivery compare?",
+        paragraphs: [
+          "The three delivery options differ mainly in travel, cost and how closely the training can match your site. The table below sets out the trade-offs so you can pick the format that fits the team, the budget and the urgency rather than defaulting to one every time.",
+          "For most employers the decision comes down to headcount and distance. The larger the team and the further you are from a centre, the more on-site delivery saves once you count travel, accommodation and lost working time rather than just the course fee.",
+        ],
+        table: {"head": ["Delivery option", "Best for", "What you gain", "What to weigh up"], "rows": [["On-site at your premises", "Teams of five or more, shift workers, remote sites", "No travel or accommodation cost per delegate, trainer works with your tools and layout, minimal time off the job", "Needs a suitable training space and equipment on site, plus travel time for the trainer"], ["At an RSTL Centre", "Small groups, individuals added to a public class", "Daily classes with no waiting period, fully equipped classrooms, fixed published prices", "Every delegate travels, and working time is lost getting to and from the venue"], ["Online", "Theory-heavy subjects, scattered teams", "No travel at all, theory done where staff are based, easy to schedule", "Practical, machine and hands-on elements still need a physical session"]]},
+      },
+      {
+        heading: "Do you offer group rates for teams of five or more?",
+        paragraphs: [
+          "Group rates are negotiable for bookings of five or more learners, and they are worth asking about before you compare quotes on the headline course fee alone. For a team, the group rate and the delivery format usually move the total cost more than any other factor.",
+          "The reason is simple. When a whole team travels to a centre, the invoice carries more than the course: there are travel days, accommodation and the working time the team is off the job. Training on your own site removes most of that, so the saving shows up even when the per learner fee is similar. Tell us the team size, the courses and the dates and we will put the number together. The published prices sit on the [course list](/courses), and group bookings are quoted on top of those.",
+        ],
+      },
+      {
+        heading: "How does a training matrix help you pass an audit?",
+        paragraphs: [
+          "A training matrix is a single document that maps each job role to the training it requires, the date it was completed, and the date a refresher or renewal is due. It turns a pile of certificates into one view an inspector, a client or a tender panel can read in a minute.",
+          "Build yours around your roles rather than your people, so it survives staff changes. For each role, list the courses the law, your risk assessment or your client requires, then a column for evidence and a column for the next due date. Common entries include the [Health and Safety Representative course](/courses/health-and-safety-representative), first aid, working at heights and the operator courses that match your machines.",
+          "A matrix earns its keep when a tender asks you to prove compliance, or when an inspector wants to see that your appointments and training line up. It also makes your budget easier to plan, because you can see a wave of renewals coming months ahead instead of scrambling when a certificate runs out.",
+        ],
+      },
+      {
+        heading: "Can you run occupational medicals for the same team?",
+        paragraphs: [
+          "Yes. RSTL Centre also provides occupational medicals through its [medicals service](/medicals), covering pre-employment, working-at-heights, fitness-to-work and exit assessments. Pairing the medicals with the training for the same team keeps the paperwork in one place and saves a separate trip for your staff.",
+          "Mobile units cover Gauteng, Mpumalanga, Limpopo and the Free State, so a site-based team can be assessed where they work rather than travelling to a clinic. For an employer this matters because a fitness-to-work or working-at-heights medical is often a condition of putting a worker on a task, and it needs to line up with the training that goes with it.",
+        ],
+      },
+      {
+        heading: "Request a quote for your team",
+        paragraphs: [
+          "If you are ready to move, the fastest route is to tell us three things: the courses your team needs, how many learners are involved, and where you are. From there we will confirm whether on-site, centre or online delivery suits you best and send a group quote. Start with the [course list](/courses) to pick your subjects, add [occupational medicals](/medicals) if your site needs them, and [contact us](/contact) to book training for your whole team.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Can you train our whole team in one session?", a: "Yes. Group bookings are the normal way employers put a crew through a course, and they can be delivered on site at your premises, at a centre, or online for the theory. Tell us the team size, the courses and the dates and we will confirm the best format." },
+      { q: "Do you offer discounts for larger groups?", a: "Group rates are negotiable for bookings of five or more learners. The saving comes partly from the rate and partly from the delivery format, because on-site training removes the travel, accommodation and lost working time that a centre booking adds for every delegate." },
+      { q: "What is on-site training and how does it work?", a: "On-site training means the facilitator comes to your premises and runs the course there. It suits teams of five or more and works well for shift workers and remote sites. You provide a suitable training space, and the trainer builds the session around your tools and layout." },
+      { q: "What is a training matrix and do we need one?", a: "A training matrix maps each role to the training it needs, the completion date and the next due date. It is not itself a legal requirement, but it is the fastest way to show an inspector, client or tender panel that your team is trained and current. Most employers with regular audits keep one." },
+      { q: "Can we mix on-site training with occupational medicals?", a: "Yes. RSTL Centre offers occupational medicals as well as training, including pre-employment, working-at-heights, fitness-to-work and exit assessments. Mobile units cover Gauteng, Mpumalanga, Limpopo and the Free State, which lets both the medicals and the training reach a site-based team." },
+      { q: "How quickly can you run a course for our team?", a: "RSTL Centre runs daily classes with no waiting period, so a public course can often take your learners almost immediately. For an on-site booking, timing depends on your dates and the trainer's schedule, so the earlier you tell us the better." },
+      { q: "How do we get a quote for a group booking?", a: "Send us the courses your team needs, the number of learners and your location through the [contact page](/contact). We will confirm the delivery format and send a quote for the group. The published course prices are on the [course list](/courses) and group rates are quoted on top." },
+    ],
+    closingHeading: "",
+    courseLinks: [
+      { href: "/courses/health-and-safety-representative", label: "Health and Safety Representative course" },
+    ],
+  },
+  {
+    slug: "grinders-and-cut-off-saw-operator-training",
+    title: "Grinders and Cut-Off Saw Operator Training for Your Team",
+    metaTitle: "Grinders and Cut-Off Saw Operator Training",
+    metaDescription: "Grinders operator training and cut-off saw training for South African teams: abrasive-wheel hazards, who must be trained, what the R1,250 courses cover.",
+    primaryKeyword: "grinders operator training",
+    secondaryKeywords: ["cut-off saw operator training", "angle grinder safety course", "abrasive wheel training south africa", "operator training for employers"],
+    category: "Business",
+    date: "2026-12-17",
+    readMinutes: 7,
+    excerpt: "Grinders operator training and cut-off saw training for employers: the hazards of abrasive wheels, who must be trained, and what the R1,250 courses cover.",
+    intro: [
+      "Grinders operator training prepares your team to use angle grinders and abrasive wheels safely, and cut-off saw operator training does the same for the saws used to cut masonry, steel and pavement. Both are high-risk tools, and both sit inside your duty as an employer to train workers on the hazards of the job before they pick them up.",
+      "A grinder or a cut-off saw is one of the most common tools on a site and one of the most unforgiving when it goes wrong. A wheel that shatters, a saw that kicks back or a guard removed for convenience can turn a routine cut into a serious injury. The training exists to make those failures far less likely.",
+    ],
+    closing: [
+      "If your team grinds and cuts on site, start with the [Grinders Operator course](/courses/grinders-operator) and the [Cut-Off Saw Operator course](/courses/cut-off-saw-operator) at R1,250 per learner each, then tell us your team size, your site and your dates. We will [put together a quote for your operators](/contact) and confirm whether on-site or centre delivery suits you best, so your teams are trained on the tools they actually use.",
+    ],
+    sections: [
+      {
+        heading: "What does grinders operator training cover?",
+        paragraphs: [
+          "Grinders operator training covers the safe use of angle grinders and the abrasive wheels they run. Learners work through wheel selection and rating, matching the wheel to the machine and the material, fitting and inspecting wheels, keeping the guard in place, and the personal protective equipment a grinder demands, including eye, face, ear and hand protection.",
+          "The course also covers the habits that prevent the worst injuries: never forcing a wheel, checking the maximum speed rating, isolating the tool before a wheel change, and understanding kickback and how body position makes it more or less likely. Abrasive-wheel hazards get specific attention because a damaged or wrong-rated wheel can fail without warning.",
+        ],
+      },
+      {
+        heading: "Why are abrasive wheels and cut-off saws so hazardous?",
+        paragraphs: [
+          "Abrasive wheels and cut-off blades store energy at speed, and when a wheel bursts or a blade grabs, the fragments and the kickback travel fast. Cutting also throws sparks, dust and debris, and exposes the operator to noise and vibration, so the risk is a combination of impact, eye injury, burns and long-term exposure.",
+          "Cut-off saws add their own dangers. They are used on hard materials such as concrete, brick and steel, which makes kickback and blade contact more likely, and the dust from cutting masonry carries a respiratory risk. Training on technique, guarding, dust control and the right blade for the material is what keeps the work controlled rather than improvised.",
+        ],
+      },
+      {
+        heading: "Who must be trained to use a grinder or a cut-off saw?",
+        paragraphs: [
+          "Any employee who uses a grinder or a cut-off saw as part of the job should be trained on it, along with the supervisors who oversee that work. The OHS Act 85 of 1993 places a general duty on employers to provide the training and supervision workers need, so an operator who has never been taught the hazards of the tool is difficult to defend.",
+          "In practice the list runs across trades. Fabricators, welders, steel fixers, plumbers, tilers, roofers, and civil and construction crews all reach for these tools. If your risk assessment lists grinding or cutting as a task, the person doing it belongs on the training list, and the certificate becomes part of the evidence you keep.",
+        ],
+      },
+      {
+        heading: "How do the two courses compare?",
+        paragraphs: [
+          "The two courses share a focus on safe cutting and abrasive-wheel practice but differ in the tool and the hazards they drill. The table below sets out the comparison so you can see which fits each part of your team, and whether you need both.",
+          "Many employers put the same operators through both, because a team that grinds and cuts on the same site needs competence in each tool rather than a single generic certificate.",
+        ],
+        table: {"head": ["Item", "Grinders Operator", "Cut-Off Saw Operator"], "rows": [["Tool covered", "Angle grinders and abrasive wheels", "Petrol and electric cut-off saws"], ["Main hazards addressed", "Wheel burst, kickback, sparks, eye and hand injury", "Kickback, blade contact, dust, noise, burns"], ["Core skills taught", "Wheel selection and rating, guarding, inspection, safe cutting", "Blade choice, two-handed grip, cut technique, dust and water control"], ["Duration", "One day", "One day"], ["Price", "R1,250 per learner", "R1,250 per learner"]]},
+      },
+      {
+        heading: "What does the training cost?",
+        paragraphs: [
+          "Each course is R1,250 per learner for one day. The [Grinders Operator course](/courses/grinders-operator) and the [Cut-Off Saw Operator course](/courses/cut-off-saw-operator) are priced separately, so you only pay for the tool each learner actually uses, unless you book both for the same person.",
+          "Delivery can be arranged on site at your premises, at a centre in Midrand, Durban or Mthatha, or online for the theory. For a team of five or more, on-site delivery lets the trainer work with your own grinders and saws, which is the most useful way to run practical training. Group bookings are negotiable.",
+        ],
+      },
+      {
+        heading: "Do grinder and cut-off saw certificates expire?",
+        paragraphs: [
+          "The law does not set a fixed expiry period for grinder or cut-off saw operator training, so there is no single number of years you can treat as a deadline. Refresher timing is a judgement you make as the employer, guided by the risk in the work, the pace of staff turnover and how much the tool work changes over time.",
+          "Set a refresher interval you can defend, and bring operators back sooner after a near miss, an incident, a long gap away from the tools, or the introduction of a new machine or blade type. As always, check what your client, your insurer or a tender requires, because a specific period is often imposed by the contract rather than by regulation.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Who needs grinders operator training?", a: "Any employee who uses an angle grinder or abrasive wheel as part of the job, plus their supervisors. That covers fabricators, welders, steel fixers, plumbers, tilers and construction crews. If grinding is on your risk assessment, the operator should be trained and the certificate kept on file." },
+      { q: "What is the difference between grinders and cut-off saw training?", a: "Grinders training covers angle grinders and abrasive wheels, including wheel rating and guarding. Cut-off saw training covers petrol and electric saws used to cut masonry, steel and pavement, with a focus on kickback, blade choice and dust control. Each is a separate course." },
+      { q: "How much does the training cost?", a: "Each course is R1,250 per learner for one day. The Grinders Operator and Cut-Off Saw Operator courses are priced separately, so you pay only for the tool each learner uses unless you book both. Group bookings for five or more are negotiable." },
+      { q: "Can you deliver this training on our site?", a: "Yes. On-site delivery lets the trainer work with your own tools and layout, which is the most useful way to run practical operator training, and it removes travel and accommodation cost for every delegate. Classes can also run at a centre in Midrand, Durban or Mthatha." },
+      { q: "How long is the certificate valid?", a: "There is no fixed validity period written into the law for these courses. Set a refresher interval you can defend based on the risk and your turnover, bring operators back sooner after an incident or a change of equipment, and check what your client or a tender specifies." },
+      { q: "Do we need to train grinders and cut-off saws separately?", a: "Yes. They are two different tools with different hazards and techniques, and each has its own course and certificate. Many employers book both for the same operators, because a team that grinds and cuts on the same site is expected to be competent in each tool." },
+      { q: "How do we book training for our operators?", a: "Send us the courses, the number of learners and your location through the [contact page](/contact), and we will confirm the format and send a group quote. RSTL Centre runs daily classes with no waiting period and trains at Midrand, Durban and Mthatha." },
+    ],
+    closingHeading: "Booking operator training for your team",
+    courseLinks: [
+      { href: "/courses/grinders-operator", label: "Grinders Operator course" },
+      { href: "/courses/cut-off-saw-operator", label: "Cut-Off Saw Operator course" },
+    ],
+  },
+  {
+    slug: "leak-detection-training-plumbing-teams",
+    title: "Leak Detection Training for Plumbing and Water Teams",
+    metaTitle: "Leak Detection Training for Plumbing Teams",
+    metaDescription: "Leak detection training for plumbing and water teams: why employers invest, what the course covers, and how it pairs with plumbing general skills training.",
+    primaryKeyword: "leak detection training",
+    secondaryKeywords: ["leak detection course for plumbers", "water loss training south africa", "plumbing maintenance training", "leak detection and maintenance"],
+    category: "Business",
+    date: "2026-12-17",
+    readMinutes: 7,
+    excerpt: "Leak detection training for plumbing and water teams: why employers invest, what the course covers, and how it pairs with plumbing general skills training.",
+    intro: [
+      "Leak detection training equips plumbing, water and maintenance teams to find leaks quickly and accurately, before a small fault turns into a repair bill, a water loss or a damage claim. For an employer, it turns a reactive call-out habit into planned maintenance and makes your team sharper on every job they attend.",
+      "Water loss is expensive, and it is often invisible until the meter, the bill or the damage tells you about it. A team trained to trace leaks methodically finds the problem faster, disturbs less of the building or the ground, and fixes it once. That is the case this course makes to a business.",
+    ],
+    closing: [
+      "If you run a plumbing, water or maintenance team, start with the [Leak Detection and Maintenance course](/courses/leak-detection-maintenance) and consider adding the [Plumbing General Skills course](/courses/plumbing-general-skills) at R4,500 so your team can both find a leak and fix it properly. Tell us your team size, your site and your dates, and we will [put together a quote for your team](/contact) and confirm the delivery format that suits your operation best.",
+    ],
+    sections: [
+      {
+        heading: "What is leak detection training?",
+        paragraphs: [
+          "Leak detection training teaches a maintenance or plumbing team how to locate leaks in water systems using method rather than guesswork. Learners work through how to read a system, isolate sections, use pressure and flow tests, and apply the tools that reveal where water is escaping, including acoustic and non-destructive methods.",
+          "The focus is on the whole task: finding the leak, confirming it, and deciding the best repair. Rather than digging or opening up walls on a hunch, a trained operator narrows the search area first, which reduces unnecessary damage and cuts the time and cost of the repair for the employer paying for it.",
+        ],
+      },
+      {
+        heading: "Why should employers invest in leak detection skills?",
+        paragraphs: [
+          "Employers invest in leak detection training because water loss, rework and emergency call-outs all carry a cost that a planned approach reduces. A team that finds leaks quickly spends less time on repeat visits, causes less damage while looking, and keeps water bills and site disruption under control in a way that is hard to achieve by reacting after a burst.",
+          "There is a compliance angle too. Under the OHS Act 85 of 1993 an employer must provide workers with the training and instruction their tasks require, and maintenance and plumbing work is no exception. A trained team is also easier to insure and easier to defend, because you can show that the people doing the work were competent for it.",
+        ],
+      },
+      {
+        heading: "What does the course cover?",
+        paragraphs: [
+          "The Leak Detection and Maintenance course covers the practical steps of locating and managing leaks in water systems. Learners work through system layout and how to read it, isolation and sectional testing, pressure and flow measurement, and the acoustic and non-destructive techniques used to pinpoint a leak without unnecessary excavation.",
+          "The course also deals with the maintenance side: how to record findings, how to decide between repair and replacement, and how to plan work so a leak is fixed properly rather than patched. For plumbing and water teams, that mix of detection and maintenance skills is what turns a fault-finding visit into a lasting repair.",
+        ],
+      },
+      {
+        heading: "How does it pair with plumbing general skills training?",
+        paragraphs: [
+          "Leak detection works best alongside a solid plumbing foundation, which is why employers often book it together with plumbing general skills training. Detection finds the problem; general plumbing skills make sure the repair that follows is done to a proper standard rather than treated as an emergency patch.",
+          "The [Plumbing General Skills course](/courses/plumbing-general-skills) is R4,500 and builds the core competencies a plumbing team needs across installation, maintenance and repair. The [Leak Detection and Maintenance course](/courses/leak-detection-maintenance) then sharpens the fault-finding side. Booked together, they cover the full loop from finding a leak to fixing it correctly the first time.",
+        ],
+      },
+      {
+        heading: "How do the two courses compare?",
+        paragraphs: [
+          "The two courses serve different parts of the same job, so the table below sets out what each one covers and how they combine. It helps you decide whether your team needs the foundation, the specialist skill, or both, depending on the work they do.",
+          "If your team already has plumbing experience, the leak detection course is the sharper add. If you are building a maintenance capability from the ground up, start with general skills and add detection alongside it.",
+        ],
+        table: {"head": ["Item", "Leak Detection and Maintenance", "Plumbing General Skills"], "rows": [["Main focus", "Tracing and confirming leaks, then planning the repair", "Core plumbing installation, maintenance and repair"], ["Best for", "Maintenance and water teams responding to leaks and losses", "Plumbing teams and new entrants to the trade"], ["Skills built", "System reading, isolation, pressure and flow testing, acoustic detection", "Pipework, joints, fittings, safe work practice and repair"], ["Delivery", "On site, at a centre, or online for theory", "On site, at a centre, or online for theory"], ["Price", "Request a quote", "R4,500 per learner"]]},
+      },
+      {
+        heading: "How do we request a quote for our team?",
+        paragraphs: [
+          "Leak detection training is quoted per booking rather than sold at a fixed published price, because the right figure depends on your team size, your location and the delivery format. Send us the number of learners, your site and your dates through the [contact page](/contact) and we will put a quote together for the group.",
+          "The [Plumbing General Skills course](/courses/plumbing-general-skills) is published at R4,500 per learner and can be quoted alongside the detection course if you are booking the pair. Training runs at Midrand, Durban and Mthatha, can be delivered on site at your premises, and can be taken online for the theory.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "What is leak detection training?", a: "Leak detection training teaches a plumbing or maintenance team how to locate leaks in water systems using method rather than guesswork. Learners cover how to read a system, isolate sections, run pressure and flow tests, and use acoustic and non-destructive techniques to pinpoint a leak before any excavation begins." },
+      { q: "Why does an employer need leak detection skills on the team?", a: "Water loss, rework and emergency call-outs all cost money, and a trained team reduces each one. A team that finds leaks quickly spends less time on repeat visits and causes less damage while looking. It also helps you show that your workers were trained for the task, which supports your duty under the OHS Act." },
+      { q: "What does the Leak Detection and Maintenance course cover?", a: "It covers system layout and reading, isolation and sectional testing, pressure and flow measurement, and the acoustic and non-destructive techniques used to find a leak. It also deals with recording findings, deciding between repair and replacement, and planning work so the leak is fixed properly." },
+      { q: "How much does leak detection training cost?", a: "It is quoted per booking rather than sold at a fixed published price, because the figure depends on your team size, location and delivery format. Send us those details through the contact page and we will prepare a group quote. The Plumbing General Skills course is published at R4,500 per learner." },
+      { q: "Does it pair with plumbing general skills training?", a: "Yes, and many employers book the two together. Detection finds the problem; general plumbing skills make sure the repair is done to a proper standard. Plumbing General Skills is R4,500, and Leak Detection and Maintenance is quoted alongside it so the two cover the full loop from finding a leak to fixing it." },
+      { q: "Can you train our water or maintenance team on site?", a: "Yes. Leak detection training can run on site at your premises, which suits water and maintenance teams who work across a site or a network, or at a centre in Midrand, Durban or Mthatha. The theory can also be taken online, which helps when your team is spread out." },
+      { q: "How do we book leak detection training for our team?", a: "Send us the course, the number of learners and your location through the contact page, and we will confirm the format and send a quote. RSTL Centre runs daily classes with no waiting period, trains at Midrand, Durban and Mthatha, and can deliver on site nationally." },
+    ],
+    closingHeading: "Booking leak detection training for your team",
+    courseLinks: [
+      { href: "/courses/plumbing-general-skills", label: "Plumbing General Skills course" },
+      { href: "/courses/leak-detection-maintenance", label: "Leak Detection and Maintenance course" },
+    ],
+  },
+  {
+    slug: "construction-supervisor-training-south-africa",
+    title: "Construction Supervisor Training in South Africa: What the Role Requires",
+    metaTitle: "Construction Supervisor Training: Key Duties",
+    metaDescription: "Construction supervisor training for employers: what the Construction Regulations 2014 ask of supervisors, what a supervisor course covers, and how to book.",
+    primaryKeyword: "construction supervisor course",
+    secondaryKeywords: ["construction supervisor training", "construction regulations supervisor", "site supervisor safety training", "supervisor legal liability"],
+    category: "Business",
+    date: "2026-12-17",
+    readMinutes: 7,
+    excerpt: "A construction supervisor course builds the legal knowledge and inspection habits your site supervisors need to meet the duties in the Construction Regulations 2014.",
+    intro: [
+      "Construction supervisor training in South Africa is built around the Construction Regulations, which place specific duties on the person in charge of a site. A construction supervisor course gives your supervisors the legal knowledge, the inspection habits and the documentation skill to run a site that holds up under scrutiny. When an employer books this training, the aim is simple: fewer incidents, cleaner records and a supervisor who knows exactly what the law asks of the role. This guide explains what the role requires and how to get your team ready for it.",
+    ],
+    closing: [
+    ],
+    sections: [
+      {
+        heading: "What does the construction supervisor role require?",
+        paragraphs: [
+          "A construction supervisor is the person who runs the work on the ground and carries the day to day safety duty for it. The role requires the supervisor to plan the work, inspect the site, correct unsafe conditions, instruct the team and keep the records that show the duty was met.",
+          "The role is hands on. A supervisor is expected to be on site, to see how the work is actually being done, and to act before a shortcut becomes an incident. That means walking the work front, checking that the method being used matches the method that was planned, and making sure the people doing the task are competent for it.",
+          "It also means knowing what competence looks like. Under the Construction Regulations 2014, a person must be competent to carry out the duty assigned to them, and competence is the combination of training, experience and the ability to recognise and control risk in the task itself.",
+        ],
+      },
+      {
+        heading: "What do the Construction Regulations ask of a supervisor?",
+        paragraphs: [
+          "The regulations set the duty on the employer and the contractor, and the supervisor is the person who carries much of it on the ground. The supervisor must understand the hazards on the site, make sure safe work procedures are followed, ensure people are trained and equipped, and stop work that has become unsafe.",
+          "A supervisor who has never been trained on the regulations usually learns them the hard way, through an incident or a compliance visit. The paperwork that follows an incident asks the same questions every time: who was supervising, what instruction was given, what was inspected, and what was recorded. Training builds the habit of answering those questions in advance.",
+          "That matters most for the tasks that go wrong most often on a construction site: work at height, excavations, lifting operations and the movement of plant around people. A trained supervisor spots the exposure while there is still time to correct it, and knows which tasks need a permit, a method statement or a rescue plan before they start.",
+        ],
+      },
+      {
+        heading: "What does a construction supervisor course cover?",
+        paragraphs: [
+          "A construction supervisor course covers the supervisor legal duties, hazard identification, risk assessment, the permit and inspection systems, and the records that prove the duty was met. It is practical by design: the aim is a supervisor who can plan a safe method, brief the team and document it without being told.",
+          "Content typically runs through the following areas:",
+        ],
+        list: [
+          "The OHS Act 85 of 1993 and the Construction Regulations 2014, and what they require of the supervisor.",
+          "Hazard identification and risk assessment for the tasks on site.",
+          "Safe work procedures, method statements and permits to work.",
+          "Site inspection, housekeeping and the control of unsafe conditions.",
+          "Incident reporting, investigation and the difference between the two.",
+          "Induction and toolbox talks that change what people actually do.",
+        ],
+      },
+      {
+        heading: "What does the role involve, and what does training build?",
+        paragraphs: [
+          "The clearest way to see the value of supervisor training is to line the daily duties up against what training adds. The table below sets the main supervisor duties beside the skill or knowledge that training builds for each one, so you can judge the gap on your own site before you book.",
+        ],
+        table: {"head": ["Supervisor duty", "What training builds"], "rows": [["Plan the work and the method", "Knowledge of safe work procedures and method statements"], ["Inspect the site", "A repeatable inspection routine and a sense of what to look for"], ["Correct unsafe conditions", "Confidence to stop work and the authority to act"], ["Instruct and brief the team", "Clear toolbox talks and site inductions"], ["Keep records", "Documents that stand up to a compliance review"], ["Respond to incidents", "The correct reporting and investigation process"]]},
+      },
+      {
+        heading: "Why pair it with OHS Act and risk assessment training?",
+        paragraphs: [
+          "Supervisor training is strongest when it sits on top of the wider legal and risk framework. The OHS Act course gives your supervisors the parent law and its general duties, while risk assessment training (HIRA) gives them the method for identifying and rating hazards before the work starts.",
+          "A supervisor who understands the [OHS Act 85 of 1993](/courses/ohs-act) can place the Construction Regulations in context, and one who can run a [risk assessment (HIRA)](/courses/risk-assessment-hira) can turn a vague worry about a task into a written control that the team follows. Employers who book the set together usually find supervisors apply all three in the same daily routine rather than treating them as separate tickets.",
+          "Where supervisors carry management responsibility, [legal liability and compliance training](/courses/legal-liability-and-compliance-training) is a sensible addition, because it explains how personal duty attaches to the role. For sites where work at height is routine, [working at heights training](/courses/working-at-heights) rounds out the picture.",
+        ],
+      },
+      {
+        heading: "Booking training for your supervisors",
+        paragraphs: [
+          "If your supervisors are carrying the site duty without the training behind it, the fix is a booking rather than a policy. RSTL Centre runs construction supervisor training at its centres in Midrand, Durban and Mthatha, or on site at your premises anywhere in the country. Group rates are negotiable.",
+          "See the [construction supervisor course](/courses/construction-supervisor) page for detail, or [contact us](/contact) to request a quote for your team.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "What is a construction supervisor course?", a: "It is training that prepares a site supervisor to carry the day to day safety duty under the Construction Regulations 2014. It covers legal duties, hazard identification, risk assessment, inspections, method statements and record keeping, with the aim of a supervisor who can plan safe work and document it." },
+      { q: "Do supervisors need a formal qualification for the role?", a: "The regulations require a supervisor to be competent, which means the right training, experience and ability to manage the risk in the task. A formal course is the clearest way to show that competence, and to build the inspection and documentation habits the role demands." },
+      { q: "How long does construction supervisor training take?", a: "Course length depends on the programme your team needs. RSTL Centre quotes construction supervisor training to suit the group, so an employer booking several supervisors is best served by requesting a quote and confirming the days required. Daily classes run with no waiting period." },
+      { q: "How much does construction supervisor training cost?", a: "Construction supervisor training is quoted per group rather than sold at a single published rate, so the price depends on the number of delegates and the delivery you choose. Request a quote for your team, and remember that group rates are negotiable for larger bookings." },
+      { q: "What is the difference between a supervisor and a safety officer?", a: "A supervisor runs the work and its safety on the ground and carries a direct duty for the people doing the task. A safety officer advises, audits and monitors across the site. The two roles support each other, and a site usually needs both, trained to different levels." },
+      { q: "Can the training be delivered on site for our team?", a: "Yes. RSTL Centre delivers on site at your premises, at its centres in Midrand, Durban and Mthatha, or online. On site delivery lets you train a whole supervisory team in one visit, and group rates are negotiable for larger bookings." },
+      { q: "Should supervisors also do OHS Act and risk assessment training?", a: "Yes. The OHS Act course gives supervisors the parent law and its general duties, and risk assessment training gives them the method for rating hazards before work starts. Booked together with construction supervisor training, the three cover the legal, risk and site duties in one programme." },
+    ],
+    closingHeading: "",
+    courseLinks: [
+      { href: "/courses/ohs-act", label: "OHS Act 85 of 1993" },
+      { href: "/courses/risk-assessment-hira", label: "risk assessment (HIRA)" },
+      { href: "/courses/legal-liability-and-compliance-training", label: "legal liability and compliance training" },
+      { href: "/courses/working-at-heights", label: "working at heights training" },
+      { href: "/courses/construction-supervisor", label: "construction supervisor course" },
+    ],
+  },
+  {
+    slug: "stormwater-and-drainage-training-civil-contractors",
+    title: "Stormwater and Drainage Training for Civil Contractors",
+    metaTitle: "Stormwater and Drainage Training for Contractors",
+    metaDescription: "Stormwater training for civil contractors: what the stormwater course covers, who should attend, how it differs from drainage training, and how to book.",
+    primaryKeyword: "stormwater training",
+    secondaryKeywords: ["stormwater course", "drainage training", "civil contractor training", "stormwater installation"],
+    category: "Business",
+    date: "2026-12-17",
+    readMinutes: 7,
+    excerpt: "Stormwater training gives your civil crews the fall, pipe laying and inspection discipline that keeps water moving and keeps completed work defensible.",
+    intro: [
+      "Stormwater training prepares your civil crews to install, maintain and inspect the systems that carry water away from roads, buildings and sites. For a civil contractor the risk is simple: a stormwater system that is laid at the wrong fall or joined badly fails in the first heavy rain, and the rework lands on your bill. When an employer books stormwater training for a team, the aim is work that is built right the first time. This guide covers what the work demands, what the course covers and how to book.",
+    ],
+    closing: [
+    ],
+    sections: [
+      {
+        heading: "Why does stormwater training matter for civil contractors?",
+        paragraphs: [
+          "Stormwater work is unforgiving, because a system that is laid at the wrong fall or joined badly fails in the first heavy rain. Training gives your crews the design intent, the pipe laying standards and the inspection points that keep water moving and keep the completed work defensible.",
+          "Most stormwater failures are not dramatic. They show up as ponding at an inlet, a sag in a pipeline, a joint that weeps, or a structure that settles because the bedding was wrong. Each one is cheap to prevent during construction and expensive to fix once the road is reinstated.",
+          "For contractors working for municipalities and provincial roads departments, the pressure is higher again. Those clients inspect, they hold retention, and they expect the work to comply with the drawings and the specifications. A crew that understands why the fall matters and where the inspection points sit is a crew that passes handover without argument.",
+        ],
+      },
+      {
+        heading: "What does the stormwater course cover?",
+        paragraphs: [
+          "The stormwater course covers the components of a stormwater system, the fall and gradient that make it drain, pipe laying and jointing, inlet and outlet structures, and the inspection and maintenance routines that keep it working. It is practical and site focused.",
+          "Content typically runs through the following areas:",
+          "Crews who already lay pipes benefit from the [pipe laying and jointing course](/courses/pipe-laying-jointing), and teams building the road itself often pair this with [roadworks training](/courses/roadworks) and [paving and kerbs](/courses/paving-and-kerbs) so the whole package is covered in one programme.",
+        ],
+        list: [
+          "The parts of a stormwater system, from kerb inlets and catch pits to pipelines and outfalls.",
+          "Fall, gradient and why level is checked before cover.",
+          "Pipe laying, bedding, jointing and backfill to specification.",
+          "Concrete structures such as headwalls, culverts and manholes.",
+          "Testing, inspection and the records that support handover.",
+          "Routine maintenance, cleaning and the causes of blockages.",
+        ],
+      },
+      {
+        heading: "What is the difference between stormwater and drainage training?",
+        paragraphs: [
+          "Stormwater training deals with surface water and runoff moving through the ground and along roads, while drainage and rainwater systems training deals with the wastewater and rainwater plumbing that serves buildings and connects to the municipal network. The two are related but they are not the same job, and the table below sets out the difference.",
+          "The [drainage and rainwater systems course](/courses/drainage-rainwater-systems) runs at R4,500, and it suits plumbing and building services teams more than road crews. Stormwater training is quoted per group, so request a quote for the mix of delegates you have.",
+        ],
+        table: {"head": ["Aspect", "Stormwater systems", "Drainage and rainwater systems"], "rows": [["What it carries", "Surface water and runoff from roads, roofs and paved areas", "Wastewater and rainwater plumbing within a site"], ["Where it sits", "In the ground and along road reserves", "Inside and around buildings, to the connection"], ["Main risk", "Flooding, subsidence and blocked inlets", "Leaks, poor fall and connection failures"], ["Typical course", "Stormwater installation and maintenance", "Drainage and rainwater systems"]]},
+      },
+      {
+        heading: "Who on your team should attend?",
+        paragraphs: [
+          "The people who benefit most are the ones who control how the work is executed on the ground. That usually means pipe layers, gangers, foremen, site supervisors and the apprentices who will build these systems for years to come.",
+          "A foreman who has done the training can set the level, check the bedding and call the inspection at the right time rather than after the trench is backfilled. Supervisors who understand the specification can challenge a shortcut before it is buried. Sending a small group, rather than one person, is what changes how the crew works day to day.",
+        ],
+      },
+      {
+        heading: "Why do crews need to understand maintenance as well as installation?",
+        paragraphs: [
+          "A stormwater system only works if it keeps flowing, and most complaints a municipality receives are about blockages and ponding rather than collapsed pipes. Training that covers cleaning, inspection and the causes of blockage gives your crews the maintenance mindset that protects the asset after handover.",
+          "Blockages usually start small: silt and debris that collect at an inlet, a catch pit that is never cleaned, vegetation that takes hold in a channel. None of it is dramatic, and all of it is preventable with a routine. A crew that knows where a system is most likely to choke can build in the access and the falls that make future cleaning possible.",
+          "For a contractor, that knowledge also protects the defects liability period. If a system you built blocks within that window, you carry the call out. Teaching your teams to build for maintenance rather than only for the day of handover is how you reduce that exposure and keep the client relationship intact.",
+        ],
+      },
+      {
+        heading: "Booking training for your civil crew",
+        paragraphs: [
+          "If your crews are laying stormwater to a specification they have never been trained on, the fix is a booking rather than a bigger snag list. RSTL Centre runs stormwater and drainage training at its centres in Midrand, Durban and Mthatha, or on site at your premises anywhere in the country. Group rates are negotiable.",
+          "See the [stormwater course](/courses/stormwater) page for detail, or [contact us](/contact) to request a quote for your team.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "What is stormwater training?", a: "It is training that prepares a crew to install, maintain and inspect stormwater systems to specification. It covers system components, fall and gradient, pipe laying and jointing, structures, testing and the inspection records that support handover." },
+      { q: "Who should attend stormwater training?", a: "The people who control how the work is built: pipe layers, gangers, foremen and site supervisors, along with apprentices. Sending a small group rather than one person is what changes how the crew works day to day." },
+      { q: "How much does stormwater training cost?", a: "Stormwater training is quoted per group, so the price depends on the number of delegates and the delivery you choose. The related drainage and rainwater systems course runs at R4,500. Request a quote for your team, and note that group rates are negotiable." },
+      { q: "What is the difference between stormwater and drainage training?", a: "Stormwater training covers surface water and runoff in the ground and along road reserves. Drainage and rainwater systems training covers the wastewater and rainwater plumbing that serves buildings and connects to the municipal network." },
+      { q: "Can stormwater training be delivered on site?", a: "Yes. RSTL Centre delivers on site at your premises, at its centres in Midrand, Durban and Mthatha, or online. On site delivery lets you train a whole crew in one visit, and group rates are negotiable for larger bookings." },
+      { q: "Do municipalities require trained crews for stormwater work?", a: "Municipal and provincial clients inspect work against the drawings and specifications and often hold retention, so they expect the crew to build to standard. Training gives your team the fall, bedding and inspection discipline those handovers demand." },
+      { q: "What causes most stormwater system failures?", a: "Most failures come down to fall, bedding and joints: a pipeline laid at the wrong gradient, poor bedding that lets the pipe settle, or a joint that weeps. All three are cheap to prevent during construction and expensive to fix after reinstatement." },
+    ],
+    closingHeading: "",
+    courseLinks: [
+      { href: "/courses/pipe-laying-jointing", label: "pipe laying and jointing course" },
+      { href: "/courses/roadworks", label: "roadworks training" },
+      { href: "/courses/paving-and-kerbs", label: "paving and kerbs" },
+      { href: "/courses/drainage-rainwater-systems", label: "drainage and rainwater systems course" },
+      { href: "/courses/stormwater", label: "stormwater course" },
+    ],
+  },
+  {
     slug: "she-rep-training-for-your-business",
     title: "SHE Rep Training for Your Business: How Many Representatives You Need and What It Costs",
     metaTitle: "SHE Rep Training for Employers: Count and Cost",
