@@ -14,7 +14,7 @@ export default function Footer() {
       {/* hazard stripe accent */}
       <div className="hazard-stripes h-1.5 w-full" aria-hidden />
       <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
-        <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-[1.2fr_0.8fr_1fr_1fr_1fr]">
+        <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-[1.2fr_0.8fr_1fr_1fr_1fr_1fr]">
           {/* brand */}
           <div>
             {/* The footer carries the full RSTL/CENTRE lockup, so the name is already
@@ -110,6 +110,16 @@ export default function Footer() {
             <p className="mt-4 text-sm leading-relaxed text-cream/70">
               CNR Leads &amp; York Road, 1st Floor Old Mutual, Mthatha
             </p>
+            <div className="mt-3 space-y-1.5 text-sm">
+              <a href="tel:+277****2852" className="block text-cream/80 hover:text-white">078 045 2852</a>
+              <a href="mailto:info@rehtraining.co.za" className="block text-cream/80 hover:text-white">info@rehtraining.co.za</a>
+            </div>
+          </div>
+
+          {/* Nelspruit */}
+          <div>
+            <h3 className="font-display text-base text-white">Nelspruit Branch</h3>
+            <p className="mt-4 text-sm leading-relaxed text-cream/70">18 Tabak and Bester Street, Nelspruit, Mpumalanga</p>
             <div className="mt-3 space-y-1.5 text-sm">
               <a href="tel:+277****2852" className="block text-cream/80 hover:text-white">078 045 2852</a>
               <a href="mailto:info@rehtraining.co.za" className="block text-cream/80 hover:text-white">info@rehtraining.co.za</a>

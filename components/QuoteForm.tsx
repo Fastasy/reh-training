@@ -222,7 +222,7 @@ export default function QuoteForm() {
 
       <div>
         <label htmlFor="q-msg" className="mb-1.5 block text-sm font-semibold text-charcoal">
-          Message <span className="font-normal text-charcoal/50">(optional)</span>
+          Message <span className="text-brand">*</span>
         </label>
         <textarea
           id="q-msg"
@@ -231,6 +231,7 @@ export default function QuoteForm() {
           onChange={(e) => setMessage(e.target.value)}
           placeholder="Number of learners, preferred dates, on-site or centre-based..."
           className="w-full resize-none rounded-xl border border-line bg-white px-4 py-3 text-charcoal placeholder:text-charcoal/40 focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/20"
+          required
         />
       </div>
 

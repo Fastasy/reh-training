@@ -25,7 +25,7 @@ export const SITE = {
     tiktok: "https://www.tiktok.com/@rehsafetytraining",
   },
   /** Service area: national delivery, three training centres. */
-  areaServed: ["South Africa", "Midrand", "Johannesburg", "Durban", "Mthatha"],
+  areaServed: ["South Africa", "Midrand", "Johannesburg", "Durban", "Mthatha", "Nelspruit", "Mpumalanga"],
   /** Prices on the site start here; helps Google render the price range. */
   priceRange: "R600 - R7,900",
   branches: [
@@ -54,6 +54,15 @@ export const SITE = {
       street: "CNR Leeds & York Road, 1st Floor Old Mutual",
       city: "Mthatha",
       region: "Eastern Cape",
+      country: "ZA",
+      phone: "+277****2852",
+    },
+    {
+      id: "nelspruit",
+      name: "RSTL Centre Nelspruit",
+      street: "18 Tabak and Bester Street",
+      city: "Nelspruit",
+      region: "Mpumalanga",
       country: "ZA",
       phone: "+277****2852",
     },

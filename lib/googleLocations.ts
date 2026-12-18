@@ -1,4 +1,4 @@
-// Google Business Profile data for RSTL Centre's three branches.
+// Google Business Profile data for RSTL Centre's branches.
 // Place IDs resolved from live Google Maps lookups (2026-09-09, Googlebot-rendered
 // search results + place-page verification):
 //   - Midrand: already in use on the site (resolved 2026-08-27).
@@ -8,8 +8,10 @@
 // Place IDs are stable across a name change, but `profileName` is quoted to visitors
 // ("Rating and reviews shown are from ...'s Google Business Profile"), so it must be
 // updated here the moment the client renames the profiles in Google Business Profile.
+//
+// Nelspruit: Place ID pending — GBP profile not yet claimed.
 
-export type GoogleLocationId = "midrand" | "durban" | "mthatha";
+export type GoogleLocationId = "midrand" | "durban" | "mthatha" | "nelspruit";
 
 export type GoogleLocation = {
   id: GoogleLocationId;
@@ -67,6 +69,16 @@ export const GOOGLE_LOCATIONS: GoogleLocation[] = [
       "https://www.google.com/maps/place/?q=place_id:ChIJ7ctwo2ZvlR4RfvD4cUs5rV4",
     reviewUrl:
       "https://search.google.com/local/writereview?placeid=ChIJ7ctwo2ZvlR4RfvD4cUs5rV4",
+  },
+  {
+    id: "nelspruit",
+    label: "Nelspruit",
+    profileName: "RSTL Centre Nelspruit",
+    address: "18 Tabak and Bester Street, Nelspruit, Mpumalanga",
+    embedQuery: "18 Tabak and Bester Street, Nelspruit, Mpumalanga",
+    placeId: "",
+    mapsUrl: "https://www.google.com/maps/search/?api=1&query=18+Tabak+and+Bester+Street+Nelspruit",
+    reviewUrl: "https://www.google.com/maps/search/?api=1&query=18+Tabak+and+Bester+Street+Nelspruit",
   },
 ];
 

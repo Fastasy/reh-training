@@ -87,7 +87,7 @@ const WHY = [
   },
   {
     title: "Daily Classes, No Waiting",
-    desc: "Daily classes across Midrand, Durban and Mthatha with no waiting period. Keep your teams trained and your projects on schedule.",
+    desc: "Daily classes across Midrand, Durban, Mthatha and Nelspruit with no waiting period. Keep your teams trained and your projects on schedule.",
     icon: "M13 10V3L4 14h7v7l9-11h-7z",
   },
 ];
@@ -156,7 +156,7 @@ export default function Home() {
             </h1>
             <p className="mt-4 max-w-2xl text-lg leading-relaxed text-cream/80">
               Accredited health and safety training for South African companies.
-              On-site at your premises or at our centres in Midrand, Durban and Mthatha.
+              On-site at your premises or at our centres in Midrand, Durban, Mthatha and Nelspruit.
               Daily classes, group rates, full compliance with SA unit standards.
             </p>
           </div>
@@ -192,7 +192,7 @@ export default function Home() {
             {[
               { v: `${COURSE_COUNT}+`, l: "Courses on offer" },
               { v: "3", l: "Delivery modes — online, on-site, centre" },
-              { v: "3", l: "Training centres — Midrand, Durban & Mthatha" },
+              { v: "4", l: "Training centres — Midrand, Durban, Mthatha & Nelspruit" },
               { v: "Daily", l: "Classes with no waiting period" },
             ].map((s) => (
               <div key={s.l}>
@@ -291,7 +291,7 @@ export default function Home() {
               <p className="mt-4 leading-relaxed text-cream/75">
                 Whether you need to train one SHE rep or your entire site team, we make it
                 straightforward. On-site training at your premises across South Africa, at our
-                centres in Midrand, Durban and Mthatha, or online — whatever keeps your
+                centres in Midrand, Durban, Mthatha and Nelspruit, or online — whatever keeps your
                 operations running.
               </p>
               <ul className="mt-6 space-y-3">
@@ -499,7 +499,7 @@ export default function Home() {
               <p className="mt-4 leading-relaxed text-charcoal/70">
                 Excel basics, customer service, time management, clear communication. Short,
                 hands-on courses your team can put to work right away, delivered online, on-site
-                or at our centres in Midrand, Durban and Mthatha.
+                or at our centres in Midrand, Durban, Mthatha and Nelspruit.
               </p>
               <ul className="mt-6 space-y-3">
                 {[
