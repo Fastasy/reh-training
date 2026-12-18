@@ -1,6 +1,6 @@
 # RSTL Centre
 
-Accredited health and safety training, OHS consulting and occupational medicals in South Africa. SAQA-aligned courses delivered online, on-site and at our centres in Midrand, Durban and Mthatha. Daily classes, no waiting period, group discounts.
+Accredited health and safety training, OHS consulting and occupational medicals in South Africa. SAQA-aligned courses delivered online, on-site and at our centres in Midrand, Durban, Mthatha and Nelspruit. Daily classes, no waiting period, group discounts.
 
 ## Key pages
 
@@ -12,6 +12,16 @@ Accredited health and safety training, OHS consulting and occupational medicals 
 
 ## Articles
 
+- [First Aid Training for Your Workforce: Level 1, 2 or 3?](https://www.rstlcentre.co.za/articles/first-aid-training-for-employees)
+- [First Aid Level 2 for Supervisors and Team Leaders: Who Should Attend](https://www.rstlcentre.co.za/articles/first-aid-level-2-supervisors)
+- [First Aid Level 3: Which of Your Staff Actually Need It](https://www.rstlcentre.co.za/articles/first-aid-level-3-who-needs-it)
+- [Basic Firefighting Training for Your Team: The Employer Legal Duty](https://www.rstlcentre.co.za/articles/basic-firefighting-training-employers)
+- [Hand and Power Tools Safety Training for Workshops and Sites](https://www.rstlcentre.co.za/articles/hand-and-power-tools-safety-training)
+- [Booking Safety Training for Your Whole Team: Group Rates, On-Site Delivery and a Training Matrix](https://www.rstlcentre.co.za/articles/group-and-on-site-safety-training)
+- [Grinders and Cut-Off Saw Operator Training for Your Team](https://www.rstlcentre.co.za/articles/grinders-and-cut-off-saw-operator-training)
+- [Leak Detection Training for Plumbing and Water Teams](https://www.rstlcentre.co.za/articles/leak-detection-training-plumbing-teams)
+- [Construction Supervisor Training in South Africa: What the Role Requires](https://www.rstlcentre.co.za/articles/construction-supervisor-training-south-africa)
+- [Stormwater and Drainage Training for Civil Contractors](https://www.rstlcentre.co.za/articles/stormwater-and-drainage-training-civil-contractors)
 - [SHE Rep Training for Your Business: How Many Representatives You Need and What It Costs](https://www.rstlcentre.co.za/articles/she-rep-training-for-your-business)
 - [Working at Heights Training for Your Site Teams: What Every Employer Must Provide](https://www.rstlcentre.co.za/articles/working-at-heights-training-employers)
 - [Does Your Site Need a Scaffolding Inspector? A Guide for Employers](https://www.rstlcentre.co.za/articles/does-your-site-need-a-scaffolding-inspector)
@@ -58,3 +68,4 @@ Accredited health and safety training, OHS consulting and occupational medicals 
 - Midrand: 14 Douglas Road, Glen Austin, Johannesburg, 1685
 - Durban: 62 Lilian Ngoyi Street, Windermere, Durban
 - Mthatha: 1st Floor, Old Mutual Building, Cnr York Road and Leeds Road, Mthatha, 078 045 2852
+- Nelspruit: 18 Tabak and Bester Street, Nelspruit, Mpumalanga
