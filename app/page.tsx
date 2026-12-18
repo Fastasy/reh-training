@@ -139,8 +139,7 @@ export default function Home() {
           aria-hidden
         />
         <div className="absolute inset-x-0 top-0 z-10">
-          <div className="hazard-stripes h-1.5 w-full" aria-hidden />
-        </div>
+                  </div>
 
         <div className="relative mx-auto flex min-h-[92svh] w-full max-w-7xl flex-col justify-between px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
           <div className="max-w-3xl lg:max-w-none">

@@ -7,8 +7,7 @@ export default function CTABand({ title, sub }: Props) {
   return (
     <section className="relative overflow-hidden bg-navy text-cream">
       <div className="hero-grid absolute inset-0" aria-hidden />
-      <div className="hazard-stripes h-1.5 w-full" aria-hidden />
-      <div className="relative mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+            <div className="relative mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
         <div className="flex flex-col items-start justify-between gap-8 lg:flex-row lg:items-center">
           <div className="max-w-2xl">
             <h2 className="font-display text-3xl leading-tight text-white sm:text-4xl">{title}</h2>

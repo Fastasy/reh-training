@@ -89,8 +89,7 @@ export default function MedicalsPage() {
       />
       <section className="relative overflow-hidden bg-white text-charcoal">
         <div className="hero-grid-light absolute inset-0" aria-hidden />
-        <div className="hazard-stripes h-1.5 w-full" aria-hidden />
-        <div className="relative mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-20">
+                <div className="relative mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-20">
           <div className="grid items-center gap-10 lg:grid-cols-[1.1fr_0.9fr]">
             <div>
               <p className="text-xs font-bold uppercase tracking-[0.22em] text-brand">RSTL Medicals</p>

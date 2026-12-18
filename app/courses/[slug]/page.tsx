@@ -218,8 +218,7 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
       {/* page hero */}
       <section className="relative overflow-hidden bg-white text-charcoal">
         <div className="hero-grid-light absolute inset-0" aria-hidden />
-        <div className="hazard-stripes h-1.5 w-full" aria-hidden />
-        <div className="relative mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
+                <div className="relative mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
           {/* breadcrumbs */}
           <nav aria-label="Breadcrumb" className="mb-6">
             <ol className="flex flex-wrap items-center gap-2 text-sm text-charcoal/60">

@@ -121,8 +121,7 @@ export default async function ArticlePage({
         {/* hero */}
         <header className="relative overflow-hidden border-b border-line bg-cream">
           <div className="hero-grid-light absolute inset-0" aria-hidden />
-          <div className="hazard-stripes h-1.5 w-full" aria-hidden />
-          <div className="relative mx-auto max-w-3xl px-4 py-10 sm:px-6 lg:py-14">
+                    <div className="relative mx-auto max-w-3xl px-4 py-10 sm:px-6 lg:py-14">
             <nav aria-label="Breadcrumb" className="mb-6 text-sm text-charcoal/60">
               <Link href="/" className="hover:text-brand">
                 Home

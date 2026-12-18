@@ -23,8 +23,7 @@ export default async function AdminLoginPage() {
   return (
     <div className="flex min-h-svh flex-col items-center justify-center px-4 py-12">
       <div className="w-full max-w-[380px] overflow-hidden rounded-xl border border-line bg-paper">
-        <div className="hazard-stripes h-1.5 w-full" aria-hidden />
-        <div className="px-7 py-8">
+                <div className="px-7 py-8">
           <span className="inline-flex items-center rounded-lg bg-white px-2.5 py-2 ring-1 ring-line">
             <Image
               src="/images/rstl-logo.png"
