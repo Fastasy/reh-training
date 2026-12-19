@@ -92,7 +92,7 @@ export default function MedicalsPage() {
                 <div className="relative mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-20">
           <div className="grid items-center gap-10 lg:grid-cols-[1.1fr_0.9fr]">
             <div>
-              <p className="text-xs font-bold uppercase tracking-[0.22em] text-brand">RSTL Medicals</p>
+              <p className="text-xs font-bold uppercase tracking-[0.22em] text-charcoal/50">RSTL Medicals</p>
               <h1 className="mt-3 font-display text-4xl leading-tight text-charcoal sm:text-5xl">
                 Occupational Medicals That Keep Your Workforce Fit &amp; Compliant
               </h1>

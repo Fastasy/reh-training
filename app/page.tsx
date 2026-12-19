@@ -143,13 +143,13 @@ export default function Home() {
 
         <div className="relative mx-auto flex min-h-[92svh] w-full max-w-7xl flex-col justify-between px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
           <div className="max-w-3xl lg:max-w-none">
-            <p className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-brand px-4 py-1.5 text-xs font-bold uppercase tracking-[0.18em] text-white shadow-lg shadow-brand/25 backdrop-blur-sm">
+            <p className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/15 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.18em] text-white shadow-lg backdrop-blur-sm">
               <span className="h-2 w-2 rounded-full bg-white" aria-hidden />
               Accredited Corporate Training Provider
             </p>
             <h1 className="mt-5 font-display text-4xl leading-[1.1] text-white drop-shadow-[0_3px_20px_rgba(0,0,0,0.7)] sm:text-5xl lg:text-6xl">
               Workforce Safety Training{" "}
-              <span className="whitespace-nowrap text-brand [text-shadow:0_0_18px_rgba(226,28,20,0.85),0_2px_12px_rgba(0,0,0,0.65)]">
+              <span className="whitespace-nowrap text-white [text-shadow:0_0_18px_rgba(0,0,0,0.45),0_2px_12px_rgba(0,0,0,0.65)]">
                 for Your&nbsp;Company
               </span>
             </h1>

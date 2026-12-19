@@ -235,7 +235,7 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
           </nav>
 
           <div className="max-w-3xl">
-            <p className="text-xs font-bold uppercase tracking-[0.22em] text-brand">
+            <p className="text-xs font-bold uppercase tracking-[0.22em] text-charcoal/50">
               {category?.title ?? "Safety Training"}
             </p>
             <h1 className="mt-3 font-display text-4xl leading-tight text-charcoal sm:text-5xl">

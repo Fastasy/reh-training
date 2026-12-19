@@ -124,7 +124,7 @@ export default function SoftSkillsPage() {
         <div className="hero-grid-light absolute inset-0" aria-hidden />
                 <div className="relative mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-20">
           <div className="max-w-3xl">
-            <p className="text-xs font-bold uppercase tracking-[0.22em] text-brand">Soft Skills Training</p>
+            <p className="text-xs font-bold uppercase tracking-[0.22em] text-charcoal/50">Soft Skills Training</p>
             <h1 className="mt-3 font-display text-4xl leading-tight text-charcoal sm:text-5xl">
               Practical Training for Everyday Workplace Skills
             </h1>
