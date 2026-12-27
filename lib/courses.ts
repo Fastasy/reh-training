@@ -85,7 +85,7 @@ export const COURSE_CATEGORIES: CourseCategory[] = [
     id: "machines-tools",
     title: "Machines & Tools",
     blurb:
-      "Operator competence for forklifts, excavators, TLBs, cranes and earthmoving plant, plus safe use of hand and power tools — protecting people and plant.",
+      "Operator competence for forklifts, excavators, TLBs, cranes and earthmoving plant, plus safe use of hand and power tools — protecting people and plant. Machine operator courses run in Johannesburg and Midrand only.",
     courses: [
       { name: "Forklift Operator", duration: "To Quote", price: "R1500" },
       { name: "Excavator Operator", duration: "To Quote", price: "R5000" },

@@ -61,7 +61,7 @@ export const ALL_ARTICLES: Article[] = [
     intro: [
       "Safety training in Mthatha is mostly booked through providers from other provinces, and the wait for a class date shows it. The duty sits with the employer, not the trainer, so every business in the OR Tambo District carries an obligation whether or not a suitable provider is nearby.",
       "That mismatch costs time. A construction team cannot start on a site without a fall protection plan and trained people behind it. A retail floor needs a first aider readily available during working hours. A contractor chasing municipal work needs accreditation letters and certificates attached to the tender.",
-      "RSTL Centre runs three training centres, one of them in Mthatha, and delivers daily classes at a centre, on site, or online where the course allows. This guide sets out which local employers need which training, what the law asks of each, and how to book.",
+      "RSTL Centre runs training centres in Midrand, Durban, Mthatha and Nelspruit, and delivers daily classes at a centre, on site, or online where the course allows. Machine operator courses are the one exception — they are delivered in Johannesburg and Midrand only. This guide sets out which local employers need which training, what the law asks of each, and how to book.",
     ],
     closing: [
       "To book SHE Rep, first aid, working at heights or any other course, email the branch through the [contact page](/contact) and the team will confirm a date. Start with the [full course list](/courses) if you are not sure which course fits, or go straight to the [SHE Rep course](/courses/health-and-safety-representative) that most Mthatha employers book first.",
@@ -94,7 +94,7 @@ export const ALL_ARTICLES: Article[] = [
       {
         heading: "What the law asks of agriculture, forestry and industry",
         paragraphs: [
-          "Agriculture and forestry fall into the \"other workplace\" category, where the representative ratio is tighter at one per 50 employees, and where machinery training becomes the main cost line. Chain saw operators and tractor drivers need operator training, and the sawmill and forestry operations around Langeni and Singisi fall into that bracket.",
+          "Agriculture and forestry fall into the \"other workplace\" category, where the representative ratio is tighter at one per 50 employees, and where machinery training becomes the main cost line. Chain saw operators and tractor drivers need operator training, and the sawmill and forestry operations around Langeni and Singisi fall into that bracket. Chain saw and hand-tool training runs everywhere; tractor and plant operator courses are delivered in Johannesburg and Midrand only.",
           "Industrial employers cluster at Vulindlela Heights Industrial Park, where about 866 people are employed across the tenants. Transkei Quarries' Mthatha Quarry adds a further layer, with drilling, crushing and mobile plant that all call for competent operators and documented medical fitness.",
           "Every one of these workplaces, whatever the sector, also needs the general building blocks: a risk assessment, an incident reporting process, and people who know what to do when something goes wrong. On a forestry or agricultural site, [chain saw operator training](/courses/chain-saw-operator) is usually the first booking.",
         ],
@@ -103,6 +103,7 @@ export const ALL_ARTICLES: Article[] = [
         heading: "Training by employer type",
         paragraphs: [
           "The training a Mthatha employer actually books follows the sector. Construction buys heights and scaffolding certificates, retail and government buy the SHE Rep course and first aid, and forestry buys machine operator training. The table below maps each type of employer to the trigger that applies and the courses usually booked, with RSTL Centre's published prices.",
+          "Machine operator courses (forklift, TLB, excavator and other plant) are delivered in Johannesburg and Midrand only. Every other course in the table runs at our centres, on site or online.",
         ],
         table: {"head": ["Employer type", "Typical trigger", "Training usually booked", "RSTL price"], "rows": [["Construction contractor", "Any site with a fall risk", "Working at Heights, Fall Protection Planning, Scaffolding Erector or Inspector", "R700 each"], ["Retail group or shopping centre", "More than 20 staff", "SHE Rep, First Aid Level 1, Emergency Evacuation", "R600, R650, R650"], ["Government department or municipality", "More than 20 staff", "SHE Rep, OHS Act, Risk Assessment (HIRA)", "R600, R650, R700"], ["Clinic, hospital or care centre", "More than 10 staff", "First Aid Level 1 or 2, Basic Firefighting", "R650 each"], ["School or crèche", "More than 10 staff", "First Aid Level 1, Basic Firefighting, Evacuation", "R650 each"], ["Sawmill, forestry or farm", "More than 20 staff", "Chain Saw Operator, Hand and Power Tools, First Aid", "R1250, R800, R650"], ["Quarry or industrial plant", "Mobile plant on site", "Forklift or TLB Operator, Working at Heights, Incident Investigation", "R1500, R4500, R700"]]},
       },
@@ -116,16 +117,18 @@ export const ALL_ARTICLES: Article[] = [
       {
         heading: "Where RSTL Centre trains in Mthatha",
         paragraphs: [
-          "RSTL Centre has branches in Midrand, Durban and Mthatha. Call 078 045 2852 for quotes and bookings at any branch.",
+          "RSTL Centre has branches in Midrand, Durban, Mthatha and Nelspruit. Call 078 045 2852 for quotes and bookings at any branch.",
           "Local employers can book any course at the Mthatha branch, and staff from Butterworth, Libode, Ngqeleni, Qumbu and Mount Frere can travel in for a class without crossing a provincial border. The full course list is on the [courses page](/courses), and the centre also runs occupational medicals through [medicals](/medicals).",
           "Training can be delivered in isiXhosa where the site expects it, which matters on construction and municipal work around the district.",
+          "One qualification applies to machine operator training. Forklift, TLB, excavator, grader and other machine courses are delivered in Johannesburg and Midrand only — at our Midrand centre or on site in the Johannesburg/Midrand area — so a Mthatha employer books those operators onto a Midrand class. Every other course in the catalogue runs at the Mthatha branch, on site, or online.",
         ],
       },
     ],
     faqs: [
       { q: "What safety training do Mthatha employers need most?", a: "The most common bookings in the district are the one day SHE Rep course, First Aid Level 1, and Working at Heights. Construction contractors add fall protection planning and scaffolding, while schools and clinics concentrate on first aid and firefighting. The right mix always starts with a risk assessment of the specific site." },
       { q: "How many SHE Reps does my Mthatha business need?", a: "A workplace with more than 20 employees must appoint representatives in writing. The minimum is one per 100 employees in shops and offices, and one per 50 employees in other workplaces. The appointment has to happen within four months of passing 20 employees." },
-      { q: "Is safety training available on site in Mthatha?", a: "Yes. RSTL Centre delivers courses at its Mthatha centre, on site at the client's premises, or online where the course has no practical component. Machine and practical courses such as forklift, TLB and working at heights have to be delivered in person." },
+      { q: "Is safety training available on site in Mthatha?", a: "Yes. RSTL Centre delivers courses at its Mthatha centre, on site at the client's premises, or online where the course has no practical component. Machine and practical courses have to be delivered in person, and machine operator courses such as forklift and TLB are delivered in Johannesburg and Midrand only. Working at heights and the other practical courses run at the Mthatha centre or on site." },
+      { q: "Where can Mthatha employers do forklift or machine operator training?", a: "Machine operator courses are delivered in Johannesburg and Midrand only — at our Midrand centre or on site in the Johannesburg/Midrand area. They are not offered at our Durban, Mthatha or Nelspruit centres, because the machines and the assessor are based in Gauteng. A Mthatha employer books those operators onto a Midrand class; every other course in the catalogue runs at the Mthatha branch." },
       { q: "How much does safety training cost in Mthatha?", a: "RSTL Centre publishes its prices. The one day SHE Rep course is R600, First Aid Level 1, 2 or 3 is R650 each, Working at Heights, Fall Protection Planning and both scaffolding courses are R700 each, and the ten day Safety Officer Skills Programme is R7,900." },
       { q: "Do municipal tenders require accredited training?", a: "OR Tambo District Municipality requires accreditation letters as a mandatory condition on its training quotations. Buyers should verify a provider's accreditation before booking, and RSTL Centre states its accreditation on its course pages." },
       { q: "How soon can staff be trained?", a: "RSTL Centre runs daily classes with no waiting period, Monday to Friday from 08:00 to 16:30, with Saturday classes by arrangement. Booking is by email through the contact page, and a team can usually be placed quickly." },
@@ -1693,7 +1696,7 @@ export const ALL_ARTICLES: Article[] = [
       {
         heading: "Our published prices for 2026",
         paragraphs: [
-          "Our one day short courses run from R600 to R800. Machine operator courses run from R1,250 up to R4,500 depending on the machine and the time it needs. The Traffic Safety Officer course is R2,800 for three days, and the Safety Officer Skills Programme is R7,900 for ten days.",
+          "Our one day short courses run from R600 to R800. Machine operator courses run from R1,250 up to R4,500 depending on the machine and the time it needs, and they are delivered in Johannesburg and Midrand only. The Traffic Safety Officer course is R2,800 for three days, and the Safety Officer Skills Programme is R7,900 for ten days.",
           "Courses marked to quote are priced after we know the machine, the site and the group size. Where we do not publish a price for a course, ask for a quote rather than assuming a number.",
         ],
         table: {"head": ["Course", "Duration", "Price"], "rows": [["Health and Safety Representative (SHE Rep)", "1 day", "R600"], ["Occupational Health and Safety (OHS) Act", "1 day", "R650"], ["First Aid Level 1", "1 day", "R650"], ["First Aid Level 2", "1 day", "R650"], ["First Aid Level 3", "1 day", "R650"], ["Basic Firefighting", "1 day", "R650"], ["Fire Marshal", "1 day", "R650"], ["Fire Equipment Inspector", "1 day", "R650"], ["COIDA", "1 day", "R650"], ["Emergency Evacuation Training", "1 day", "R650"], ["Risk Assessment (HIRA)", "1 day", "R700"], ["Accident and Incident Investigation", "1 day", "R700"], ["Working at Heights", "1 day", "R700"], ["Fall Protection Planning", "1 day", "R700"], ["Scaffolding Erector", "1 day", "R700"], ["Scaffolding Inspector", "1 day", "R700"], ["Flagman (Stop and Go)", "1 day", "R700"], ["Chemical Hazards (HAZCHEM)", "1 day", "R800"], ["Convey Dangerous Goods by Road", "1 day", "R800"], ["Hand and Power Tools Safety", "1 day", "R800"], ["Chain Saw Operator", "1 day", "R1,250"], ["Forklift Operator", "To quote", "R1,500"], ["Traffic Safety Officer", "3 days", "R2,800"], ["TLB Operator", "To quote", "R4,500"], ["Safety Officer Skills Programme", "10 days", "R7,900"]]},
@@ -1727,7 +1730,7 @@ export const ALL_ARTICLES: Article[] = [
         paragraphs: [
           "Group bookings are negotiable, and training can be delivered on site at your premises. For a team, on site delivery removes travel and accommodation cost for every delegate, which often matters more than the per head course fee. That is the figure worth testing first when you are costing a group.",
           "When a whole team travels to a centre, the invoice includes more than the course. There are travel days, accommodation and lost working time. Training on your own site keeps the team in one place and lets the trainer work with your actual equipment and layout.",
-          "The same logic applies anywhere in the country. RSTL Centre has training centres in Midrand, Durban and Mthatha, and can deliver on site nationally. For a group booking, tell us the team size, the site and the dates, and we will quote on that basis.",
+          "The same logic applies anywhere in the country. RSTL Centre has training centres in Midrand, Durban, Mthatha and Nelspruit, and can deliver on site nationally. The one exception is machine operator training: forklift, TLB, excavator and other machine courses are delivered in Johannesburg and Midrand only. For a group booking, tell us the team size, the site and the dates, and we will quote on that basis.",
         ],
       },
     ],
@@ -1736,7 +1739,7 @@ export const ALL_ARTICLES: Article[] = [
       { q: "How much does a first aid course cost?", a: "RSTL Centre charges R650 for each of First Aid Level 1, Level 2 and Level 3, per learner, for one day. St John listed First Aid from R239 up to R1,490 in published search results seen on 10 September 2026, and Absolute Health listed R975." },
       { q: "Why does a safety officer course cost more than a short course?", a: "The Safety Officer Skills Programme runs for ten days at R7,900, so it is priced for far more contact time and content than a one day course. Programmes published by other providers included SafetyCloud at R4,140, Unisa at R7,200 and iQ Academy at R9,900." },
       { q: "Why are machine operator courses more expensive?", a: "Machine courses need the machine, fuel, maintenance and practical time, not just a classroom. Our Forklift Operator course is R1,500 and the TLB Operator course is R4,500, with the final price confirmed by quote once the machine and site are clear." },
-      { q: "Can you train my whole team on site?", a: "Yes. Training can be delivered at your premises, which removes travel and accommodation cost for every delegate. Group bookings are negotiable. RSTL Centre trains at Midrand, Durban and Mthatha and can deliver on site nationally." },
+      { q: "Can you train my whole team on site?", a: "Yes. Training can be delivered at your premises, which removes travel and accommodation cost for every delegate. Group bookings are negotiable. RSTL Centre trains at Midrand, Durban, Mthatha and Nelspruit and can deliver on site nationally. Machine operator courses are the exception — they run in Johannesburg and Midrand only." },
       { q: "How do I compare quotes from different providers?", a: "Compare on what is included, not on the headline number. Check whether assessment, certification and learning material are in the price, the class size, whether the quote is per person or per group, and the accreditation behind the certificate." },
       { q: "How do I check that a provider is accredited?", a: "Ask for the accreditation and verify it before you book. Municipal and provincial tenders for this training commonly require accreditation letters as a mandatory condition. RSTL Centre states its accreditation on its course pages, and it is fair to ask any provider to do the same." },
     ],
@@ -1750,7 +1753,7 @@ export const ALL_ARTICLES: Article[] = [
     slug: "machine-plant-operator-training-mthatha",
     title: "Machine and Plant Operator Training in Mthatha: Forklift, TLB, Excavator and Grader",
     metaTitle: "Machine and Plant Operator Training in Mthatha",
-    metaDescription: "Forklift training Mthatha employers can book: 34 machine and plant courses, forklift at R1,500 and TLB at R4,500, run at our centre or on your own site.",
+    metaDescription: "Forklift, TLB, excavator and grader training for Mthatha employers: 34 machine and plant courses, forklift at R1,500 and TLB at R4,500, delivered in Johannesburg and Midrand only.",
     primaryKeyword: "forklift training mthatha",
     secondaryKeywords: ["tlb training mthatha", "excavator training mthatha", "plant operator training mthatha", "forklift licence"],
     category: "Mthatha",
@@ -1758,10 +1761,11 @@ export const ALL_ARTICLES: Article[] = [
     readMinutes: 7,
     excerpt: "Machine and plant operator training in Mthatha, covering forklift, TLB, excavator and grader. What the law requires, what the courses cost and where the work is.",
     intro: [
-      "Forklift training Mthatha employers arrange through RSTL Centre is practical, machine-based work, run from the branch at the Old Mutual Building on the corner of York Road and Leeds Road. The same programme covers TLB, excavator, grader, dump truck and front end loader operators, so one booking can carry a whole plant crew.",
+      "Where this training is delivered: machine operator courses run in Johannesburg and Midrand only. They are held at our Midrand centre or on site in the Johannesburg/Midrand area, and they are not offered at our Durban, Mthatha or Nelspruit centres. A Mthatha employer books their operators onto a Midrand class.",
+      "Forklift training for Mthatha employers is practical, machine-based work, and it is delivered in Johannesburg and Midrand only — at RSTL Centre's Midrand branch or on site in the Johannesburg/Midrand area. The same programme covers TLB, excavator, grader, dump truck and front end loader operators, so one booking can carry a whole plant crew.",
       "RSTL Centre offers 34 machine and plant courses. Some are lifting machines governed by the Driven Machinery Regulations, and others are earthmoving and plant equipment. The course your operator needs depends on the machine they will actually run, not on the course title that sounds closest.",
       "Demand in the district is steady. The N2 Wild Coast Road packages around Mthatha keep contractors looking for machine operators, and the district water and sanitation programme of roughly 122 projects keeps plant working across the region. Plant operators are needed on site, in person.",
-      "That last point matters when you plan training. Practical machine training cannot be delivered online. Operators need the machine, a load and a competent assessor watching them work, which is why the machine courses run at a centre or on your premises and never as an online session.",
+      "That last point matters when you plan training. Practical machine training cannot be delivered online. Operators need the machine, a load and a competent assessor watching them work, which is why the machine courses run at our Midrand centre or on site in the Johannesburg/Midrand area, and never as an online session.",
     ],
     closing: [
       "Send your machine types and delegate numbers through [the contact page](/contact) and RSTL Centre will confirm dates and a quote, whether you want the [Forklift Operator course](/courses/forklift-operator), the [TLB Operator course](/courses/tlb-operator) or any of the other machines in the full [course range](/courses).",
@@ -1795,7 +1799,7 @@ export const ALL_ARTICLES: Article[] = [
       {
         heading: "What the courses cost and how a booking runs",
         paragraphs: [
-          "RSTL Centre charges R1,500 for the Forklift Operator course and R4,500 for the TLB Operator course, both quoted on request. The final figure depends on whether training runs at a centre or on your site, and on how many delegates you send.",
+          "RSTL Centre charges R1,500 for the Forklift Operator course and R4,500 for the TLB Operator course, both quoted on request. The final figure depends on whether training runs at our Midrand centre or on site in the Johannesburg/Midrand area, and on how many delegates you send.",
           "Training hours are Monday to Friday, 08:00 to 16:30. Saturday sessions can be arranged, classes run daily and there is no waiting period. That matters when a machine is standing idle and a contract milestone is close.",
           "Published prices from small training academies seen in search results range from about R600 to R4,500 for forklift and machine operator courses, and one Facebook operator advertises R2,300 to R6,800. That spread usually tracks accreditation, the machine, whether assessment is included and whether the provider travels to your site.",
         ],
@@ -1816,9 +1820,9 @@ export const ALL_ARTICLES: Article[] = [
       { q: "What does TLB operator training cost in Mthatha?", a: "RSTL Centre charges R4,500 for the TLB Operator course, quoted on request depending on venue and delegate numbers. Prices from small training academies seen in search results vary widely, so compare what is included rather than the headline fee alone." },
       { q: "Which machine operators are in demand on the N2 Wild Coast Road?", a: "The N2 Wild Coast Road packages need excavator, TLB, grader and dump truck operators on an ongoing basis, and the district water programme adds more plant work. Contractors on both run operator competence checks because their tenders and safety files require it." },
       { q: "Does a forklift certificate expire?", a: "Work through this carefully. The National Code of Practice sets a carry card at up to 24 months, and a Correction Notice dated 30 January 2026 moved the regime to relicensing, with a licensing body due by 29 May 2027. Do not treat a fixed validity period as settled law." },
-      { q: "Can RSTL Centre train operators on my site?", a: "Yes. Machine courses run at any of the three centres or on site at your premises. On-site training suits contractors with a machine and a crew already on a project, and it is quoted on request. Book through the contact page to confirm dates." },
+      { q: "Can RSTL Centre train operators on my site?", a: "Yes, within Johannesburg and Midrand. Machine operator courses run at our Midrand centre or on site in the Johannesburg/Midrand area — they are not offered at our Durban, Mthatha or Nelspruit centres, because the machines and the assessor are based in Gauteng. On-site training suits contractors with a machine and a crew already on a project, and it is quoted on request. Book through the contact page to confirm dates." },
     ],
-    closingHeading: "Book machine and plant operator training in Mthatha",
+    closingHeading: "Book machine and plant operator training",
     courseLinks: [
       { href: "/courses/forklift-operator", label: "Forklift Operator course" },
       { href: "/courses/tlb-operator", label: "TLB Operator course" },
@@ -2396,9 +2400,9 @@ export const ALL_ARTICLES: Article[] = [
       {
         heading: "What a forklift operator course price normally includes",
         paragraphs: [
-          "A forklift operator course price normally covers a day of training, the practical assessment on a machine, and the issuing of a certificate of training. At RSTL Centre that is one day, Monday to Friday, 08:00 to 16:30, at a centre or on your site.",
+          "A forklift operator course price normally covers a day of training, the practical assessment on a machine, and the issuing of a certificate of training. At RSTL Centre that is one day, Monday to Friday, 08:00 to 16:30, delivered in Johannesburg and Midrand — at our Midrand centre or on your site.",
           "Some providers quote the training only and add the assessment as a separate charge. Others roll everything into one figure but limit how many delegates can share a machine in a day. Ask what the fee covers before you compare it with a lower quote, because the cheapest headline often grows once the extras are added.",
-          "A few things sit outside most course prices. Travel to a remote site, machine hire, and re-assessment after a failed practical are the usual extras. If your crew is working on the N2 corridor or a district water project, ask about travel before you confirm.",
+          "A few things sit outside most course prices. Travel to a remote site, machine hire, and re-assessment after a failed practical are the usual extras. If your site sits at the edge of the Johannesburg/Midrand area, ask about travel before you confirm.",
         ],
       },
       {
@@ -2407,6 +2411,7 @@ export const ALL_ARTICLES: Article[] = [
           "Accreditation is the first factor. A provider accredited by TETA and approved by the Chief Inspector carries the cost of maintaining that status, and its price reflects it. A cheaper trainer without that standing may not issue a certificate that satisfies the regulation, which makes the saving worthless.",
           "The machine type is the second factor. A forklift course and a TLB course are not priced the same, because the machine, the fuel, the load and the risk differ. RSTL Centre charges R1,500 for the [Forklift Operator course](/courses/forklift-operator) and R4,500 for the [TLB Operator course](/courses/tlb-operator), quoted on request.",
           "Travel, group size and whether assessment is included make up the rest. On-site training saves a fleet of vehicles a trip to town, and a group booking spreads the trainer's day across more delegates. Ask for both figures, the centre price and the on-site price.",
+          "One delivery point to plan around: RSTL Centre runs its forklift and other machine operator courses in Johannesburg and Midrand only. The courses are held at our Midrand centre or on site in the Johannesburg/Midrand area, and they are not offered at the Durban, Mthatha or Nelspruit centres.",
         ],
       },
       {
@@ -2433,8 +2438,8 @@ export const ALL_ARTICLES: Article[] = [
       { q: "Is a forklift licence the same as a certificate of training?", a: "In everyday language people say licence. In law, the Driven Machinery Regulations 2015 refer to a certificate of training from a provider accredited by TETA and approved by the Chief Inspector. Employers should ask for the certificate, not for a licence card." },
       { q: "Does a forklift certificate expire?", a: "Be careful here. The National Code of Practice sets a carry card at up to 24 months, and a Correction Notice dated 30 January 2026 moved the regime to relicensing with a licensing body due by 29 May 2027. Do not treat a fixed validity period as settled law." },
       { q: "Can I do forklift training online?", a: "No. Forklift training is practical and cannot be delivered online. The operator has to be assessed on a machine with real loads and a competent assessor watching. Theory may be handled in a blended format, but the practical assessment is always in person." },
-      { q: "What is included in the R1,500 forklift course fee?", a: "It covers the one day operator course, the practical assessment on the machine and the issuing of the certificate of training. Training can run at a centre or on your site, and the final price is quoted on request once RSTL Centre knows your venue and delegate numbers." },
-      { q: "Does RSTL Centre also train TLB and other machine operators?", a: "Yes. RSTL Centre runs 34 machine and plant courses, including TLB, excavator, grader, dump truck and front end loader operators. The TLB Operator course costs R4,500 and is quoted on request. The full range is listed on the course page." },
+      { q: "What is included in the R1,500 forklift course fee?", a: "It covers the one day operator course, the practical assessment on the machine and the issuing of the certificate of training. Training runs in Johannesburg and Midrand — at our Midrand centre or on your site — and the final price is quoted on request once RSTL Centre knows your venue and delegate numbers." },
+      { q: "Does RSTL Centre also train TLB and other machine operators?", a: "Yes. RSTL Centre runs 34 machine and plant courses, including TLB, excavator, grader, dump truck and front end loader operators. Machine operator courses are delivered in Johannesburg and Midrand only — at our Midrand centre or on site in the Johannesburg/Midrand area. The TLB Operator course costs R4,500 and is quoted on request. The full range is listed on the course page." },
     ],
     closingHeading: "Book a forklift operator course",
     courseLinks: [

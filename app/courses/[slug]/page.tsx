@@ -14,6 +14,10 @@ import {
   courseDeliveryModes,
   deliveryLabel,
   deliverySentence,
+  isMachineCourse,
+  MACHINE_BADGE,
+  MACHINE_CENTRE_BRANCH_ID,
+  MACHINE_NOTICE,
   schemaCourseModes,
 } from "@/lib/delivery";
 import CTABand from "@/components/CTABand";
@@ -82,7 +86,7 @@ function courseDescription(
   let desc = body ? clampWords(body, MAX, MIN) : `${course.name} training at ${SITE.name}.`;
   if (desc.length < MIN) {
     const price = course.price ? ` From ${course.price} per learner.` : "";
-    desc += ` Accredited course, delivered ${deliverySentence(modes)}.${price}`;
+    desc += ` Accredited course, delivered ${deliverySentence(modes, course.name)}.${price}`;
   }
   return clampWords(desc, MAX, MIN);
 }
@@ -119,6 +123,12 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 function jsonLd(course: CourseWithSlug, content: Awaited<ReturnType<typeof getCoursePageContent>>) {
   const price = course.price ? course.price.replace(/[^\d]/g, "") : null;
   const modes = courseDeliveryModes(course.categoryId, course.name);
+  // Machine operator courses run in Johannesburg/Midrand only, so the structured data
+  // must not advertise the Durban, Mthatha or Nelspruit branches as venues for them.
+  const machine = isMachineCourse(course.name);
+  const branches = machine
+    ? SITE.branches.filter((b) => b.id === MACHINE_CENTRE_BRANCH_ID)
+    : SITE.branches;
   const nodes: Record<string, unknown>[] = [
     // The organisation node is repeated here (same @id as on the home page) so the
     // provider/branch references below resolve inside this document.
@@ -139,10 +149,14 @@ function jsonLd(course: CourseWithSlug, content: Awaited<ReturnType<typeof getCo
             url: `${SITE.url}${courseUrl(course.name)}`,
           }
         : undefined,
+      // Machine courses: tell Google the real service area (Johannesburg/Midrand).
+      ...(machine
+        ? { areaServed: { "@type": "City", name: "Johannesburg" } }
+        : {}),
       hasCourseInstance: {
         "@type": "CourseInstance",
         courseMode: schemaCourseModes(modes),
-        location: SITE.branches.map((b) => ({
+        location: branches.map((b) => ({
           "@type": "Place",
           name: b.name,
           address: {
@@ -190,6 +204,8 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
 
   const price = course.price;
   const deliveryModes = courseDeliveryModes(course.categoryId, course.name);
+  // Machine operator courses are Johannesburg/Midrand only (see lib/delivery.ts).
+  const machine = isMachineCourse(course.name);
   const metaLine = [
     content?.us_id ? `Unit Standard ${content.us_id}` : null,
     content?.nqf ? `NQF Level ${content.nqf}` : null,
@@ -203,11 +219,13 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
 
   const whyBullets = [
     "Daily classes, no waiting period",
-    deliveryModes.includes("Online")
-      ? "Online, on-site or centre-based"
-      : "On-site at your premises or centre-based",
+    machine
+      ? "On-site in Johannesburg/Midrand or at our Midrand centre"
+      : deliveryModes.includes("Online")
+        ? "Online, on-site or centre-based"
+        : "On-site at your premises or centre-based",
     "Accredited courses",
-    "Midrand, Durban & Mthatha training centres",
+    machine ? "Johannesburg & Midrand only" : "Midrand, Durban & Mthatha training centres",
     "Group booking discounts",
   ];
 
@@ -244,8 +262,17 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
             {metaLine && <p className="mt-3 text-sm font-semibold text-charcoal/70">{metaLine}</p>}
             <p className="mt-4 text-lg leading-relaxed text-charcoal/75">
               Accredited {course.name.toLowerCase()} training delivered{" "}
-              {deliverySentence(deliveryModes)}. Daily classes, no waiting period.
+              {deliverySentence(deliveryModes, course.name)}. Daily classes, no waiting period.
             </p>
+            {machine && (
+              <p className="mt-4 inline-flex items-center gap-2 rounded-xl border border-brand/30 bg-brand-soft px-4 py-2 text-sm font-bold text-brand">
+                <svg className="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                  <path d="M12 21s-7-5.2-7-11a7 7 0 1114 0c0 5.8-7 11-7 11z" />
+                  <circle cx="12" cy="10" r="2.5" />
+                </svg>
+                {MACHINE_BADGE}
+              </p>
+            )}
             <div className="mt-6 flex flex-wrap gap-3">
               <a
                 href={waLink}
@@ -275,6 +302,24 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-12 lg:grid-cols-[1fr_340px]">
             <div className="min-w-0">
+              {/* machine operator courses run in Johannesburg/Midrand only — say so up front */}
+              {machine && (
+                <div className="mb-8 flex gap-4 rounded-2xl border border-brand/30 bg-brand-soft p-6">
+                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand/15 text-brand">
+                    <svg className="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+                      <path d="M12 21s-7-5.2-7-11a7 7 0 1114 0c0 5.8-7 11-7 11z" />
+                      <circle cx="12" cy="10" r="2.5" />
+                    </svg>
+                  </span>
+                  <div>
+                    <h2 className="font-display text-lg text-charcoal">
+                      Where this course is delivered
+                    </h2>
+                    <p className="mt-1 text-sm leading-relaxed text-charcoal/75">{MACHINE_NOTICE}</p>
+                  </div>
+                </div>
+              )}
+
               {/* quick-answer AEO block */}
               {content?.description && (
                 <div className="rounded-2xl border-l-4 border-brand bg-paper p-6 shadow-sm">
@@ -438,8 +483,18 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
                   </div>
                   <div className="flex items-center justify-between gap-4 border-t border-line pt-4">
                     <dt className="text-charcoal/60">Delivery</dt>
-                    <dd className="text-right font-semibold text-charcoal">{deliveryLabel(deliveryModes)}</dd>
+                    <dd className="text-right font-semibold text-charcoal">
+                      {machine ? "On-site · Midrand centre" : deliveryLabel(deliveryModes)}
+                    </dd>
                   </div>
+                  {machine && (
+                    <div className="flex items-center justify-between gap-4 border-t border-line pt-4">
+                      <dt className="text-charcoal/60">Training area</dt>
+                      <dd className="text-right font-semibold text-charcoal">
+                        Johannesburg &amp; Midrand only
+                      </dd>
+                    </div>
+                  )}
                   <div className="flex items-center justify-between gap-4 border-t border-line pt-4">
                     <dt className="text-charcoal/60">Certification</dt>
                     <dd className="text-right font-semibold leading-snug text-charcoal">

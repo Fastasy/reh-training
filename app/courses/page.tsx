@@ -4,6 +4,7 @@ import Image from "next/image";
 import CourseBrowser from "@/components/CourseBrowser";
 import CTABand from "@/components/CTABand";
 import { COURSE_COUNT } from "@/lib/courses";
+import { MACHINE_NOTICE } from "@/lib/delivery";
 import { SITE } from "@/lib/site";
 import { breadcrumbSchema, courseListSchema, graph } from "@/lib/schema";
 
@@ -112,6 +113,25 @@ export default function CoursesPage() {
           </div>
         </div>
       </section>
+
+      {/* Machine operator courses are Johannesburg/Midrand only — state it above the
+          catalogue so nobody books a forklift class from Durban or Mthatha. */}
+      <div className="bg-white pb-2">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="flex gap-4 rounded-2xl border border-brand/30 bg-brand-soft p-5">
+            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand/15 text-brand">
+              <svg className="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M12 21s-7-5.2-7-11a7 7 0 1114 0c0 5.8-7 11-7 11z" />
+                <circle cx="12" cy="10" r="2.5" />
+              </svg>
+            </span>
+            <p className="text-sm leading-relaxed text-charcoal/80">
+              <strong className="font-bold text-charcoal">Where machine courses run: </strong>
+              {MACHINE_NOTICE}
+            </p>
+          </div>
+        </div>
+      </div>
 
       <div className="bg-cream py-14 lg:py-16">
         {/* CourseBrowser reads ?category= (the home-page category cards link to it),

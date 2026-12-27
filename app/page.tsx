@@ -24,7 +24,7 @@ const CATEGORY_CARD_COPY: Record<string, { desc: string; icon: string }> = {
     icon: "M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z",
   },
   "machines-tools": {
-    desc: "Forklift, excavator, TLB, crane and plant operators, plus hand & power tools.",
+    desc: "Forklift, excavator, TLB, crane and plant operators, plus hand & power tools. Machine operator courses run in Johannesburg and Midrand only.",
     icon: "M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m6.75 12H3.375A1.125 1.125 0 002.25 15.75v4.5c0 .621.504 1.125 1.125 1.125h14.25a1.125 1.125 0 001.125-1.125v-4.5a1.125 1.125 0 00-1.125-1.125zm0 0h4.5m-4.5 0a1.125 1.125 0 011.125-1.125h4.5a1.125 1.125 0 011.125 1.125v2.25a1.125 1.125 0 01-1.125 1.125h-4.5a1.125 1.125 0 01-1.125-1.125v-2.25z",
   },
   "heights-and-access": {
@@ -292,6 +292,12 @@ export default function Home() {
                 straightforward. On-site training at your premises across South Africa, at our
                 centres in Midrand, Durban, Mthatha and Nelspruit, or online — whatever keeps your
                 operations running.
+              </p>
+              <p className="mt-4 rounded-xl border border-white/10 bg-white/[0.04] p-4 text-sm leading-relaxed text-cream/75">
+                <strong className="font-bold text-white">Machine operator courses</strong>{" "}
+                (forklift, TLB, excavator, grader and other plant) are delivered in
+                Johannesburg and Midrand only — at our Midrand centre or on site in the
+                Johannesburg/Midrand area.
               </p>
               <ul className="mt-6 space-y-3">
                 {[
