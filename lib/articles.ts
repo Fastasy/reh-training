@@ -145,6 +145,900 @@ export const ALL_ARTICLES: Article[] = [
     ],
   },
   {
+    slug: "traffic-safety-officer-training-roadworks-teams",
+    title: "Traffic Safety Officer Training for Roadworks Teams",
+    metaTitle: "Traffic Safety Officer Training for Roadworks Teams",
+    metaDescription: "Traffic safety officer training for roadworks teams: what the course covers, how the role differs from a flagman, the three-day cost, and how to book your crew.",
+    primaryKeyword: "traffic safety officer course",
+    secondaryKeywords: ["traffic safety officer training", "roadworks traffic management", "flagman training", "roadworks safety"],
+    category: "Business",
+    date: "2026-12-27",
+    readMinutes: 7,
+    excerpt: "A traffic safety officer course equips your roadworks team to plan, set up and control traffic so the crew and the public stay safe on a live road.",
+    intro: [
+      "A traffic safety officer course prepares your roadworks team to plan, set up and control traffic through a work site so that both the crew and the public stay safe. On any road, the biggest risk to your team is a vehicle that does not know what the site is doing. When an employer books this training, the aim is a site where the layout, the signage and the control points are managed by someone trained to do it. This guide covers the role, the course and how to book.",
+    ],
+    closing: [
+    ],
+    sections: [
+      {
+        heading: "What is a traffic safety officer course?",
+        paragraphs: [
+          "It is training that equips a person to manage traffic on and around a roadworks site. The course covers traffic management planning, the placement of signs and devices, the control of vehicles and pedestrians, and the legal duties that apply when your team works in or near a live road.",
+          "The role sits with the employer as much as the individual. When your team works on a public road, you carry a duty to protect both your workers and the road users passing them. A trained officer is how that duty is turned into a plan, and a plan is what an inspector or a client will ask to see.",
+        ],
+      },
+      {
+        heading: "Why does a traffic safety officer matter on a roadworks site?",
+        paragraphs: [
+          "On a roadworks site the traffic is the hazard, and it does not stop for your team. A trained traffic safety officer plans the layout before work starts, positions the signs and barriers correctly, and adjusts the arrangement as the work moves along the road.",
+          "That planning is what keeps a vehicle out of the workspace. Most serious roadworks incidents involve a moving vehicle entering an area the crew believed was protected. The protection only holds if the layout is designed for the speed and volume of the road, and reviewed as the work progresses.",
+          "A traffic safety officer also manages the human side: briefing the crew on the layout, checking that devices are still in place through the day, and closing the site down safely when the shift ends.",
+        ],
+      },
+      {
+        heading: "What does the traffic safety officer course cover?",
+        paragraphs: [
+          "The traffic safety officer course covers how to plan a traffic management scheme for a work site, how to position signs, cones and barriers, how to control vehicles and pedestrians, and the legal duties that apply to work on or near a road.",
+          "Content typically runs through the following areas:",
+          "Teams that also place permanent markings benefit from [road signage and markings training](/courses/road-signage-and-markings), and crews building the road surface often pair this with [roadworks training](/courses/roadworks).",
+        ],
+        list: [
+          "Traffic management planning for the road, the speed and the volume.",
+          "Signage, delineation and the correct spacing of devices.",
+          "Stop and go control, and managing a single lane under traffic.",
+          "Protecting pedestrians, cyclists and access to properties.",
+          "Managing plant movements in and out of the site.",
+          "Record keeping for the traffic management plan.",
+        ],
+      },
+      {
+        heading: "What is the difference between a traffic safety officer and a flagman?",
+        paragraphs: [
+          "A traffic safety officer plans and manages the whole traffic management scheme for a site, while a flagman controls traffic at a single point under direction. The officer designs the layout and monitors it through the day; the flagman holds and releases traffic at one position. The table below sets out the difference.",
+          "Both roles matter, and a roadworks team usually needs both. See the [flagman course](/courses/flagman) for the shorter control role, or the [traffic safety officer course](/courses/traffic-safety-officer) for the planning role.",
+        ],
+        table: {"head": ["Aspect", "Traffic safety officer", "Flagman"], "rows": [["Main job", "Plans and manages the traffic scheme for the site", "Controls traffic at a single point"], ["Scope", "The whole site, for the duration of the work", "One position, at one time"], ["Typical duty", "Designs the layout, places devices, monitors and adjusts", "Holds and releases traffic, warns of movements"], ["Training", "Traffic safety officer course, R2,800, three days", "Flagman training, quoted per group"]]},
+      },
+      {
+        heading: "How long does the course take and what does it cost?",
+        paragraphs: [
+          "The traffic safety officer course runs for three days at a cost of R2,800 per delegate. That covers the planning and control content a roadworks team needs. Flagman training is shorter and is quoted per group, and group rates on any course are negotiable for larger bookings.",
+          "For an employer, the three days are an investment in the plan rather than a formality. A team that has done the training sets up faster, argues less about where the signs go, and produces the paperwork that clients and inspectors expect to see.",
+        ],
+      },
+      {
+        heading: "Why does this matter for municipal and provincial tenders?",
+        paragraphs: [
+          "Municipalities and provincial roads departments let substantial roadworks contracts, and they set traffic management as a condition of the work. A contractor bidding for that work needs trained people on the team, because the tender and the site inspection both look for evidence that traffic can be managed safely.",
+          "Sending a supervisor and a couple of team members on the course gives you named people who can draw up and run the scheme. For a contractor regularly working for public clients, that is a routine part of being able to bid at all.",
+        ],
+      },
+      {
+        heading: "Booking training for your roadworks team",
+        paragraphs: [
+          "If your team is setting up traffic control without a trained officer behind the plan, the fix is a booking rather than a wider coning-off zone. RSTL Centre runs traffic safety officer training at its centres in Midrand, Durban and Mthatha, or on site at your premises anywhere in the country. Group rates are negotiable.",
+          "See the [traffic safety officer course](/courses/traffic-safety-officer) page for detail, or [contact us](/contact) to request a quote for your team.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "What is a traffic safety officer?", a: "A traffic safety officer is a trained person who plans and manages traffic on and around a roadworks site. The role covers the layout, the signage and devices, the control of vehicles and pedestrians, and the records that show the scheme was run properly." },
+      { q: "How long is the traffic safety officer course?", a: "The course runs for three days. That time covers traffic management planning, device placement, stop and go control, and the legal duties that apply to work on or near a live road, so a delegate leaves able to run a scheme." },
+      { q: "How much does the traffic safety officer course cost?", a: "The traffic safety officer course costs R2,800 per delegate for the three days. Flagman training is shorter and is quoted per group. Group rates on any course are negotiable for larger bookings, so request a quote for your team." },
+      { q: "What is the difference between a traffic safety officer and a flagman?", a: "A traffic safety officer plans and manages the whole traffic scheme for a site, while a flagman controls traffic at a single point under direction. The officer designs and monitors the layout; the flagman holds and releases traffic at one position." },
+      { q: "Is traffic safety officer training required for municipal tenders?", a: "Public clients set traffic management as a condition of roadworks contracts, and both the tender and the site inspection look for trained people. Having named, trained officers on the team is a routine part of being able to bid for that work." },
+      { q: "Can the training be delivered on site for our team?", a: "Yes. RSTL Centre delivers on site at your premises, at its centres in Midrand, Durban and Mthatha, or online. On site delivery lets you train a whole roadworks team in one visit, and group rates are negotiable for larger bookings." },
+      { q: "Do we need flagmen as well as a traffic safety officer?", a: "Usually, yes. The officer plans and manages the scheme, and the flagmen operate the control points within it. A roadworks team is generally strongest when the officer and the flagmen are all trained to the same standard and understand each other's role." },
+    ],
+    closingHeading: "",
+    courseLinks: [
+      { href: "/courses/road-signage-and-markings", label: "road signage and markings training" },
+      { href: "/courses/roadworks", label: "roadworks training" },
+      { href: "/courses/flagman", label: "flagman course" },
+      { href: "/courses/traffic-safety-officer", label: "traffic safety officer course" },
+    ],
+  },
+  {
+    slug: "ladder-inspector-training-employer-guide",
+    title: "Ladder Inspector Training: An Employer Guide to Ladder Safety",
+    metaTitle: "Ladder Inspector Training: An Employer Guide",
+    metaDescription: "Ladder inspector training for employers: why ladders cause so many falls, what the employer inspection duty requires, the checklist, and how to book your team.",
+    primaryKeyword: "ladder inspector training",
+    secondaryKeywords: ["ladder inspection training", "ladder safety course", "ladder inspection checklist", "working at heights"],
+    category: "Business",
+    date: "2026-12-27",
+    readMinutes: 7,
+    excerpt: "Ladder inspector training gives one of your team the competence to check every ladder, record the result and take unsafe equipment out of service.",
+    intro: [
+      "Ladder inspector training gives one of your team the competence to inspect ladders and step ladders and to decide whether each one is safe to use. Ladders cause a large share of the falls that happen at low height, and most of those incidents are preventable. When an employer books ladder inspector training, the aim is a simple one: a named person who checks the equipment, records the result and takes the unsafe ladder out of service. This guide covers the duty, the course and how to book.",
+    ],
+    closing: [
+    ],
+    sections: [
+      {
+        heading: "What is ladder inspector training?",
+        paragraphs: [
+          "It is training that equips a person to inspect ladders and step ladders against a defined checklist and to judge whether each item is fit for use. The course covers the common defects, the inspection routine and the records that show your business has managed the equipment it issues.",
+          "It is a short course, and that is part of the point. A single trained inspector can keep a whole store of ladders in a known condition, which is far more practical than expecting every user to make a confident judgement on the spot.",
+        ],
+      },
+      {
+        heading: "Why are ladders such a common height risk?",
+        paragraphs: [
+          "Ladders are involved in a large share of workplace falls because they are used so often and treated as simple. A short climb feels low risk, so the ladder is not checked, not footed, not secured and not set at the right angle. Most of those falls start with a defect or a habit that inspection would catch.",
+          "The equipment makes it worse. Ladders live on the back of a bakkie, in a workshop corner or against a wall, and they take knocks that are easy to miss. A bent stile, a missing non-slip foot or a rung that has started to crack all weaken the ladder before anyone notices.",
+          "That is why the risk is high even though the work feels routine. The height is low, but the frequency is high, and the same faults appear across every industry where a ladder is used.",
+        ],
+      },
+      {
+        heading: "What does the employer inspection duty require?",
+        paragraphs: [
+          "The OHS Act 85 of 1993 places a general duty on employers to provide and maintain safe equipment, and the General Safety Regulations deal with the use of ladders. In practice that means your business must ensure ladders are inspected, fit for the job and used by people who know how to use them.",
+          "The duty sits with you as the employer, not with the person at the top of the ladder. If a business issues ladders to teams, it must be able to show that the equipment was checked and that someone competent made the call on whether it was safe to use.",
+          "A trained inspector is the practical way to meet that duty. They work to a fixed checklist rather than memory, and they produce a record for each ladder, which is exactly what a safety file or an inspector will look for.",
+        ],
+      },
+      {
+        heading: "What does the ladder inspector course cover?",
+        paragraphs: [
+          "The ladder inspector course covers how to inspect a ladder against a checklist, the defects that put a ladder out of service, the difference between a user check and a formal inspection, and the records an employer should keep for each ladder.",
+          "Content typically runs through the following areas:",
+          "Crews who work at height regularly benefit from [working at heights training](/courses/working-at-heights), and the [fall arrest techniques course](/courses/fall-arrest-techniques) covers the equipment that takes over where a ladder stops.",
+        ],
+        list: [
+          "The parts of a ladder and step ladder, and how each one fails.",
+          "The defects that take a ladder out of service straight away.",
+          "User checks before use against a formal, documented inspection.",
+          "Setting up safely: angle, footing and securing the top.",
+          "Tagging, quarantining and disposing of unsafe equipment.",
+          "The inspection record an employer should keep for each ladder.",
+        ],
+      },
+      {
+        heading: "What should a ladder inspection checklist include?",
+        paragraphs: [
+          "A usable checklist is short, visible and hard to skip. It should cover the parts of the ladder that actually fail: the stiles, the rungs and steps, the feet, the locking mechanism on a step ladder, and the labels that show the load rating. The table below is a starting point.",
+        ],
+        table: {"head": ["Check", "What to look for"], "rows": [["Stiles and rails", "Cracks, bends and corrosion"], ["Rungs and steps", "Loose, worn, missing or bent rungs"], ["Feet", "Missing, worn or damaged non-slip feet"], ["Locking mechanism", "Step ladders that do not lock open securely"], ["Labels", "Load rating and warning labels still legible"], ["General condition", "Clean, dry and free of oil or paint build-up"]]},
+      },
+      {
+        heading: "How often should ladders be inspected?",
+        paragraphs: [
+          "The law does not set a fixed inspection period for ladders, so do not treat any number as a legal requirement. Good practice is a check by the user before each use, plus a documented inspection at intervals your own risk assessment sets, and an immediate inspection after any incident, repair or long period in storage.",
+          "The interval is a decision for your business, based on how often the ladder is used and where it is kept. What matters is that the interval is written down, that the inspection is recorded, and that a ladder is removed from service the moment it fails a check.",
+        ],
+      },
+      {
+        heading: "Booking training for your team",
+        paragraphs: [
+          "If your ladders are issued without a named inspector behind them, the fix is a booking rather than a taller risk register. RSTL Centre runs ladder inspector training at its centres in Midrand, Durban and Mthatha, or on site at your premises anywhere in the country. Group rates are negotiable.",
+          "See the [ladder inspector course](/courses/ladder-inspector) page for detail, or [contact us](/contact) to request a quote for your team.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "What is ladder inspector training?", a: "It is training that equips a person to inspect ladders and step ladders against a checklist and judge whether each item is fit for use. It covers the common defects, the inspection routine and the records an employer should keep." },
+      { q: "How much does the ladder inspector course cost?", a: "The ladder inspector course costs R700 per delegate. It is a short course, and group rates are negotiable for larger bookings, so request a quote if you are sending several people." },
+      { q: "Is ladder inspection a legal requirement?", a: "The OHS Act 85 of 1993 places a general duty on employers to provide and maintain safe equipment, and the General Safety Regulations deal with ladder use. That means your business must ensure ladders are inspected, fit for purpose and used safely." },
+      { q: "How often must ladders be inspected by law?", a: "The law does not set a fixed inspection period for ladders, so no specific number is a legal requirement. Good practice is a check by the user before each use, plus a documented inspection at intervals your own risk assessment sets." },
+      { q: "What defects take a ladder out of service?", a: "Cracks, bends or corrosion in the stiles, loose or missing rungs, missing or worn non-slip feet, and a step ladder locking mechanism that will not hold open safely. Any one of these means the ladder should be removed from use at once." },
+      { q: "Who should attend the ladder inspector course?", a: "The person your business makes responsible for issuing and checking ladders, usually a storekeeper, a supervisor or a safety officer. One trained inspector can keep a whole store of ladders in a known, documented condition." },
+      { q: "Does ladder inspector training replace working at heights training?", a: "No. Ladder inspector training covers the inspection and condition of the equipment. Working at heights training covers how the work itself is planned, controlled and carried out safely, and the two are usually booked together." },
+    ],
+    closingHeading: "",
+    courseLinks: [
+      { href: "/courses/working-at-heights", label: "working at heights training" },
+      { href: "/courses/fall-arrest-techniques", label: "fall arrest techniques course" },
+      { href: "/courses/ladder-inspector", label: "ladder inspector course" },
+    ],
+  },
+  {
+    slug: "water-tanker-operator-training",
+    title: "Water Tanker Operator Training for Construction and Municipal Teams",
+    metaTitle: "Water Tanker Operator Training for Employers",
+    metaDescription: "Water tanker operator training for construction and municipal teams: who must be trained, what the law expects, and how to book a group course for your site.",
+    primaryKeyword: "water tanker operator training",
+    secondaryKeywords: ["water tanker operator course", "water bowser operator training", "municipal water tanker training", "dust suppression training"],
+    category: "Business",
+    date: "2026-12-27",
+    readMinutes: 7,
+    excerpt: "Water tanker operator training for construction and municipal teams, covering who must be trained, what the law expects and how to book a group course.",
+    intro: [
+      "Water tanker operator training prepares the people who drive and operate water bowsers on construction sites, mines and municipal roads. It is not only about driving the truck. The course covers filling, carting and spray patterns, dust suppression, safe positioning and the daily checks that keep a heavy vehicle roadworthy. For an employer, this training is how you put a competent operator behind the wheel, cut dust and spillage complaints, and show that you took reasonable steps to protect your team and the public.",
+    ],
+    closing: [
+    ],
+    sections: [
+      {
+        heading: "What does water tanker operator training cover?",
+        paragraphs: [
+          "Water tanker operator training covers the safe operation of a water bowser from the pre-trip inspection through to filling, carting and spraying. It includes load and stability limits, dust suppression technique, spray-bar and water cannon control, safe reversing and positioning, and the site and road rules for a heavy vehicle carrying a moving load.",
+          "The practical side of the job is where most incidents start. A partially filled tank shifts its weight as the truck moves, and a driver who has never been shown how that behaves can lose control on a slope or a camber. The course walks through the daily pre-use inspection, the sign-off checks a driver does each morning, and positioning the vehicle so the spray reaches the working face without soaking the wrong people or creating a mud hazard on a public road.",
+          "For municipal teams, the same skills sit alongside the duty to keep roads safe. Spraying onto a busy road at the wrong pressure creates a slick surface, so knowing where to set up, how to warn traffic and how to work with a flagman or traffic safety officer keeps the task lawful and reduces the chance of a collision.",
+        ],
+      },
+      {
+        heading: "Who must be trained as a water tanker operator?",
+        paragraphs: [
+          "A water tanker operator must be trained before operating the vehicle on a site. The employer carries the general duty under the OHS Act 85 of 1993 to provide a safe working environment, and the Construction Regulations 2014 require plant to be operated only by a competent person. Any employee who drives, fills or sprays from a bowser sits inside that duty.",
+          "Competence here means more than a driver's licence. The licence proves the person can drive a heavy vehicle on a public road. It does not prove that they understand dust suppression, load movement on a construction site, or the way the truck behaves when the tank is half full on uneven ground. Training fills that gap and gives the employer a record to show that the operator was assessed.",
+          "This matters most where a site is inspected or where a client audits contractors before allowing them on site. A contractor who cannot produce operator training records for a water bowser often cannot start the dust suppression work at all, no matter how busy the programme is. Building the training into your onboarding removes that block before it costs you a day.",
+        ],
+      },
+      {
+        heading: "Why do dusty sites and municipalities need this training?",
+        paragraphs: [
+          "Dusty sites and municipalities need this training because water carts are the main tool for dust suppression, and an untrained operator can create as many problems as they solve. Over-spraying turns haul roads into mud, under-spraying leaves dust that neighbours and regulators complain about, and both outcomes point straight back to the employer.",
+          "Dust is a health and nuisance issue at the same time. Airborne dust settles on workers' lungs and on nearby homes, and residents near quarries, mines and roadworks are quick to raise it with the municipality or the provincial authority. A trained operator understands spray rates, watering frequency and the way wind and vehicle speed change how much water is needed.",
+          "Municipal teams also work on public roads, where the audience includes ordinary drivers who never agreed to share space with a water truck. The training gives an operator the discipline to set up safely, manage the spray, and work with the people controlling traffic around the task.",
+        ],
+      },
+      {
+        heading: "What does the law require for water tanker operators?",
+        paragraphs: [
+          "The law requires the employer to keep the vehicle safe and to make sure only a competent, trained person operates it. Under the OHS Act 85 of 1993 the employer must provide and maintain a safe working environment, and the Construction Regulations 2014 add specific duties for plant and for competence on construction sites.",
+          "Those duties are general, not a tick-box for one certificate. The employer has to identify the hazards of the task, put controls in place, and make sure the people doing the work are trained and supervised. For a water tanker this means a roadworthy vehicle, a driver who has been trained on the machine, and a plan for dust suppression that matches the site conditions.",
+          "The table below shows who in a typical team needs which course. It is a starting point, not a substitute for looking at your own risk assessment.",
+        ],
+        table: {"head": ["Role", "Why the training applies", "Course to book"], "rows": [["Water tanker driver", "Operates the bowser, manages the load, controls the spray", "Water tanker operator"], ["Site supervisor", "Assigns the task and checks operator competence", "Construction supervisor"], ["Plant and TLB operators", "Shared dust suppression and reversing duties on site", "TLB operator"], ["Municipal roads crew", "Dust suppression on public roads with live traffic", "Water tanker operator"]]},
+      },
+      {
+        heading: "How much does water tanker operator training cost for your team?",
+        paragraphs: [
+          "Water tanker operator training is quoted per booking, because group sizes and delivery change the price. RSTL Centre publishes group rates that are negotiable, runs daily classes with no waiting period, and delivers in Johannesburg and Midrand only, at our Midrand centre or on site in the Johannesburg/Midrand area. For a firm figure for your team, request a quote and we will price the delivery that suits you.",
+          "The related TLB operator course is listed at R1,500, which gives you a useful comparison point for plant-operator training in the same family. Where a team needs more than one course, combining them into a single booking usually works out cheaper than sending people one at a time.",
+          "If dust suppression is only one part of a larger programme, it is worth mapping the whole team at once. The [TLB operator course](/courses/tlb-operator) and the water tanker course often sit next to each other on the same site, and booking them together saves time.",
+        ],
+      },
+      {
+        heading: "How do you book water tanker operator training for your team?",
+        paragraphs: [
+          "You book water tanker operator training by contacting RSTL Centre with the number of operators, the site location and the dates you have in mind. Machine operator courses run in Johannesburg and Midrand only, at our Midrand centre or on site in the Johannesburg/Midrand area, so the booking can follow your programme rather than the other way round.",
+          "Bring the basics to the conversation: how many operators need training, whether it is on site or at a centre, and whether the work is construction, mining or municipal roads. That is enough for the team to shape a quote and suggest a delivery window.",
+          "The full catalogue runs to 94 courses, so it is worth checking what else your team needs while you are arranging this one. See the [water tanker operator course](/courses/water-tanker-operator) page for the outline, and the [OHS Act course](/courses/ohs-act) if you want supervisors grounded in the duties behind the task.",
+        ],
+      },
+      {
+        heading: "Request a quote for your water tanker operator team",
+        paragraphs: [
+          "Dust suppression is a daily duty on most sites, and the operator behind the wheel carries it. RSTL Centre trains those operators at our Midrand centre or on site in the Johannesburg/Midrand area, so you can build a competent team without taking people off the programme for long. Start with the [water tanker operator course](/courses/water-tanker-operator), then send your numbers and dates through the [contact page](/contact) for a quote.",
+          "RSTL Centre delivers accredited health and safety, technical and operator training for South African companies at Midrand, Durban, Mthatha and Nelspruit, and on site nationally. Machine operator courses are delivered in Johannesburg and Midrand only. Group rates are negotiable and classes run daily with no waiting period.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Is water tanker operator training a legal requirement?", a: "The employer must ensure plant is operated only by a competent person, and untrained operation is hard to defend as competent. The training is how you evidence that competence. The duty to provide a safe working environment under the OHS Act 85 of 1993 applies to the task whether or not a specific certificate is named." },
+      { q: "Who should attend a water tanker operator course?", a: "Anyone who drives, fills or sprays from a water bowser, plus the supervisor who assigns the task and checks the work. In larger teams, plant operators who share dust suppression duties also benefit. The rule is simple: if the person operates the vehicle, they should be trained and assessed before doing so." },
+      { q: "How long does the course take?", a: "Most operator courses run for a full day, and the water tanker outline is delivered the same way, from the pre-trip inspection to the practical spray work. Exact timing depends on the number of operators and whether it is delivered on site or at a centre. Request a quote and the team will confirm the schedule." },
+      { q: "Can the training be delivered on our site?", a: "Yes, within Johannesburg and Midrand. Water tanker operator training runs at our Midrand centre or on site in the Johannesburg/Midrand area, not at the Durban, Mthatha or Nelspruit centres. On-site delivery suits teams that need to keep people near the work, and it lets the trainer use your actual vehicles and working conditions. Group rates are negotiable." },
+      { q: "What is the difference between a water tanker operator and a TLB operator?", a: "A water tanker operator drives a bowser and manages dust suppression, load movement and spray control on site or on public roads. A TLB operator runs a combined loader, backhoe and digger. They are separate courses, and many construction teams need both, which is why the two are often booked together." },
+      { q: "Does dust suppression fall under health and safety law?", a: "Dust that affects workers or the public is a health matter, and the employer has a duty to control it. Water carts are the usual control, and an operator who applies water properly reduces both the health risk and the nuisance complaints. Poor spray control can create new hazards such as mud or slick roads." },
+      { q: "How do we get a price for our team?", a: "Contact RSTL Centre with the number of operators, the location and your preferred dates. Group rates are negotiable and daily classes mean there is no waiting period. The team will confirm the price and the delivery option, whether that is a centre or your own site." },
+    ],
+    closingHeading: "",
+    courseLinks: [
+      { href: "/courses/tlb-operator", label: "TLB operator course" },
+      { href: "/courses/water-tanker-operator", label: "water tanker operator course" },
+      { href: "/courses/ohs-act", label: "OHS Act course" },
+    ],
+  },
+  {
+    slug: "formwork-and-steel-fixing-training",
+    title: "Formwork and Steel Fixing Training for Contractors",
+    metaTitle: "Formwork and Steel Fixing Training for Contractors",
+    metaDescription: "Formwork and steel fixing training for contractors: who needs it, what the Construction Regulations require, and how to book group courses for your crews.",
+    primaryKeyword: "formwork and steel fixing training",
+    secondaryKeywords: ["formwork training", "steel fixing course", "reinforcement training", "concrete construction training"],
+    category: "Business",
+    date: "2026-12-27",
+    readMinutes: 7,
+    excerpt: "Formwork and steel fixing training for contractors, covering who needs it, what the Construction Regulations require and how to book group courses for your crews.",
+    intro: [
+      "Formwork and steel fixing training gives contractors the two skills that carry almost every concrete structure: the carpenters who build and strip the moulds, and the fixers who place and tie the reinforcement. For a contractor, the training is how you put competent hands on the deck, cut the risk of a formwork collapse, and show a client or an inspector that your team was assessed. It is booked for teams, not one person at a time.",
+    ],
+    closing: [
+      "Concrete work depends on the form holding and the steel sitting right, and both depend on a trained crew. RSTL Centre trains formwork carpenters, steel fixers and the supervisors who check their work, at its centres and on your site. Start with the [formwork course](/courses/formwork) and the [steel fixing course](/courses/steel-fixing), then send your numbers and dates through the [contact page](/contact) for a group quote.",
+      "RSTL Centre delivers accredited health and safety, technical and operator training for South African companies at Midrand, Durban and Mthatha, and on site nationally. Group rates are negotiable and classes run daily with no waiting period.",
+    ],
+    sections: [
+      {
+        heading: "What is formwork and steel fixing training?",
+        paragraphs: [
+          "Formwork and steel fixing training covers the two trades that support concrete work. Formwork training deals with building, bracing, striking and inspecting the moulds that shape concrete. Steel fixing training deals with cutting, bending, placing and tying the reinforcement steel. Both focus on the safety and quality duties a contractor must meet on site.",
+          "The formwork side is about more than carpentry. A form is a temporary structure that carries the full weight of wet concrete until it cures, and it has to be propped, braced and checked before the pour starts. A form that is under-braced or overloaded can fail while workers are underneath it. The course teaches the sequence that keeps the structure sound and the people clear.",
+          "The steel fixing side is about the reinforcement cage that gives concrete its strength in tension. The bar has to be the right size, in the right place, at the right spacing, and tied so it stays put while the concrete is placed. Getting the cover and spacing wrong is a quality problem. Getting the standing and the handling wrong is a safety problem.",
+        ],
+      },
+      {
+        heading: "Who needs formwork and steel fixing training?",
+        paragraphs: [
+          "Anyone who builds, braces or strikes formwork, and anyone who cuts, bends, places or ties reinforcement, needs this training. That includes formwork carpenters, steel fixers, and the site supervisors who check their work. The Construction Regulations 2014 make competence a legal duty for the people doing the task, so the training backs up the appointment.",
+          "Contractors across KwaZulu-Natal and nationally book these courses because the skills travel with the crew. A team that has been trained on one site can be moved to the next with the competence already in place, and the supervisor has records to show a client during pre-qualification. That paperwork often decides whether a contractor gets onto a site at all.",
+          "The larger the structure, the more the training matters. On a multi-storey pour, several trades depend on the formwork holding and the steel sitting correctly. A weak link anywhere in that chain is a risk to everyone on the deck, not only to the person who made the mistake.",
+        ],
+      },
+      {
+        heading: "What do the Construction Regulations require for formwork?",
+        paragraphs: [
+          "The Construction Regulations 2014 require that formwork and its supports are designed, erected, braced and struck under the supervision of a competent person, and that the structure is inspected before and during the pour. A contractor must be able to show that the people carrying out this work are trained and that the temporary works are checked.",
+          "Temporary works sit at the centre of this duty. Formwork is a temporary structure, and the regulations treat it as one that needs proper design and a responsible appointment. Before a pour, the supporting structure should be looked at by someone who understands load paths, so that props and braces are where the design says they should be.",
+          "Steel fixing carries its own duties. Reinforcement has to be stored, cut and placed so that it cannot topple onto workers, and the reinforcement cage has to be stable while people are working inside it. A competent supervisor who has been trained on the task is how a contractor keeps both the quality and the safety side under control.",
+        ],
+      },
+      {
+        heading: "What is the difference between formwork and steel fixing?",
+        paragraphs: [
+          "Formwork training is about the mould that shapes concrete, and steel fixing training is about the reinforcement that strengthens it. They are separate trades with separate skills, though they meet on every concrete pour. A crew often needs both, which is why contractors book them as a pair rather than in isolation.",
+          "The table below sets out the main crews on a concrete job and the course that closes the gap for each.",
+        ],
+        table: {"head": ["Crew", "Skill gap this fills", "Course"], "rows": [["Formwork carpenters", "Building, bracing and striking moulds safely", "Formwork"], ["Steel fixers", "Cutting, placing and tying reinforcement", "Steel fixing"], ["Concrete hands", "Placing, compacting and finishing concrete", "Concrete works"], ["Site supervisors", "Checking temporary works competence", "Construction supervisor"]]},
+      },
+      {
+        heading: "How much does formwork and steel fixing training cost?",
+        paragraphs: [
+          "The formwork course is listed at R2,500 and the steel fixing course at R3,800. RSTL Centre publishes group rates that are negotiable, runs daily classes with no waiting period, and delivers at its centres or on your site. Where a crew needs both courses, booking them together is the practical way to cover the trades.",
+          "Those figures are course prices, not a total project cost, and the final booking depends on how many people you send and where the training is delivered. For a firm price for your team, request a quote with the numbers and the site location and the team will shape the delivery around your programme.",
+          "If the work continues into concrete placement, the [concrete works course](/courses/concrete-works) sits alongside these two and covers the pour itself.",
+        ],
+      },
+      {
+        heading: "How do contractors book formwork and steel fixing training for a team?",
+        paragraphs: [
+          "Contractors book these courses by contacting RSTL Centre with the number of people, the site location and the dates. RSTL Centre trains at Midrand, Durban and Mthatha and delivers on site nationally, so a crew in KwaZulu-Natal or anywhere else can be trained without losing days to travel.",
+          "Bring three things to the booking: how many formwork carpenters and how many steel fixers you need trained, whether it is on site or at a centre, and the window in your programme when the crew can be released. That is enough for the team to confirm a price and a date, and daily classes mean you are not waiting for an intake to fill.",
+          "The full catalogue holds 94 courses, so it is worth checking what else the crew needs while you are arranging this one. See the [formwork course](/courses/formwork) and the [steel fixing course](/courses/steel-fixing) pages for the outlines, then send the details through the [contact page](/contact).",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Is formwork and steel fixing training a legal requirement?", a: "The Construction Regulations 2014 require formwork to be erected, braced and struck under a competent person, and reinforcement work to be carried out safely. The training is how a contractor evidences that competence. The duty applies to the task regardless of whether a single named certificate is specified for it." },
+      { q: "Who should attend a formwork course?", a: "Anyone who builds, braces, inspects or strikes formwork, plus the supervisors who check the work before a pour. Formwork carpenters are the core group, but site supervisors benefit because they sign off the temporary works. If a person is responsible for the form holding, they should be trained." },
+      { q: "Who should attend a steel fixing course?", a: "Anyone who cuts, bends, places or ties reinforcement steel, and the supervisor who checks spacing, cover and stability. Steel fixing is a recognised trade, so the course suits both new fixers and experienced hands who need their competence recorded. The cage has to be safe to work in as well as correctly placed." },
+      { q: "What is the difference between formwork and steel fixing?", a: "Formwork is the mould that shapes the concrete and carries its weight while it cures. Steel fixing is the reinforcement cage that gives the finished concrete its tensile strength. They are separate trades, taught on separate courses, though they meet on every pour and are often booked together by the same crew." },
+      { q: "How much do the courses cost?", a: "The formwork course is R2,500 and the steel fixing course is R3,800. Group rates are negotiable and daily classes mean there is no waiting period. The final booking depends on the number of people and the delivery location, so request a quote for a firm figure for your team." },
+      { q: "Can the training be done on our site?", a: "Yes. RSTL Centre delivers at its Midrand, Durban and Mthatha centres and on site nationally. On-site delivery suits contractors who need the crew near the work and want the trainer to use the actual conditions. Group rates are negotiable, and the schedule can follow your programme." },
+      { q: "Do supervisors also need this training?", a: "Supervisors who check formwork or reinforcement should understand the task well enough to judge it. Many contractors send a supervisor on the same course so the sign-off is grounded in the work. The [construction supervisor course](/courses/construction-supervisor) is a useful companion for the broader site duties." },
+    ],
+    closingHeading: "Book formwork and steel fixing training for your crews",
+    courseLinks: [
+      { href: "/courses/concrete-works", label: "concrete works course" },
+      { href: "/courses/formwork", label: "formwork course" },
+      { href: "/courses/steel-fixing", label: "steel fixing course" },
+      { href: "/courses/construction-supervisor", label: "construction supervisor course" },
+    ],
+  },
+  {
+    slug: "first-aid-regulations-for-employers",
+    title: "First Aid Regulations for Employers in South Africa: What the Law Requires",
+    metaTitle: "First Aid Regulations for Employers in SA",
+    metaDescription: "First aid regulations for employers in South Africa: how many first aiders you need, what to provide, and how to book group training for your team.",
+    primaryKeyword: "first aid regulations for employers south africa",
+    secondaryKeywords: ["first aid requirements for employers", "how many first aiders do i need", "workplace first aid kit requirements", "first aid training for employees"],
+    category: "Business",
+    date: "2026-12-27",
+    readMinutes: 7,
+    excerpt: "The first aid regulations for employers in South Africa, covering the Regulation 3 duty, how many first aiders you need and what each workplace must provide.",
+    intro: [
+      "Under the first aid regulations for employers in South Africa, every workplace must have first aid available, with trained people and a stocked kit on hand. The duty comes from the General Safety Regulations under the OHS Act 85 of 1993. Understanding what those regulations actually require helps an employer work out how many first aiders to train and what to put in the kit, without guessing or over-spending.",
+    ],
+    closing: [
+      "First aid provision is a legal duty, and the people who carry it are your team. RSTL Centre trains first aiders at its centres and on your site, so you can build the cover the regulations expect without pulling people off the job for long. Start with the [First Aid Level 1 course](/courses/first-aid-level-1), then send your numbers and dates through the [contact page](/contact) for a group quote.",
+      "RSTL Centre delivers accredited health and safety, technical and operator training for South African companies at Midrand, Durban and Mthatha, and on site nationally. Group rates are negotiable and classes run daily with no waiting period.",
+    ],
+    sections: [
+      {
+        heading: "What do the first aid regulations require of employers?",
+        paragraphs: [
+          "The General Safety Regulations require an employer to make first aid provision at the workplace. That means at least one trained first aider available, a first aid kit that is stocked and accessible, and, where the workforce is large, enough trained people to cover shifts and absences. The duty is ongoing, not a one-off purchase.",
+          "The regulation is short, and that is the point. It places the duty on the employer rather than naming a single form or brand, so the employer has to look at the actual workplace and decide what first aid means there. A small office and a busy construction site can fall under the same regulation and still need very different provision.",
+          "What matters is that the provision matches the risk. The employer should be able to show why the number of first aiders and the contents of the kit suit the work being done. That reasoning is what stands up if an inspector asks, or if something goes wrong and the response is reviewed afterwards.",
+        ],
+      },
+      {
+        heading: "How many first aiders does a workplace need?",
+        paragraphs: [
+          "The General Safety Regulations require at least one first aider to be available, and the amended guidance sets that as one first aider for every group of up to 50 employees. Shops and offices are treated more lightly, at one for every 100. Employers should check the current scope against their own headcount and shift pattern.",
+          "The count is not only about how many people work there. It is about how many are on site at one time, across how many shifts, and how far away the nearest help is. A site with three shifts needs cover on each shift, not one first aider somewhere in the building during the day.",
+          "The table below shows how the requirement tends to fall in practice, as a starting point to check against your own risk assessment.",
+        ],
+        table: {"head": ["Workplace", "Indicative first aider requirement"], "rows": [["General workplace", "One trained first aider for every group of up to 50 employees"], ["Shop or office", "One trained first aider for every 100 employees"], ["Multi-shift operation", "Enough first aiders to cover every shift and absence"], ["Higher-risk site", "Extra cover matched to the findings of the risk assessment"]]},
+      },
+      {
+        heading: "What must an employer provide for first aid?",
+        paragraphs: [
+          "An employer must provide a stocked first aid kit, trained first aiders and clear access to both. The kit has to be kept up to date and placed where it can be reached quickly, and the first aiders must be identifiable so that people know who to call. Signage and a known procedure complete the basic provision.",
+          "The kit is the easy part to buy and the easy part to neglect. Items expire, get used, and are not replaced. Someone in the business should own the kit and check it on a set cycle, so that bandages and dressings are there when they are needed rather than after the fact.",
+          "Trained people are the part that takes planning. First aiders move on, go on leave and change shifts, so the employer has to keep the number topped up. Booking training for a small group, rather than one person, is how most businesses keep cover in place across the year.",
+        ],
+      },
+      {
+        heading: "Does a first aid certificate expire?",
+        paragraphs: [
+          "The law does not fix a first aid certificate validity period, so there is no single legal expiry date to quote. The three year cycle many providers use is a convention, not a statutory rule. Employers should treat refresher training as good practice and check their own needs rather than relying on one number.",
+          "Because there is no fixed legal period, the practical question becomes what your workplace and your clients expect. Many contractors and corporate clients ask for current first aid certificates as part of pre-qualification, and those clients often set their own refresh cycle. Planning refreshers around those expectations keeps your team and your paperwork in step.",
+          "The sensible approach is to diarise a refresh well before it lapses in your clients' eyes, and to keep a simple record of who trained, when, and who is due. That record is what you produce when a client or an inspector asks.",
+        ],
+      },
+      {
+        heading: "Is first aid training a legal duty under the OHS Act?",
+        paragraphs: [
+          "First aid provision is a duty under the General Safety Regulations made under the OHS Act 85 of 1993, and it sits alongside the employer's general duty to provide a safe working environment. Training your people is how the employer meets the duty. The [OHS Act course](/courses/ohs-act) covers these employer duties in plain language.",
+          "The OHS Act frames the employer's obligations broadly, and the regulations add the detail. First aid is one of those details, and it is not optional. An employer who has no trained first aider and no kit is not meeting the regulation, however small the workplace.",
+          "First aid also supports the rest of the safety system. A trained person who can respond in the first minutes of an incident often makes the difference to the outcome, and a workplace that has planned its response is easier to defend than one that improvised.",
+        ],
+      },
+      {
+        heading: "How do employers book first aid training for a team?",
+        paragraphs: [
+          "Employers book first aid training by contacting RSTL Centre with the number of people and the dates that suit the operation. RSTL Centre runs First Aid Level 1, Level 2 and Level 3 at its centres and on site nationally, and the entry course is listed at R650 per person, with group rates negotiable.",
+          "First Aid Level 1 suits the people you want to act as your first aiders, while Level 2 and Level 3 go further for supervisors and higher-risk sites. Daily classes with no waiting period mean you can train a group without a long lead time, and on-site delivery keeps the team near the work.",
+          "See the [First Aid Level 1 course](/courses/first-aid-level-1) page for the outline, or the [First Aid Level 2 course](/courses/first-aid-level-2) if your supervisors need more depth, then send your numbers through the [contact page](/contact).",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "How many first aiders must an employer have?", a: "The General Safety Regulations require at least one first aider, and the amended guidance sets one for every group of up to 50 employees. Shops and offices are treated at one for every 100. Check the current scope against your own headcount, shifts and risk assessment rather than relying on a single number." },
+      { q: "What must a workplace first aid kit contain?", a: "The kit must be stocked and accessible, with the contents matched to the risks of the work. There is no single prescribed brand, so the employer decides what is needed and keeps it in date. The rule is that the kit should be there, complete and reachable when an injury happens." },
+      { q: "Does a first aid certificate have a legal expiry date?", a: "No fixed expiry period is set in law. The three year cycle many providers use is convention, not statute. Employers should still plan refreshers, because clients and pre-qualification checks often expect current certificates. Treat the refresh as good practice and diarise it before it lapses." },
+      { q: "Is first aid training a legal requirement?", a: "First aid provision is a duty under the General Safety Regulations made under the OHS Act 85 of 1993. Training your people is how you meet that duty. The employer has to make sure first aid is available, which in practice means trained first aiders and a stocked kit on site." },
+      { q: "Who should attend first aid training?", a: "The people you rely on to respond first, plus supervisors and team leaders who are on site across shifts. First Aid Level 1 covers the core skills, while Levels 2 and 3 suit supervisors and higher-risk operations. Training a small group, rather than one person, keeps cover in place." },
+      { q: "Can first aid training be done on our premises?", a: "Yes. RSTL Centre delivers at its Midrand, Durban and Mthatha centres and on site nationally. On-site delivery suits employers who want to train a group together without losing travel time, and group rates are negotiable. Daily classes mean there is no waiting period to start." },
+      { q: "How much does first aid training cost?", a: "The First Aid Level 1 course is listed at R650 per person. Group rates are negotiable, and the final booking depends on numbers and whether the training is delivered on site or at a centre. Request a quote for a firm figure for your team." },
+    ],
+    closingHeading: "Book first aid training for your workforce",
+    courseLinks: [
+      { href: "/courses/ohs-act", label: "OHS Act course" },
+      { href: "/courses/first-aid-level-1", label: "First Aid Level 1 course" },
+      { href: "/courses/first-aid-level-2", label: "First Aid Level 2 course" },
+    ],
+  },
+  {
+    slug: "ohs-act-duties-of-employers",
+    title: "OHS Act Duties of Employers: A Plain-Language Guide",
+    metaTitle: "OHS Act Duties of Employers: A Simple Guide",
+    metaDescription: "OHS Act duties of employers explained in plain language: the section 8 general duty, what it requires on site, the penalties, and how to train your team.",
+    primaryKeyword: "ohs act duties of employers",
+    secondaryKeywords: ["employer duties occupational health and safety act", "ohs act section 8", "health and safety responsibilities of employers", "ohs act training"],
+    category: "Business",
+    date: "2026-12-27",
+    readMinutes: 7,
+    excerpt: "The OHS Act duties of employers in plain language, covering the section 8 general duty, what it requires on site, the penalties and how to train your team.",
+    intro: [
+      "The OHS Act duties of employers are set out in section 8 of the OHS Act 85 of 1993, and they come down to one idea: provide and maintain a working environment that is safe and without risk to health. The section then lists what that involves in practice, from safe plant to trained staff. This guide translates the language into what a business actually has to do.",
+    ],
+    closing: [
+      "The employer's duties under the OHS Act are broad, but they start with understanding the risks and training the people who face them. RSTL Centre trains management teams on the Act and on risk assessment, at its centres and on your site, so you can build the system the law expects. Start with the [OHS Act course](/courses/ohs-act), then send your numbers and dates through the [contact page](/contact) for a group quote.",
+      "RSTL Centre delivers accredited health and safety, technical and operator training for South African companies at Midrand, Durban and Mthatha, and on site nationally. Group rates are negotiable and classes run daily with no waiting period.",
+    ],
+    sections: [
+      {
+        heading: "What is the employer's general duty under the OHS Act?",
+        paragraphs: [
+          "Section 8 of the OHS Act 85 of 1993 sets the general duty. Every employer must provide and maintain a working environment that is safe and without risk to the health of employees. The section then lists specific duties that flow from that, covering plant, systems of work, training, supervision and reporting. The general duty anchors everything else.",
+          "The word to notice is maintain. The duty is not met by a once-off clean-up or a single safety file. It is an ongoing obligation to keep the workplace safe as conditions, people and tasks change. Putting up a poster does not meet it. Running a system that keeps risks under control does.",
+          "That is why the general duty sits at the front of the Act and the regulations add the detail. The employer is responsible for the whole picture, even where a supervisor or a manager handles part of it in practice. Responsibility does not move down the line just because a task is delegated.",
+        ],
+      },
+      {
+        heading: "What are the duties of employers in plain English?",
+        paragraphs: [
+          "In plain English, the employer must give people equipment that is safe to use, a method of working that is safe, the training and supervision to do the job properly, and a way to raise and record hazards. The employer must also know the risks of the work through a risk assessment and act on what it finds.",
+          "The duties in section 8 are broad, but they follow a pattern. The employer has to look at the work, spot the hazards, put controls in place, make sure people are trained to follow them, and keep records that show the system was running. Each of those steps is something an inspector will look for.",
+          "The table below puts the main section 8 duties into plain language and shows what each looks like on a real site.",
+        ],
+        table: {"head": ["Section 8 duty", "In plain English", "What it looks like on site"], "rows": [["Safe plant and machinery", "Equipment must be safe to use", "Maintenance, guarding and inspections"], ["Safe systems of work", "The way work is done must be safe", "Written procedures and permits"], ["Training and supervision", "People must know how to work safely", "Induction, task training and supervision"], ["Reporting and records", "Hazards and incidents must be logged", "Registers, reports and audits"]]},
+      },
+      {
+        heading: "What are the penalties under the OHS Act?",
+        paragraphs: [
+          "Under the 1993 principal Act, a general offence carries a maximum fine of R50,000 or imprisonment of up to one year, or both. An act causing injury or death carries a maximum fine of R100,000 or imprisonment of up to two years, or both. The OHS Amendment Bill proposes increases but is not yet law.",
+          "Those are maximums, and they are set by the principal Act that is still in force. It is worth noting that the Amendment Bill has been discussed for years, and some summaries online quote its proposed figures as if they were already law. Until it is passed, the figures above are the ones that apply.",
+          "The penalties are only part of the risk. A workplace injury also brings compensation claims, lost production, damage to reputation, and often a harder time winning contracts that ask for a clean safety record. The cost of poor compliance rarely shows up as a single fine.",
+        ],
+      },
+      {
+        heading: "Does the employer have to train employees?",
+        paragraphs: [
+          "Yes. Training is part of the general duty, because a safe system of work is only safe if the people using it know how. The employer must provide the information, instruction, training and supervision that employees need to do their work without risking their health and safety. That duty is ongoing as tasks change.",
+          "Training is not a formality to be ticked off a list. It is how the employer turns a written procedure into a habit on the floor. A risk assessment that nobody understands, or a procedure nobody follows, does not reduce the risk at all.",
+          "For managers and supervisors, the training needs to go further, because they are the ones applying the system day to day. Understanding the duties behind the paperwork is what lets a supervisor spot a hazard before it becomes an injury.",
+        ],
+      },
+      {
+        heading: "What should employers do first?",
+        paragraphs: [
+          "Employers should start with a risk assessment, because it tells them where the real hazards are and what controls are needed. From there, the priorities are to put those controls in place, train the people who face the hazards, and set up records that show the system is working. Everything else follows from that.",
+          "A risk assessment is not a document to file and forget. It should reflect what the site actually does, and it should be reviewed when the work changes. That is why the HIRA course and the OHS Act course are often booked together: one shows how to find the hazards, and the other sets out the duties that flow from them.",
+          "Once the assessment is done, the training plan becomes clear. The people who face a hazard need the training for that hazard, and the supervisors need the training to keep it under control. The [Risk Assessment HIRA course](/courses/risk-assessment-hira) covers how to run an assessment that survives an audit.",
+        ],
+      },
+      {
+        heading: "How do employers book OHS Act training for a team?",
+        paragraphs: [
+          "Employers book OHS Act training by contacting RSTL Centre with the number of people and the dates that suit the operation. The OHS Act course is listed at R650 and the Risk Assessment HIRA course at R700, with group rates negotiable. RSTL Centre runs at its centres and on site nationally, so the booking can follow your programme.",
+          "Those two courses are the natural starting point for a management team that needs to understand its duties and then act on them. Daily classes with no waiting period mean you can train a group without a long lead time, and on-site delivery keeps people near the work.",
+          "See the [OHS Act course](/courses/ohs-act) page for the outline, then send your numbers and dates through the [contact page](/contact) for a group quote. For managers who carry legal responsibility for site decisions, the [legal liability and compliance course](/courses/legal-liability-and-compliance-training) is a useful companion.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "What does section 8 of the OHS Act require?", a: "Section 8 sets the employer's general duty to provide and maintain a working environment that is safe and without risk to health. It then lists specific duties covering safe plant, safe systems of work, training and supervision, and reporting. The general duty is the anchor for the detail in the regulations." },
+      { q: "What are the maximum penalties under the OHS Act?", a: "Under the 1993 principal Act, a general offence carries a maximum fine of R50,000 or up to one year in prison, or both. An act causing injury or death carries a maximum fine of R100,000 or up to two years, or both. The OHS Amendment Bill proposes increases but is not yet law." },
+      { q: "Must an employer train employees on health and safety?", a: "Yes. Training is part of the general duty, because a safe system of work only works if the people using it know how. The employer must give employees the information, instruction, training and supervision they need. The duty continues as tasks and conditions change over time." },
+      { q: "Does the employer have to do a risk assessment?", a: "Yes. Understanding the hazards of the work is how the employer knows what controls and training are needed. A risk assessment should reflect what the site actually does, and it should be reviewed when the work changes. It is the starting point for the rest of the safety system." },
+      { q: "Do supervisors and managers need OHS Act training too?", a: "They do, and often more than the people they supervise, because they apply the system day to day. Understanding the employer's duties lets a supervisor spot a hazard and act before it becomes an injury. The OHS Act course covers these duties in plain language for the management team." },
+      { q: "What is the difference between the OHS Act and the Amendment Bill?", a: "The OHS Act 85 of 1993 is the law in force, and its penalties are the ones that apply. The OHS Amendment Bill proposes changes, including higher penalties, but it is not yet law. Treat the principal Act as the current position and check for updates before relying on proposed figures." },
+      { q: "How much does OHS Act training cost?", a: "The OHS Act course is listed at R650 and the Risk Assessment HIRA course at R700. Group rates are negotiable, and the final booking depends on numbers and whether the training is delivered on site or at a centre. Request a quote for a firm figure for your team." },
+    ],
+    closingHeading: "Book OHS Act training for your team",
+    courseLinks: [
+      { href: "/courses/risk-assessment-hira", label: "Risk Assessment HIRA course" },
+      { href: "/courses/ohs-act", label: "OHS Act course" },
+      { href: "/courses/legal-liability-and-compliance-training", label: "legal liability and compliance course" },
+    ],
+  },
+  {
+    slug: "risk-assessment-hira-for-business",
+    title: "Risk Assessment (HIRA) for Your Business: How to Run One That Survives an Audit",
+    metaTitle: "Risk Assessment (HIRA) for Business: Survive an Audit",
+    metaDescription: "How to run a risk assessment (HIRA) that holds up to an audit: the OHS Act duty, the five steps, who to train and what the training costs for a team.",
+    primaryKeyword: "risk assessment training for companies",
+    secondaryKeywords: ["hira risk assessment", "ohs act risk assessment", "hazard identification training", "workplace risk assessment course"],
+    category: "Business",
+    date: "2026-12-27",
+    readMinutes: 8,
+    excerpt: "How to run a risk assessment (HIRA) that survives an audit, from the OHS Act duty to the five steps, who to train and what it costs.",
+    intro: [
+      "Risk assessment training for companies is what turns a legal duty into a working document rather than a folder nobody opens. Under the OHS Act 85 of 1993, every employer must identify the hazards in its workplace and assess the risk those hazards pose to employees. A HIRA, or hazard identification and risk assessment, is the method that duty is built on. This guide sets out the five steps, who in your team should be trained to run them, and the details an auditor looks for when your file lands on their desk.",
+    ],
+    closing: [
+      "If your risk assessments are out of date or were never written in a form an auditor would accept, the fix is training. The [Risk Assessment HIRA course](/courses/risk-assessment-hira) runs one day at R700 and takes your supervisors through the method step by step. It pairs well with the [OHS Act course](/courses/ohs-act) at R650, which sets out the legal duties behind the assessment. RSTL Centre trains at its Midrand, Durban and Mthatha centres and on site nationally. See the full [course list](/courses) or [contact us](/contact) to request a quote for your team.",
+    ],
+    sections: [
+      {
+        heading: "Why does the OHS Act require a risk assessment?",
+        paragraphs: [
+          "The OHS Act 85 of 1993 places a general duty on every employer to provide a working environment that is safe and without risk to health. To meet that duty you first have to know what the hazards are. A risk assessment is how the Act's general duty becomes specific, written and reviewable for your site, your tasks and your people.",
+        ],
+      },
+      {
+        heading: "What is the HIRA method?",
+        paragraphs: [
+          "HIRA stands for hazard identification and risk assessment. It is a structured way to find the hazards in a task or area, work out how likely each one is to cause harm, judge how serious that harm could be, and then set controls in a fixed order of priority. The result is a dated, owned document rather than a one off conversation.",
+        ],
+      },
+      {
+        heading: "What are the five steps of a risk assessment?",
+        paragraphs: [
+          "A practical HIRA runs in five steps: identify the hazards, decide who might be harmed and how, evaluate the risk and decide on controls, record your findings, and review and update the assessment. The steps are deliberately simple, so a trained supervisor can run them on a site without a specialist.",
+        ],
+        table: {"head": ["Step", "What you do", "What it produces"], "rows": [["1. Identify hazards", "Walk the task, area and equipment and list what could cause harm", "A hazard list for the activity"], ["2. Who is harmed", "Name the people exposed and how", "Groups at risk"], ["3. Evaluate and control", "Rate likelihood and severity, then apply controls from elimination down", "A rating and a control set"], ["4. Record", "Write the assessment down with owners and dates", "A signed, dated document"], ["5. Review", "Re-check after changes, incidents and at set intervals", "An updated assessment"]]},
+      },
+      {
+        heading: "What is the difference between a hazard and a risk?",
+        paragraphs: [
+          "A hazard is anything that could cause harm, such as an open floor hatch, a rotating machine or a chemical store. A risk is the chance that the hazard actually causes harm, weighed against how serious that harm would be. You cannot remove every hazard, so the assessment rates the risk and then decides which controls bring it down to a level your business can defend.",
+        ],
+      },
+      {
+        heading: "Who should be trained to run a risk assessment?",
+        paragraphs: [
+          "The people who own the work should own the assessment. In most businesses that means supervisors, team leaders, health and safety representatives and the safety officer, with a manager accountable for sign off. Whoever writes it needs the authority to change the work and the knowledge to question it, because an assessment nobody can act on is just paperwork.",
+        ],
+      },
+      {
+        heading: "What does an auditor look for in a risk assessment?",
+        paragraphs: [
+          "An auditor reads for evidence, not intention. They look for a dated assessment that names the task, the hazards and the controls, a risk rating that matches the site, records showing the people doing the work were trained, and proof that controls were put in place. A generic template with your logo on it fails the first question.",
+        ],
+      },
+      {
+        heading: "What are the common mistakes that fail an audit?",
+        paragraphs: [
+          "Most failed assessments fail for the same handful of reasons, and none of them is the fault of a form. The document is a generic template that never mentions the site, the controls are listed but never implemented, nobody is named as the owner, the rating does not match the actual work, or the review date has long passed. Any one of these tells an auditor the assessment was produced for the file rather than for the work.",
+        ],
+        list: [
+          "The assessment does not name the task, area or equipment.",
+          "Controls are listed but there is no evidence they were put in place.",
+          "No one is named as the owner and no review date is set.",
+          "The workers doing the job were never consulted or trained on it.",
+          "The rating is wildly inconsistent between similar tasks.",
+        ],
+      },
+      {
+        heading: "How much does risk assessment training cost?",
+        paragraphs: [
+          "The Risk Assessment HIRA course at RSTL Centre runs one day and costs R700 per delegate. It is delivered at the Midrand, Durban and Mthatha centres or on site at your premises, which lets you train a whole supervision team together and standardise how your site completes the form. Group booking rates are negotiable.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "What is a HIRA?", a: "HIRA stands for hazard identification and risk assessment. It is the structured method an employer uses to find hazards in the workplace, judge how likely and how serious the harm could be, and set controls in order of priority. It is the working form of the OHS Act general duty." },
+      { q: "Does the OHS Act require a written risk assessment?", a: "The OHS Act 85 of 1993 requires the employer to identify hazards and assess risk, and supporting regulations such as the General Safety Regulations and the Construction Regulations 2014 expect the assessment to be recorded. In practice, an assessment that is not written down cannot be shown to an inspector, a client or a court." },
+      { q: "Who should carry out a risk assessment at work?", a: "The people who own the work should lead it: supervisors, team leaders and health and safety representatives, with a manager accountable for sign off. Someone trained in the HIRA method should guide the process so the rating and the controls stay consistent across every site and department." },
+      { q: "How often should a risk assessment be reviewed?", a: "Review it on a set interval, and immediately after any incident, near miss, change in equipment or method, or new hazard. The common convention is an annual review, but the trigger that matters is change. A stale assessment that does not match the current site is a weak point in any audit." },
+      { q: "What order should controls follow?", a: "Controls follow a fixed order of priority: eliminate the hazard, substitute something safer, apply engineering controls, then administrative controls such as procedure and training, and finally personal protective equipment. PPE is the last line, not the first, because it protects one person rather than removing the risk." },
+      { q: "Who should attend risk assessment training?", a: "Supervisors, team leaders, health and safety representatives, safety officers and the managers who sign the assessment off. For most businesses the value is in training a group together, so the rating scale, the controls and the format are the same across every site and department." },
+      { q: "How long does it take to train a team?", a: "The Risk Assessment HIRA course runs one day. A whole supervision team can be trained in a single session, at an RSTL Centre in Midrand, Durban or Mthatha, or on site at your premises. Group rates are negotiable, so book for the team rather than one person at a time." },
+    ],
+    closingHeading: "Booking risk assessment training for your team",
+    courseLinks: [
+      { href: "/courses/risk-assessment-hira", label: "Risk Assessment HIRA course" },
+      { href: "/courses/ohs-act", label: "OHS Act course" },
+    ],
+  },
+  {
+    slug: "incident-investigation-for-employers",
+    title: "Incident Investigation for Employers: The Process, the Law and the Paperwork",
+    metaTitle: "Incident Investigation for Employers: Process and Law",
+    metaDescription: "Incident investigation for employers: the OHS Act reporting duty, the COIDA timelines, how to run an investigation and what to document after an injury.",
+    primaryKeyword: "incident investigation training for employers",
+    secondaryKeywords: ["incident investigation process", "accident investigation course", "ohs act section 24 reporting", "workplace incident report"],
+    category: "Business",
+    date: "2026-12-27",
+    readMinutes: 8,
+    excerpt: "Incident investigation training for employers, covering the OHS Act reporting duty, the COIDA timelines, the process and the paperwork to keep.",
+    intro: [
+      "Incident investigation training for employers starts with a duty most managers only discover after an accident has already happened. When an employee is hurt at work, the OHS Act and COIDA both set reporting obligations that fall on the business, not the employee. An investigation that is run properly protects the injured person, keeps the claim on track and gives you evidence that your systems worked. This guide covers the law, the process, the root cause method and the paperwork your file needs.",
+    ],
+    closing: [
+      "If your team handles injuries without a clear process, the fix is training. The [Accident and Incident Investigation course](/courses/accident-and-incident-investigation) runs one day at R700 and takes your supervisors through the method, the evidence and the report. The [COIDA course](/courses/coida) runs one day at R650 and covers the reporting duties and the Compensation Fund process. RSTL Centre delivers at its Midrand, Durban and Mthatha centres and on site nationally. See the full [course list](/courses) or [contact us](/contact) to request a quote for your team.",
+    ],
+    sections: [
+      {
+        heading: "What does the law require after a workplace incident?",
+        paragraphs: [
+          "The OHS Act 85 of 1993 requires the employer to report certain incidents to the Department of Employment and Labour, and section 24 sets out which ones. COIDA 130 of 1993 adds its own reporting duties to the Compensation Fund. Together they mean an employer cannot treat an injury as an internal matter, and the reporting clocks start when the business is told, not when the injury occurred.",
+        ],
+      },
+      {
+        heading: "How do you run an incident investigation?",
+        paragraphs: [
+          "Run the investigation in stages: make the scene safe and get medical care first, secure and photograph the area before anything moves, gather evidence and documents, interview witnesses separately and soon, separate the immediate cause from the root cause, then write corrective actions with owners and dates. The report is signed off and kept in the safety file.",
+        ],
+      },
+      {
+        heading: "What are the COIDA reporting timelines?",
+        paragraphs: [
+          "An injury on duty must be reported to the Compensation Fund within 7 days of the employer receiving notice of it, and an occupational disease within 14 days. Claims go through the Compensation Fund online claim system, and the claim number is generated once the injury is reported and the information uploaded. The employer registrars and reports, not the injured employee.",
+        ],
+      },
+      {
+        heading: "What is the difference between immediate cause and root cause?",
+        paragraphs: [
+          "The immediate cause is the event that produced the injury, such as a fall, a contact with machinery or a release of energy. The root cause is the condition that allowed it, such as an unguarded opening, a task with no risk assessment, or training that never covered the method. The report needs both, because fixing the immediate cause alone means the same incident returns.",
+        ],
+        table: {"head": ["Stage", "What happens", "Who owns it"], "rows": [["Day of incident", "Medical care, scene safety, notice recorded", "Supervisor on shift"], ["First 24 hours", "Scene secured, photos taken, witnesses identified", "Appointed investigator"], ["Evidence gathering", "Documents, records and separate witness statements collected", "Investigation team"], ["Cause analysis", "Immediate cause and root cause separated", "Investigation team"], ["Report writing", "Findings, corrective actions, owners and dates", "Appointed investigator"], ["Sign off and filing", "Report signed and added to the safety file", "Employer"]]},
+      },
+      {
+        heading: "What should the investigation report document?",
+        paragraphs: [
+          "A report should record the incident details, the people involved, a factual account of what happened, the scene and conditions, the evidence gathered, the witness statements, the immediate cause, the root cause, the risk assessment that was in place, the corrective actions with owners and dates, and the sign off. Each section should be dated and the report signed by the investigator and the employer.",
+        ],
+      },
+      {
+        heading: "Who should be trained and what does it cost?",
+        paragraphs: [
+          "The people who run investigations need to know the method and be able to question the work without protecting a supervisor. In most businesses that means supervisors, safety officers and health and safety representatives. The Accident and Incident Investigation course runs one day at R700, and the COIDA course that covers reporting runs one day at R650.",
+        ],
+      },
+      {
+        heading: "Why is the first hour so important?",
+        paragraphs: [
+          "The first hour sets the quality of everything that follows. Make the area safe, get the injured person medical care, then secure the scene and record the position of equipment and people before anything is moved. Equipment often has to be moved to reach someone, which is fine, provided you photograph and mark it first. Write down the time of the incident and the time help arrived.",
+        ],
+      },
+      {
+        heading: "What evidence should you gather after an incident?",
+        paragraphs: [
+          "Gather broad, careful evidence before memory fades. Take photographs and sketches, keep the equipment involved, and collect the documents that describe the task: the risk assessment, training records, maintenance records and inspection logs. Interview witnesses separately and soon, ask open questions, and write their answers in their own words rather than yours. A clean evidence pack is what lets the report stand up later.",
+        ],
+        list: [
+          "Photographs and sketches of the scene as found.",
+          "The equipment involved, kept and labelled.",
+          "The risk assessment and the method statement for the task.",
+          "Training and competency records for the people involved.",
+          "Maintenance and inspection logs for the plant.",
+          "Separate, dated statements from each witness.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "What must an employer do after a workplace injury?", a: "Get the injured person medical care, make the scene safe, record what happened and when, and start the reporting clock. An injury on duty must be reported to the Compensation Fund within 7 days of the employer receiving notice, and an investigation should begin while the facts are still fresh." },
+      { q: "How soon must an injury on duty be reported?", a: "An injury on duty must be reported to the Compensation Fund within 7 days of the employer receiving notice of it. The claim is submitted through the Compensation Fund online claim system, and the claim number is generated once the injury is reported and the information uploaded." },
+      { q: "How soon must an occupational disease be reported?", a: "An occupational disease must be reported within 14 days of the employer receiving notice. That is a longer window than an injury on duty, which is 7 days. Both are employer duties, so the clock starts when the employer is told, not when the condition itself began." },
+      { q: "What is the difference between immediate cause and root cause?", a: "The immediate cause is the event that produced the injury, such as a fall or contact with machinery. The root cause is the condition that allowed it, such as an unguarded opening, missing training or an inspection that never happened. A useful report names both." },
+      { q: "Who should carry out the investigation?", a: "The person leading it needs to know the work and be able to question it without protecting a supervisor. Many workplaces use a small team: a supervisor from the area, a health and safety representative, and someone from outside the department. That mix reduces the risk of a narrow conclusion." },
+      { q: "What records should be kept after an incident?", a: "Keep the notice of injury, the investigation report, witness statements, photographs, medical reports, the uploaded claim details, the claim number and any corrective action records. Store them together in the safety file so the whole picture can be produced from one place." },
+      { q: "What are the penalties for an OHS Act offence?", a: "Under section 38 of the 1993 principal Act, a general offence carries a maximum fine of R50,000 or up to one year in prison, or both. An act causing injury or death carries a maximum fine of R100,000 or up to two years, or both. The OHS Amendment Bill proposes increases but is not yet law." },
+    ],
+    closingHeading: "Booking incident investigation training for your team",
+    courseLinks: [
+      { href: "/courses/accident-and-incident-investigation", label: "Accident and Incident Investigation course" },
+      { href: "/courses/coida", label: "COIDA course" },
+    ],
+  },
+  {
+    slug: "legal-liability-training-supervisors",
+    title: "Legal Liability Training for Supervisors and Managers",
+    metaTitle: "Legal Liability Training for Supervisors",
+    metaDescription: "Legal liability training for supervisors and managers: why they carry personal liability under the OHS Act, the section 16 appointments and who should attend.",
+    primaryKeyword: "legal liability training",
+    secondaryKeywords: ["ohs act legal liability", "section 16(2) appointment", "supervisor liability south africa", "legal liability course"],
+    category: "Business",
+    date: "2026-12-27",
+    readMinutes: 8,
+    excerpt: "Legal liability training for supervisors and managers, explaining personal liability under the OHS Act, section 16 appointments and the business case.",
+    intro: [
+      "Legal liability training matters because the people who run your site carry duties of their own, not just the business. Under the OHS Act 85 of 1993 a supervisor or manager can be held personally liable for a failure that causes harm, and a section 16 appointment puts that duty in writing. This guide explains why supervisors carry liability, how the section 16 and 16(2) appointments work, who should attend, and the business case for training your management layer.",
+    ],
+    closing: [
+      "If your supervisors run work without understanding their own liability, the fix is training. The [Legal Liability and Compliance Training course](/courses/legal-liability-and-compliance-training) runs one day at R700 and sets out the duties that sit with the employer, the appointee and the supervisor. It pairs with the [OHS Act course](/courses/ohs-act) at R650 for the underlying law. RSTL Centre trains at its Midrand, Durban and Mthatha centres and on site nationally. See the full [course list](/courses) or [contact us](/contact) to request a quote for your management team.",
+    ],
+    sections: [
+      {
+        heading: "Why do supervisors carry personal liability under the OHS Act?",
+        paragraphs: [
+          "The OHS Act places duties on the employer, but it also reaches the people who act for the employer. A supervisor who knows about a risk and does nothing can be held personally answerable, and the Act carries penalties for offences. That is the reason a supervisor needs to understand their own duty, not only the company's, before they sign off on work.",
+        ],
+      },
+      {
+        heading: "What is a section 16(2) appointment?",
+        paragraphs: [
+          "Section 16 of the OHS Act lets an employer assign its health and safety duties to a competent person through a written appointment. A section 16(2) appointment is that written assignment. Once appointed, the person carries the duty in their own name, which is why the appointment letter must describe the role, the authority and the responsibility clearly and in writing.",
+        ],
+      },
+      {
+        heading: "Who should attend legal liability training?",
+        paragraphs: [
+          "Anyone who supervises people or controls work should attend: line supervisors, team leaders, foremen, site managers and the managers who appoint them. The training is most effective when a whole management layer attends together, because the duty is shared up the line and everyone needs the same understanding of where liability sits.",
+        ],
+      },
+      {
+        heading: "What is the business case for training supervisors?",
+        paragraphs: [
+          "Trained supervisors make fewer questionable decisions, and they document what they did. That shows up as fewer incidents and a site that can show a reasonable system if something goes wrong. In a tender or an inspection, a business that can prove its supervisors were trained to understand their duties is in a far stronger position than one that cannot.",
+        ],
+        table: {"head": ["Who", "Their duty", "Why training helps"], "rows": [["Employer", "Provide a safe working environment", "Sets the system and the appointments"], ["Section 16(2) appointee", "Carry assigned health and safety duties", "Knows the scope of the written duty"], ["Supervisor", "Control the work and act on known risks", "Understands personal liability"], ["Manager", "Oversee the system and the appointments", "Makes defensible decisions"], ["Health and safety rep", "Represent workers and raise concerns", "Can support or challenge decisions"]]},
+      },
+      {
+        heading: "What does legal liability training cost?",
+        paragraphs: [
+          "The Legal Liability and Compliance Training course runs one day at R700 per delegate. It can be paired with the OHS Act course at R650 for the underlying law. RSTL Centre trains at its Midrand, Durban and Mthatha centres or on site at your premises, so a management team can be trained together and standardised in one session.",
+        ],
+      },
+      {
+        heading: "What does the OHS Act say about managers and supervisors?",
+        paragraphs: [
+          "The OHS Act 85 of 1993 puts the main duty on the employer, but it also creates duties for anyone who has authority over work. A manager or supervisor who is aware of a risk and fails to act can be held personally answerable. The Act carries penalties for offences, so the person in charge of a task needs to understand their own position, not only the company's.",
+        ],
+      },
+      {
+        heading: "How should a section 16(2) appointment be written?",
+        paragraphs: [
+          "A section 16(2) appointment should be in writing, name the appointee and the position, describe the health and safety duties being assigned, and set out the authority that goes with them. It should be signed and dated by the employer and the appointee. A vague letter that simply says the person is appointed does little to protect either party when the duty is tested.",
+        ],
+        list: [
+          "Name the appointee and their position.",
+          "Describe the specific health and safety duties assigned.",
+          "Set out the authority and resources that go with the role.",
+          "Record the date and the signatures of both parties.",
+          "Review the appointment when the role changes.",
+        ],
+      },
+      {
+        heading: "Does training replace the appointment?",
+        paragraphs: [
+          "No. Training and appointment do different jobs. The appointment assigns the duty in writing, while training gives the appointee the knowledge to carry it. A business needs both: a signed appointment for the record, and a trained person who understands what the duty means in practice. One without the other leaves an obvious gap in the file.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Can a supervisor be held personally liable under the OHS Act?", a: "Yes. The OHS Act places duties on the employer, but a supervisor who acts for the employer can be held personally answerable for a failure that causes harm. The Act carries penalties for offences, so a supervisor needs to understand their own duty, not only the company's." },
+      { q: "What is a section 16(2) appointment?", a: "Section 16 of the OHS Act lets an employer assign its health and safety duties to a competent person through a written appointment. A section 16(2) appointment is that written assignment. Once appointed, the person carries the duty in their own name, so the letter must be clear." },
+      { q: "Who should attend legal liability training?", a: "Line supervisors, team leaders, foremen, site managers and the managers who appoint them. Because duty is shared up the line, training a whole management layer together gives everyone the same understanding of where liability sits and how it is meant to be carried." },
+      { q: "What is the difference between section 16 and section 16(2)?", a: "Section 16 creates the employer's right to assign its duties to a competent person. Section 16(2) is the specific written assignment of those duties. The appointment must be in writing and describe the role, the authority and the responsibility so the appointee knows the scope." },
+      { q: "Does training remove an employer's liability?", a: "No. Training does not remove the employer's duty, which always remains. What it does is give supervisors the knowledge to make defensible decisions and gives the business evidence that it took its duties seriously, which matters in a tender, an inspection or a court." },
+      { q: "What records should be kept for appointments?", a: "Keep the written appointment letter for each section 16(2) appointee, the training certificates for supervisors and managers, and proof of what each person was trained on. Store them with the safety file so the structure of responsibility can be shown from one place." },
+      { q: "How long is the legal liability course?", a: "The Legal Liability and Compliance Training course runs one day. It can be delivered at an RSTL Centre in Midrand, Durban or Mthatha, or on site at your premises, so a management team can be brought to the same standard in a single session." },
+    ],
+    closingHeading: "Booking legal liability training for your team",
+    courseLinks: [
+      { href: "/courses/legal-liability-and-compliance-training", label: "Legal Liability and Compliance Training course" },
+      { href: "/courses/ohs-act", label: "OHS Act course" },
+    ],
+  },
+  {
+    slug: "coida-registration-for-employers",
+    title: "COIDA Registration and Claims for Employers: A Practical Guide",
+    metaTitle: "COIDA Registration and Claims for Employers",
+    metaDescription: "COIDA registration for employers made practical: the registration duty, the letter of good standing for tenders, the claim process and the records to keep.",
+    primaryKeyword: "coida registration for employers",
+    secondaryKeywords: ["coida letter of good standing", "register with compensation fund", "coida claim process", "coida course"],
+    category: "Business",
+    date: "2026-12-27",
+    readMinutes: 8,
+    excerpt: "COIDA registration for employers, covering the registration duty, the letter of good standing for tenders, the claim process and the records to keep.",
+    intro: [
+      "COIDA registration for employers is a legal duty, not an optional safety net, and it is the first thing a tender often checks. The Compensation for Occupational Injuries and Diseases Act 130 of 1993 requires every employer to register with the Compensation Fund once it employs its first worker. This guide explains the registration duty, the letter of good standing, the claim process when an employee is injured, and the records your business needs to keep.",
+    ],
+    closing: [
+      "If your business is unsure of its registration status or handles injuries without a clear process, the fix is training. The [COIDA course](/courses/coida) runs one day at R650 and covers registration, reporting and the claim process. It pairs with the [Accident and Incident Investigation course](/courses/accident-and-incident-investigation) at R700, which produces the report a claim leans on. RSTL Centre trains at its Midrand, Durban and Mthatha centres and on site nationally. See the full [course list](/courses) or [contact us](/contact) to request a quote for your team.",
+    ],
+    sections: [
+      {
+        heading: "Must every employer register with COIDA?",
+        paragraphs: [
+          "Yes. COIDA 130 of 1993 requires an employer to register with the Compensation Fund within 7 days of employing a first employee. Registration creates the account that any future claim attaches to, so it should be done before the first person starts work. Until you are registered, there is no account for a claim to land on.",
+        ],
+      },
+      {
+        heading: "How do you register as an employer?",
+        paragraphs: [
+          "Register through the Compensation Fund using the employer registration process, supplying the business details, the industry classification and the payroll information the Fund needs. Once registered, you file the Return of Earnings form, W.As.8, each year so the Fund can calculate the assessment you owe. Payment of the assessment is then due within 30 days of invoice.",
+        ],
+      },
+      {
+        heading: "What is a letter of good standing and why does it matter?",
+        paragraphs: [
+          "A letter of good standing is proof that your business is registered with the Compensation Fund and that its assessments are up to date. Clients and tender panels often require it before awarding work, because it shows the business can cover injuries without shifting the cost to them. An expired account means a stalled tender, so treat the letter as a live document.",
+        ],
+      },
+      {
+        heading: "How does a claim work when an employee is injured?",
+        paragraphs: [
+          "When an employee is injured on duty, the employer reports the injury to the Compensation Fund within 7 days of receiving notice, and an occupational disease within 14 days. The report goes through the online claim system and a claim number is generated. The Fund then assesses and pays the claim, which is why the reporting duties sit with the employer.",
+        ],
+        table: {"head": ["Step", "What the employer does", "Deadline"], "rows": [["1. Register", "Register with the Compensation Fund as an employer", "Within 7 days of first employee"], ["2. Report injury", "Report the injury on duty through the online system", "Within 7 days of notice"], ["3. Report disease", "Report an occupational disease", "Within 14 days of notice"], ["4. File the W.As.8", "Submit the Return of Earnings", "Not later than 31 March"], ["5. Pay the assessment", "Settle the assessment invoice", "Within 30 days of invoice"], ["6. Keep the letter", "Maintain a current letter of good standing", "Ongoing for tenders"]]},
+      },
+      {
+        heading: "What happens if the account is not settled?",
+        paragraphs: [
+          "If the assessment is not paid within 30 days of invoice, a 10 percent penalty applies. Late filing and unpaid assessments also put the letter of good standing at risk, which can block tenders and client contracts. The businesses that run into trouble are usually the ones that filed late and then let the invoice sit, so treat both dates as diary items.",
+        ],
+      },
+      {
+        heading: "What does the COIDA course cover and cost?",
+        paragraphs: [
+          "The COIDA course runs one day at R650 and covers the registration duty, the reporting timelines, the Return of Earnings, the letter of good standing and the claim process. It is delivered at RSTL Centre's Midrand, Durban and Mthatha centres or on site, and pairs with the Accident and Incident Investigation course at R700, which produces the report the claim leans on.",
+        ],
+      },
+      {
+        heading: "Why does COIDA matter to the business?",
+        paragraphs: [
+          "COIDA shifts the cost of a workplace injury from the employer to the Compensation Fund, provided the employer meets its registration and reporting duties. That protects the business from direct injury claims, keeps the injured employee covered, and gives a tender panel proof that the business is a safe pair of hands. The system only works if the employer keeps the account current.",
+        ],
+      },
+      {
+        heading: "How do you keep the letter of good standing current?",
+        paragraphs: [
+          "The letter of good standing stays valid only while your account is in order. File the Return of Earnings by 31 March, pay the assessment within 30 days of invoice, and check the status of the letter before you submit a tender. If a payment is missed or an assessment is queried, resolve it before the tender closes, because an expired letter is one of the quickest ways to lose a contract.",
+        ],
+        list: [
+          "File the W.As.8 by 31 March each year.",
+          "Pay the assessment within 30 days of invoice.",
+          "Check the letter of good standing before every tender.",
+          "Keep proof of payment with the account records.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Must every employer register with COIDA?", a: "Yes. COIDA 130 of 1993 requires an employer to register with the Compensation Fund within 7 days of employing a first employee. Registration creates the account any future claim attaches to, so it should be done before the first worker starts rather than at the first injury." },
+      { q: "What is a letter of good standing?", a: "A letter of good standing is proof that your business is registered with the Compensation Fund and that its assessments are up to date. Clients and tender panels often require it before awarding work, so an expired account can stall a tender or a contract award." },
+      { q: "How long does an employer have to report an injury on duty?", a: "Seven days from receiving notice of the injury. The clock starts when someone in the business learns about it, not when the injury occurred. Report through the Compensation Fund online claim system and keep the confirmation and the claim number." },
+      { q: "When is the Return of Earnings due?", a: "The Return of Earnings form, W.As.8, is due not later than 31 March. It declares your payroll so the Fund can calculate what you owe for the year, and it has to be filed even in a year with no injuries at all." },
+      { q: "What is the penalty for a late payment?", a: "If the assessment is not paid within 30 days of invoice, a 10 percent penalty applies. Late filing and unpaid assessments also put the letter of good standing at risk, which can block tenders, so keep both the filing date and the payment date." },
+      { q: "What is a claim number and when is it generated?", a: "The claim number is the reference the Fund creates for the claim. It is generated once the injury is reported and the information uploaded on the online claim system. Every medical account and query is tied to it, so keep it safe." },
+      { q: "What records should an employer keep for COIDA?", a: "Keep the registration details, the notice of injury, the investigation report, medical reports, the claim number correspondence, the Return of Earnings and proof of assessment payment. Store them together so the file can be produced from one place when a client or the Fund asks." },
+    ],
+    closingHeading: "Booking COIDA training for your team",
+    courseLinks: [
+      { href: "/courses/coida", label: "COIDA course" },
+      { href: "/courses/accident-and-incident-investigation", label: "Accident and Incident Investigation course" },
+    ],
+  },
+  {
     slug: "first-aid-training-for-employees",
     title: "First Aid Training for Your Workforce: Level 1, 2 or 3?",
     metaTitle: "First Aid Training: Level 1, 2 or 3?",
